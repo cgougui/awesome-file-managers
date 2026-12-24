@@ -58,6 +58,7 @@ File managers are among the most frequently used tools on any computer. This lis
 - [ForkLift](https://binarynights.com/) - Dual-pane file manager with built-in remote connections including SFTP and S3 (Commercial).
 - [Marta](https://marta.sh/) - Native, extensible dual-pane file manager configured in Lua (Freeware).
 - [Nimble Commander](https://github.com/mikekazakov/nimble-commander) - Native dual-pane file manager for macOS (Open Source).
+- [Shuffle](https://www.shuffleapp.co/) - Native macOS file manager with tabs, split panes, and a fuzzy command palette, written in Rust (Open Source).
 
 ### Cross-platform
 
