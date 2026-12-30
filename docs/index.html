@@ -555,7 +555,7 @@
     <header>
       <div class="title-block">
         <h1>Awesome File Managers</h1>
-        <p>Interactive finder for 47 actively maintained terminal, desktop, and self-hosted web file managers. Filter by OS, layout, remote support, and license.</p>
+        <p>Interactive finder for 54 actively maintained terminal, desktop, web, and mobile file managers. Filter by OS, layout, remote support, and license.</p>
       </div>
       <div class="header-actions">
         <button class="btn btn-primary" id="quizToggleBtn" type="button">Guide Me (3-Step Quiz)</button>
@@ -584,6 +584,7 @@
       <button class="preset-btn" data-preset="windows-explorer">Windows Explorer Replacement</button>
       <button class="preset-btn" data-preset="cross-dual-sftp">Cross-Platform Dual-Pane + SSH</button>
       <button class="preset-btn" data-preset="self-hosted">Self-Hosted Web</button>
+      <button class="preset-btn" data-preset="mobile">Mobile (Android / iOS)</button>
     </div>
 
     <section class="panel" aria-label="Filters">
@@ -600,6 +601,7 @@
             <button class="chip" data-value="Terminal" type="button">Terminal</button>
             <button class="chip" data-value="Desktop" type="button">Desktop</button>
             <button class="chip" data-value="Web-based" type="button">Web-based</button>
+            <button class="chip" data-value="Mobile" type="button">Mobile</button>
           </div>
         </div>
 
@@ -610,6 +612,8 @@
             <button class="chip" data-value="macOS" type="button">macOS</button>
             <button class="chip" data-value="Windows" type="button">Windows</button>
             <button class="chip" data-value="Web" type="button">Browser / Self-hosted</button>
+            <button class="chip" data-value="Android" type="button">Android</button>
+            <button class="chip" data-value="iOS" type="button">iOS</button>
           </div>
         </div>
 
@@ -639,7 +643,7 @@
 
     <div class="results-bar">
       <div>
-        <span id="resultCount">Showing 47 of 47 file managers</span>
+        <span id="resultCount">Showing 54 of 54 file managers</span>
         <span id="activeSummary"></span>
       </div>
       <div class="results-controls">
@@ -724,7 +728,16 @@
       { name: "Dufs", url: "https://github.com/sigoden/dufs", category: "Web-based", os: ["Web"], features: ["webdav-s3"], tags: ["Rust", "Lightweight", "WebDAV"], license: "Open Source", install: { cmd: "cargo install dufs" }, desc: "Lightweight file server with a web interface for browsing, uploading, searching, and WebDAV, written in Rust." },
       { name: "elFinder", url: "https://github.com/Studio-42/elFinder", category: "Web-based", os: ["Web"], features: ["plugins"], tags: ["JavaScript", "Desktop-style UI"], license: "Open Source", install: { note: "GitHub release / Composer / npm widget" }, desc: "JavaScript file manager for the web with a desktop-style interface." },
       { name: "FileBrowser", url: "https://github.com/filebrowser/filebrowser", category: "Web-based", os: ["Web"], features: ["terminal"], tags: ["Go", "Self-hosted", "Multi-user"], license: "Open Source", install: { cmd: "docker run -v /:/srv -p 8080:80 filebrowser/filebrowser" }, desc: "Self-hosted web file manager with user management and link sharing, written in Go." },
-      { name: "Tiny File Manager", url: "https://github.com/prasathmani/tinyfilemanager", category: "Web-based", os: ["Web"], features: [], tags: ["PHP", "Single-file"], license: "Open Source", install: { note: "Single-file PHP script drop-in" }, desc: "Single-file PHP web file manager." }
+      { name: "Tiny File Manager", url: "https://github.com/prasathmani/tinyfilemanager", category: "Web-based", os: ["Web"], features: [], tags: ["PHP", "Single-file"], license: "Open Source", install: { note: "Single-file PHP script drop-in" }, desc: "Single-file PHP web file manager." },
+
+      // Mobile
+      { name: "Amaze File Manager", url: "https://github.com/TeamAmaze/AmazeFileManager", category: "Mobile", os: ["Android"], features: ["dual-pane", "sftp", "plugins"], tags: ["Material Design", "Root", "App manager"], license: "Open Source", install: { note: "F-Droid / Google Play / GitHub Releases" }, desc: "Material Design Android file manager with root explorer, cloud plugins, and an app manager." },
+      { name: "Documents", url: "https://readdle.com/documents", category: "Mobile", os: ["iOS"], features: ["sftp", "webdav-s3"], tags: ["iPadOS", "Media & PDF", "Cloud"], license: "Freemium", install: { note: "App Store (iPhone & iPad)" }, desc: "Feature-rich iOS and iPadOS file manager, media player, archive handler, and cloud hub." },
+      { name: "Fossify File Manager", url: "https://github.com/FossifyOrg/File-Manager", category: "Mobile", os: ["Android"], features: [], tags: ["Privacy", "Ad-free", "Offline"], license: "Open Source", install: { note: "F-Droid / Google Play / GitHub Releases" }, desc: "Privacy-focused, ad-free Android file manager forked from Simple File Manager." },
+      { name: "Material Files", url: "https://github.com/zhanghai/MaterialFiles", category: "Mobile", os: ["Android"], features: ["sftp", "webdav-s3"], tags: ["Material Design", "Root", "SMB/SFTP"], license: "Open Source", install: { note: "F-Droid / Google Play / GitHub Releases" }, desc: "Lightweight, Material Design Android file manager supporting root access, SMB, SFTP, and FTP." },
+      { name: "MiXplorer", url: "https://mixplorer.com", category: "Mobile", os: ["Android"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Power user", "Archives", "Cloud"], license: "Freeware", install: { note: "APK on mixplorer.com / XDA (Silver on Play Store)" }, desc: "Fast, customizable dual-pane Android file manager with archive tools and cloud storage support." },
+      { name: "Owlfiles", url: "https://www.skyjos.com/owlfiles", category: "Mobile", os: ["iOS", "Android"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["SMB/NFS", "SFTP", "Cloud"], license: "Freemium", install: { note: "App Store / Google Play" }, desc: "Network-focused file manager for iOS and Android supporting SMB, NFS, FTP/SFTP, WebDAV, and cloud drives." },
+      { name: "Solid Explorer", url: "https://neatbytes.com/solidexplorer", category: "Mobile", os: ["Android"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Dual-pane", "AES Encryption", "Cloud"], license: "Freemium", install: { note: "Google Play (14-day trial)" }, desc: "Dual-pane Android file manager with AES encryption, archive support, and cloud/remote connections." }
     ];
 
     const state = {
@@ -743,7 +756,8 @@
       "macos-finder": { category: ["Desktop"], os: ["macOS"], features: [], license: [] },
       "windows-explorer": { category: ["Desktop"], os: ["Windows"], features: [], license: [] },
       "cross-dual-sftp": { category: ["Desktop"], os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp"], license: [] },
-      "self-hosted": { category: ["Web-based"], os: ["Web"], features: [], license: [] }
+      "self-hosted": { category: ["Web-based"], os: ["Web"], features: [], license: [] },
+      "mobile": { category: ["Mobile"], os: [], features: [], license: [] }
     };
 
     const searchInput = document.getElementById("searchInput");
@@ -1073,10 +1087,22 @@
             <button class="quiz-option" data-quiz-env="Terminal" type="button"><strong>Terminal / CLI</strong><span>Fast TUI or shell-native navigation over SSH or locally</span></button>
             <button class="quiz-option" data-quiz-env="Desktop" type="button"><strong>Desktop GUI</strong><span>Native Finder/Explorer replacements or dual-pane commanders</span></button>
             <button class="quiz-option" data-quiz-env="Web-based" type="button"><strong>Browser / Self-Hosted</strong><span>Manage files on a NAS, VPS, or server from any browser</span></button>
+            <button class="quiz-option" data-quiz-env="Mobile" type="button"><strong>Mobile (Android / iOS)</strong><span>Ad-free open-source explorers and mobile network tools</span></button>
           </div>
           <div class="quiz-footer"><button class="btn" id="quizCloseBtn" type="button">Close</button></div>
         `;
       } else if (quizState.step === 2) {
+        const osOptions = quizState.env === "Mobile"
+          ? `
+            <button class="quiz-option" data-quiz-os="Android" type="button"><strong>Android</strong><span>Open-source explorers, root tools &amp; dual-pane managers</span></button>
+            <button class="quiz-option" data-quiz-os="iOS" type="button"><strong>iOS / iPadOS</strong><span>Network shares, media hubs &amp; cloud file managers</span></button>
+          `
+          : `
+            <button class="quiz-option" data-quiz-os="macOS" type="button"><strong>macOS</strong><span>Finder replacements &amp; native macOS commanders</span></button>
+            <button class="quiz-option" data-quiz-os="Windows" type="button"><strong>Windows</strong><span>Explorer alternatives &amp; Windows commanders</span></button>
+            <button class="quiz-option" data-quiz-os="Linux" type="button"><strong>Linux</strong><span>Desktop &amp; terminal tools for Linux</span></button>
+            <button class="quiz-option" data-quiz-os="Cross-platform" type="button"><strong>Multiple OSes</strong><span>One consistent tool across Linux, macOS &amp; Windows</span></button>
+          `;
         quizPanel.innerHTML = `
           <div class="quiz-header">
             <h2>Which File Manager Fits You?</h2>
@@ -1084,10 +1110,7 @@
           </div>
           <p class="quiz-question">2. Which operating system do you use?</p>
           <div class="quiz-options">
-            <button class="quiz-option" data-quiz-os="macOS" type="button"><strong>macOS</strong><span>Finder replacements &amp; native macOS commanders</span></button>
-            <button class="quiz-option" data-quiz-os="Windows" type="button"><strong>Windows</strong><span>Explorer alternatives &amp; Windows commanders</span></button>
-            <button class="quiz-option" data-quiz-os="Linux" type="button"><strong>Linux</strong><span>Desktop &amp; terminal tools for Linux</span></button>
-            <button class="quiz-option" data-quiz-os="Cross-platform" type="button"><strong>Multiple OSes</strong><span>One consistent tool across Linux, macOS &amp; Windows</span></button>
+            ${osOptions}
           </div>
           <div class="quiz-footer">
             <button class="btn" id="quizBackBtn" type="button">← Back</button>
@@ -1108,6 +1131,12 @@
               { id: "dual-sftp-term", title: "Dual-Pane Commander", desc: "Classic two-panel copy/move & subshell workflows" },
               { id: "plugins-scripting", title: "Hackable / Extensible", desc: "Lua, Python, or shell-script customization" },
               { id: "modern-fast", title: "Modern Performance (Rust / Go)", desc: "Async previews, fuzzy tree jump, or multi-panel TUI" }
+            ]
+          : quizState.env === "Mobile"
+          ? [
+              { id: "oss-free", title: "Open Source & Ad-Free", desc: "Clean open-source explorers with zero tracking" },
+              { id: "dual-sftp-term", title: "Dual-Pane + Network Shares", desc: "SMB, SFTP, WebDAV, and NAS access on mobile" },
+              { id: "plugins-scripting", title: "Power Features & Archives", desc: "Root access, encryption, and cloud integrations" }
             ]
           : [
               { id: "dual-sftp-term", title: "Dual-Pane + SSH/SFTP & Terminal", desc: "Side-by-side panels with built-in terminal and remote access" },

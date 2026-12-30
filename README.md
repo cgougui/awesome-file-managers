@@ -1,14 +1,14 @@
 # Awesome File Managers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated list of awesome file managers for the terminal, desktop, and web.
+> A curated list of awesome file managers for the terminal, desktop, web, and mobile.
 
-File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders and self-hosted web explorers.
+File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders, self-hosted web explorers, and mobile apps.
 
 [![File Manager Ecosystem Landscape](docs/landscape.svg)](https://cgougui.github.io/awesome-file-managers)
 
 | Interactive Finder | Decision Guide | Comparison Matrix |
 | :--- | :--- | :--- |
-| [Filter 47 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
+| [Filter 54 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
 
 ## Contents
 
@@ -19,6 +19,7 @@ File managers are among the most frequently used tools on any computer. Every en
   - [macOS](#macos)
   - [Cross-platform](#cross-platform)
 - [Web-based](#web-based)
+- [Mobile](#mobile)
 - [Related Lists](#related-lists)
 
 ## Terminal
@@ -93,6 +94,18 @@ File managers are among the most frequently used tools on any computer. Every en
 - [elFinder](https://github.com/Studio-42/elFinder) - JavaScript file manager for the web with a desktop-style interface (Open Source).
 - [FileBrowser](https://github.com/filebrowser/filebrowser) - Self-hosted web file manager with user management and link sharing, written in Go (Open Source).
 - [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) - Single-file PHP web file manager (Open Source).
+
+## Mobile
+
+*Ad-free open-source explorers and power-user file managers for Android and iOS.*
+
+- [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) - Material Design Android file manager with root explorer, cloud plugins, and an app manager (Open Source).
+- [Documents](https://readdle.com/documents) - Feature-rich iOS and iPadOS file manager, media player, archive handler, and cloud hub (Freemium).
+- [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) - Privacy-focused, ad-free Android file manager forked from Simple File Manager (Open Source).
+- [Material Files](https://github.com/zhanghai/MaterialFiles) - Lightweight, Material Design Android file manager supporting root access, SMB, SFTP, and FTP (Open Source).
+- [MiXplorer](https://mixplorer.com) - Fast, customizable dual-pane Android file manager with archive tools and cloud storage support (Freeware).
+- [Owlfiles](https://www.skyjos.com/owlfiles) - Network-focused file manager for iOS and Android supporting SMB, NFS, FTP/SFTP, WebDAV, and cloud drives (Freemium).
+- [Solid Explorer](https://neatbytes.com/solidexplorer) - Dual-pane Android file manager with AES encryption, archive support, and cloud/remote connections (Freemium).
 
 ## Related Lists
 

@@ -83,6 +83,18 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [FileBrowser](https://github.com/filebrowser/filebrowser) | Go | Single-pane web UI | Code editor + shell commands | HTTP | Open Source |
 | [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) | PHP | Single-pane web UI | Code editor | HTTP | Open Source |
 
+## Mobile
+
+| Name | Platforms | Layout Style | Remote Protocols | Root / System Access | License |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [Amaze File Manager](https://github.com/TeamAmaze/AmazeFileManager) | Android | Single / Dual-pane | FTP, SFTP, SMB, Cloud (Plugin) | Root explorer | Open Source |
+| [Documents](https://readdle.com/documents) | iOS, iPadOS | Single-pane + Tabs | WebDAV, SMB, FTP, SFTP, Cloud | Files app integration | Freemium |
+| [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) | Android | Single-pane | Local only (no internet permission) | Storage Access Framework | Open Source |
+| [Material Files](https://github.com/zhanghai/MaterialFiles) | Android | Single-pane | SMB, SFTP, FTP, WebDAV | Root explorer | Open Source |
+| [MiXplorer](https://mixplorer.com) | Android | Dual-pane + Tabs | SMB, SFTP, FTP, WebDAV, Cloud | Root explorer | Freeware |
+| [Owlfiles](https://www.skyjos.com/owlfiles) | iOS, Android | Dual-pane + Tabs | SMB, NFS, SFTP, FTP, WebDAV, Cloud | Files app / SAF | Freemium |
+| [Solid Explorer](https://neatbytes.com/solidexplorer) | Android | Dual-pane | SMB, SFTP, FTP, WebDAV, Cloud | Root explorer | Freemium |
+
 ---
 
 Need help narrowing these down? Start with the [How to Choose Guide](GUIDE.md).

@@ -23,6 +23,7 @@ Leave anything you're unsure about blank and a maintainer will fill it in.
 - [ ] macOS
 - [ ] Cross-platform
 - [ ] Web-based
+- [ ] Mobile (Android / iOS)
 
 **License** (check one):
 

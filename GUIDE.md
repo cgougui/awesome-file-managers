@@ -51,6 +51,13 @@ With over 40 active file managers across terminal, desktop, and web, picking the
 - **Dual-pane web UI with built-in editor & console:** [Cloud Commander](https://github.com/coderaiser/cloudcmd).
 - **Single-file PHP drop-in:** [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager).
 
+### 7. "I want a clean, reliable mobile file manager (Android or iOS)"
+- **Clean open-source Android explorer with SMB/SFTP:** [Material Files](https://github.com/zhanghai/MaterialFiles) — Lightweight Material Design without ads or trackers.
+- **Zero-network privacy on Android:** [Fossify File Manager](https://github.com/FossifyOrg/File-Manager) — Open-source and requests no internet permission.
+- **Power-user dual-pane on Android:** [MiXplorer](https://mixplorer.com) (freeware) or [Solid Explorer](https://neatbytes.com/solidexplorer) (freemium).
+- **Network shares & NAS access on iOS/Android:** [Owlfiles](https://www.skyjos.com/owlfiles) — Strong SMB/NFS/SFTP/WebDAV support across devices.
+- **All-in-one iOS/iPadOS file & media hub:** [Documents](https://readdle.com/documents).
+
 ---
 
 ## Navigation Styles Explained
