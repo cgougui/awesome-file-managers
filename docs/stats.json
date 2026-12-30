@@ -1,4 +1,221 @@
 {
-  "updatedAt": null,
-  "repos": {}
+  "updatedAt": "2026-12-30T08:29:46.125Z",
+  "repos": {
+    "broot": {
+      "repo": "Canop/broot",
+      "stars": 13312,
+      "pushedAt": "2026-12-27T20:24:33Z",
+      "releaseTag": "v1.63.0",
+      "releaseAt": "2026-12-12T15:30:46Z",
+      "language": "Rust"
+    },
+    "clifm": {
+      "repo": "leo-arch/clifm",
+      "stars": 1750,
+      "pushedAt": "2026-12-28T15:12:02Z",
+      "releaseTag": "v1.29",
+      "releaseAt": "2026-09-18T20:47:17Z",
+      "language": "C"
+    },
+    "Far Manager": {
+      "repo": "FarGroup/FarManager",
+      "stars": 2287,
+      "pushedAt": "2026-12-28T19:40:12Z",
+      "releaseTag": "ci/v3.0.6773.5102",
+      "releaseAt": "2026-12-28T19:40:13Z",
+      "language": "C++"
+    },
+    "Joshuto": {
+      "repo": "kamiyaa/joshuto",
+      "stars": 3752,
+      "pushedAt": "2026-10-26T03:51:12Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "Rust"
+    },
+    "lf": {
+      "repo": "gokcehan/lf",
+      "stars": 9652,
+      "pushedAt": "2026-12-14T02:14:21Z",
+      "releaseTag": "r42",
+      "releaseAt": "2026-07-31T07:16:17Z",
+      "language": "Go"
+    },
+    "Midnight Commander": {
+      "repo": "MidnightCommander/mc",
+      "stars": 1097,
+      "pushedAt": "2026-12-29T13:34:30Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "C"
+    },
+    "nnn": {
+      "repo": "jarun/nnn",
+      "stars": 22222,
+      "pushedAt": "2026-12-29T19:40:34Z",
+      "releaseTag": "v5.3",
+      "releaseAt": "2026-08-15T14:12:16Z",
+      "language": "C"
+    },
+    "ranger": {
+      "repo": "ranger/ranger",
+      "stars": 17490,
+      "pushedAt": "2026-11-26T18:00:21Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "Python"
+    },
+    "superfile": {
+      "repo": "yorukot/superfile",
+      "stars": 24302,
+      "pushedAt": "2026-12-30T07:29:17Z",
+      "releaseTag": "v1.6.1",
+      "releaseAt": "2026-11-20T18:37:40Z",
+      "language": "Go"
+    },
+    "vifm": {
+      "repo": "vifm/vifm",
+      "stars": 3307,
+      "pushedAt": "2026-12-28T19:35:28Z",
+      "releaseTag": "v0.14.5",
+      "releaseAt": "2026-10-20T17:55:48Z",
+      "language": "C"
+    },
+    "xplr": {
+      "repo": "sayanarijit/xplr",
+      "stars": 4878,
+      "pushedAt": "2026-11-17T16:52:03Z",
+      "releaseTag": "v1.2.2",
+      "releaseAt": "2026-10-25T18:24:32Z",
+      "language": "Rust"
+    },
+    "Yazi": {
+      "repo": "sxyazi/yazi",
+      "stars": 44391,
+      "pushedAt": "2026-12-29T15:56:16Z",
+      "releaseTag": "v26.9.1",
+      "releaseAt": "2026-09-01T08:52:30Z",
+      "language": "Rust"
+    },
+    "Caja": {
+      "repo": "mate-desktop/caja",
+      "stars": 325,
+      "pushedAt": "2026-12-27T20:41:40Z",
+      "releaseTag": "v1.29.2",
+      "releaseAt": "2026-11-27T09:37:58Z",
+      "language": "C"
+    },
+    "Nemo": {
+      "repo": "linuxmint/nemo",
+      "stars": 1606,
+      "pushedAt": "2026-12-14T13:55:50Z",
+      "releaseTag": "master.mint27",
+      "releaseAt": "2026-12-14T13:55:51Z",
+      "language": "C"
+    },
+    "PCManFM-Qt": {
+      "repo": "lxqt/pcmanfm-qt",
+      "stars": 587,
+      "pushedAt": "2026-12-29T13:47:35Z",
+      "releaseTag": "2.5.0",
+      "releaseAt": "2026-11-03T13:08:14Z",
+      "language": "C++"
+    },
+    "Explorer++": {
+      "repo": "derceg/explorerplusplus",
+      "stars": 3376,
+      "pushedAt": "2026-12-27T02:14:04Z",
+      "releaseTag": "version-1.4.0",
+      "releaseAt": "2024-01-28T15:17:24Z",
+      "language": "C++"
+    },
+    "Files": {
+      "repo": "files-community/Files",
+      "stars": 47626,
+      "pushedAt": "2026-12-30T07:46:43Z",
+      "releaseTag": "v4.4",
+      "releaseAt": "2026-12-06T20:51:19Z",
+      "language": "C#"
+    },
+    "Nimble Commander": {
+      "repo": "mikekazakov/nimble-commander",
+      "stars": 793,
+      "pushedAt": "2026-11-07T18:29:58Z",
+      "releaseTag": "v1.9.0",
+      "releaseAt": "2026-11-01T18:41:30Z",
+      "language": "C++"
+    },
+    "Double Commander": {
+      "repo": "doublecmd/doublecmd",
+      "stars": 4997,
+      "pushedAt": "2026-12-29T14:31:11Z",
+      "releaseTag": "v1.2.13",
+      "releaseAt": "2026-12-26T10:29:34Z",
+      "language": "Pascal"
+    },
+    "muCommander": {
+      "repo": "mucommander/mucommander",
+      "stars": 1303,
+      "pushedAt": "2026-12-30T04:37:53Z",
+      "releaseTag": "1.6.2-1",
+      "releaseAt": "2026-05-14T15:25:55Z",
+      "language": "Java"
+    },
+    "Spacedrive": {
+      "repo": "spacedriveapp/spacedrive",
+      "stars": 39997,
+      "pushedAt": "2026-12-29T03:47:55Z",
+      "releaseTag": "0.4.3",
+      "releaseAt": "2025-03-24T14:16:59Z",
+      "language": "Rust"
+    },
+    "Cloud Commander": {
+      "repo": "coderaiser/cloudcmd",
+      "stars": 2049,
+      "pushedAt": "2026-12-29T23:56:49Z",
+      "releaseTag": "v20.0.4",
+      "releaseAt": "2026-12-28T23:43:32Z",
+      "language": "JavaScript"
+    },
+    "Copyparty": {
+      "repo": "9001/copyparty",
+      "stars": 47805,
+      "pushedAt": "2026-12-06T14:14:35Z",
+      "releaseTag": "v1.20.29",
+      "releaseAt": "2026-12-04T23:25:51Z",
+      "language": "Python"
+    },
+    "Dufs": {
+      "repo": "sigoden/dufs",
+      "stars": 11397,
+      "pushedAt": "2026-12-30T03:36:55Z",
+      "releaseTag": "v0.49.0",
+      "releaseAt": "2026-12-25T05:02:04Z",
+      "language": "Rust"
+    },
+    "elFinder": {
+      "repo": "Studio-42/elFinder",
+      "stars": 4817,
+      "pushedAt": "2026-08-03T12:51:31Z",
+      "releaseTag": "2.1.70",
+      "releaseAt": "2026-08-03T12:54:01Z",
+      "language": "JavaScript"
+    },
+    "FileBrowser": {
+      "repo": "filebrowser/filebrowser",
+      "stars": 35790,
+      "pushedAt": "2026-07-31T10:06:58Z",
+      "releaseTag": "v2.63.23",
+      "releaseAt": "2026-07-27T20:03:21Z",
+      "language": "Go"
+    },
+    "Tiny File Manager": {
+      "repo": "prasathmani/tinyfilemanager",
+      "stars": 6045,
+      "pushedAt": "2026-07-20T03:40:58Z",
+      "releaseTag": "2.6",
+      "releaseAt": "2024-11-05T00:22:30Z",
+      "language": "PHP"
+    }
+  }
 }
