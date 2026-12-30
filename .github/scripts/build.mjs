@@ -1,13 +1,17 @@
-// Generates the finder data and comparison tables from tools.json, and checks the
+// Generates the finder data from tools.json, and checks the
 // handwritten files against it.
 //
 //   node .github/scripts/build.mjs          write generated content, then check
 //   node .github/scripts/build.mjs --check  change nothing, fail if anything is out of date
+//   add --pr                                only warn when README.md and tools.json differ, so
+//                                           contributors can edit the README alone
 import fs from "node:fs";
 import { SECTIONS, LICENSES, FEATURES, OSES, loadTools } from "./tools.mjs";
 
 const checkOnly = process.argv.includes("--check");
+const readmeOnlyOk = process.argv.includes("--pr");
 const errors = [];
+const mismatches = [];
 const tools = loadTools();
 const total = tools.length;
 const read = (file) => fs.readFileSync(file, "utf8");
@@ -50,8 +54,10 @@ function replaceOnce(text, pattern, replacement, what) {
 }
 
 function buildFinder(html) {
-  const rows = tools.map(({ name, url, section, os, features, tags, license, install, desc, matrix }) =>
-    "      " + JSON.stringify({ name, url, category: SECTIONS[section].category, section, layout: matrix.layout, os, features, tags, license, install, desc }).replace(/</g, "\\u003c"));
+  const rows = tools.map(({ name, url, section, os, features, tags, license, install, desc, matrix }) => {
+    const details = Object.fromEntries(Object.entries(SECTIONS[section].columns).map(([key, label]) => [label, matrix[key]]));
+    return "      " + JSON.stringify({ name, url, category: SECTIONS[section].category, section, layout: matrix.layout, os, features, tags, license, install, desc, details }).replace(/</g, "\\u003c");
+  });
   const block = `const APPS = [\n${rows.join(",\n")}\n    ];`;
   html = replaceOnce(html, /(\/\/ BEGIN GENERATED TOOLS[^\n]*\n)[\s\S]*?( *\/\/ END GENERATED TOOLS)/, (_, a, b) => `${a}    ${block}\n${b}`, "finder data markers");
   html = replaceOnce(html, /(Filter and compare )\d+/, `$1${total}`, "finder meta description");
@@ -65,17 +71,6 @@ function buildFinder(html) {
   return html;
 }
 
-function buildComparison(md) {
-  for (const [section, { columns }] of Object.entries(SECTIONS)) {
-    const header = ["Name", ...Object.values(columns), "License"];
-    const rows = inSection(section).map((t) => [link(t), ...Object.keys(columns).map((k) => t.matrix[k]), t.license]);
-    const table = [header, header.map(() => ":---"), ...rows].map((r) => `| ${r.join(" | ")} |`).join("\n");
-    const pattern = new RegExp(`(^#{2,3} ${section}\\n\\n)\\|[^\\n]*(?:\\n\\|[^\\n]*)*`, "m");
-    md = replaceOnce(md, pattern, (_, heading) => heading + table, `COMPARISON.md table "${section}"`);
-  }
-  return md;
-}
-
 function output(file, transform) {
   const before = read(file);
   const after = transform(before);
@@ -86,6 +81,8 @@ function output(file, transform) {
     console.log(`Updated ${file}`);
   }
 }
+
+const ENTRY = new RegExp(`^- \\[[^\\]]+\\]\\(https?://[^\\s)]+[^\\s)/]\\) - .+ \\((${LICENSES.join("|")})\\)\\.$`);
 
 // The README is handwritten, so it is only ever checked.
 function checkReadme() {
@@ -100,29 +97,19 @@ function checkReadme() {
   for (const name of Object.keys(SECTIONS)) {
     const expected = inSection(name).map((t) => `- ${link(t)} - ${t.desc.replace(/\.$/, "")} (${t.license}).`);
     const actual = listed[name] ?? [];
-    for (const l of expected) if (!actual.includes(l)) errors.push(`README.md, ${name}: missing or different, expected:\n    ${l}`);
-    for (const l of actual) if (!expected.includes(l)) errors.push(`README.md, ${name}: not in tools.json:\n    ${l}`);
+    for (const l of expected) if (!actual.includes(l)) mismatches.push(`README.md, ${name}: missing or different, expected:\n    ${l}`);
+    for (const l of actual) if (!expected.includes(l)) mismatches.push(`README.md, ${name}: not in tools.json:\n    ${l}`);
+    for (const l of actual) if (!ENTRY.test(l)) errors.push(`README.md, ${name}: use "- [Name](link) - Description (License).":\n    ${l}`);
     const names = actual.map((l) => l.match(/\[([^\]]+)\]/)?.[1] ?? l);
     const sorted = [...names].sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
     if (names.join() !== sorted.join()) errors.push(`README.md, ${name}: entries are not in alphabetical order`);
   }
-  if (!md.includes(`[Filter ${total} tools]`)) errors.push(`README.md: the finder link should say "Filter ${total} tools"`);
 }
 
 function checkGuide() {
   const known = new Set(tools.map((t) => t.url));
   for (const [, name, url] of read("GUIDE.md").matchAll(/\[([^\]]+)\]\((https?:[^)]+)\)/g)) {
     if (!url.includes("cgougui.github.io") && !known.has(url)) errors.push(`GUIDE.md: ${name} (${url}) is not in tools.json`);
-  }
-}
-
-// Map labels are shortened ("Total Cmd", "Caja / Nemo"), so match them as part of a tool name.
-function checkLandscape() {
-  for (const [, label] of read("docs/landscape.svg").matchAll(/class="pill-\w+-text"[^>]*>([^<]+)</g)) {
-    for (const part of label.split(" / ")) {
-      const name = part.replace(/\bCmd\b/, "Commander");
-      if (!tools.some((t) => t.name.includes(name))) errors.push(`docs/landscape.svg: "${part}" is not in tools.json`);
-    }
   }
 }
 
@@ -133,16 +120,17 @@ function checkBanner() {
 }
 
 function finish() {
+  if (!readmeOnlyOk) errors.push(...mismatches);
+  else if (mismatches.length) console.log(`::warning::README.md and tools.json differ. A maintainer will update tools.json after merging.\n${mismatches.join("\n")}`);
   if (errors.length) {
     console.error(`${errors.length} problem(s):\n` + errors.map((e) => `- ${e}`).join("\n"));
     process.exit(1);
   }
-  console.log(`OK: ${total} tools, everything matches tools.json`);
+  if (!readmeOnlyOk || !mismatches.length) console.log(`OK: ${total} tools, everything matches tools.json`);
 }
 
 validate();
 output("docs/index.html", buildFinder);
-output("COMPARISON.md", buildComparison);
 output("GUIDE.md", (md) => replaceOnce(md, /(With )\d+( active file managers)/, `$1${total}$2`, "GUIDE.md count"));
 output(".github/social-preview.html", (html) => {
   const next = replaceOnce(html, /(<p>)\d+( tools)/, `$1${total}$2`, "social preview count");
@@ -151,6 +139,5 @@ output(".github/social-preview.html", (html) => {
 });
 checkReadme();
 checkGuide();
-checkLandscape();
 checkBanner();
 finish();

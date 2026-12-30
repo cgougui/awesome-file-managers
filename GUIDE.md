@@ -2,10 +2,6 @@
 
 With 58 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
 
-## Ecosystem Landscape
-
-![File Manager Ecosystem Landscape](docs/landscape.svg)
-
 ## Quick Decision Paths
 
 ### 1. "I live in the terminal (SSH, Vim keybindings, speed)"
@@ -91,5 +87,5 @@ Switching file managers is mostly about muscle memory. Here is how core file-man
 
 ## Next Steps
 
-- Compare features side-by-side in the [Feature Comparison Matrix](COMPARISON.md).
+- Filter and compare tools in the [Interactive Finder](https://cgougui.github.io/awesome-file-managers/#finder).
 - Browse the full alphabetical directory in the [README](README.md).

@@ -35,8 +35,12 @@ Ensure your pull request adheres to the following guidelines:
 - **Links:** Link to the official project website or canonical source repository, without trailing slashes (e.g., `https://example.com`, not `https://example.com/`).
 - **Alphabetical order:** Place each new entry in alphabetical order within the most appropriate section. If an app supports multiple desktop OSes, put it under `Cross-platform`.
 - **Polish:** Check spelling and grammar, and remove any trailing whitespace.
-- **Update the data:** Add the same entry to [`tools.json`](tools.json), copying the shape of a tool in the same section. Then run `node .github/scripts/build.mjs`, which updates the finder and comparison matrix and tells you if the README doesn't match. Don't edit `COMPARISON.md` tables or the finder's tool list by hand. If you can't run it, open the pull request anyway and a maintainer will finish it.
+- **README only:** You only need to edit `README.md`. A maintainer adds the entry to the finder after merging.
 - **Lint locally:** Run `npx awesome-lint` before opening your pull request to verify formatting and links.
+
+## For Maintainers
+
+After merging a new, changed, or removed entry, make the same change in [`tools.json`](tools.json), then run `node .github/scripts/build.mjs` to update the finder. The lint check on `main` fails until both match.
 
 ## Badge for Listed Projects
 

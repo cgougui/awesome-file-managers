@@ -6,9 +6,7 @@ File managers are among the most frequently used tools on any computer. Every en
 
 [![A file manager window browsing this list in Miller columns](docs/banner.svg)](https://cgougui.github.io/awesome-file-managers)
 
-| Interactive Finder                                                                                                             | Decision Guide                                                                         | Comparison Matrix                                                                          |
-| :----------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
-| [Filter 58 tools](https://cgougui.github.io/awesome-file-managers/#finder) by OS, layout, and license, or take the 3-step quiz | [How to Choose](GUIDE.md) by workflow, with an ecosystem map and shortcut translations | [Side-by-side matrix](COMPARISON.md) of layouts, terminals, remote protocols, and licenses |
+Not sure where to start? Use the [interactive finder](https://cgougui.github.io/awesome-file-managers/#finder) to filter by OS, layout, and license, or take its 3-step quiz.
 
 ## Contents
 

@@ -5,7 +5,7 @@ export const TOOLS_PATH = "tools.json";
 
 const REMOTE_COLUMNS = { platforms: "Platforms", layout: "Layout Style", terminal: "Embedded Terminal", remote: "Remote Protocols" };
 
-// Section -> finder category and COMPARISON.md columns (Name and License are added automatically).
+// Section -> finder category, and the labels for the "matrix" fields shown on its cards.
 export const SECTIONS = {
   "Terminal": { category: "Terminal", columns: { platforms: "Platforms", layout: "Layout Style", shell: "Embedded / Shell Access", extensibility: "Extensibility" } },
   "Linux": { category: "Desktop", columns: REMOTE_COLUMNS },
