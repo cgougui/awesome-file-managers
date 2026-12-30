@@ -8,7 +8,7 @@ File managers are among the most frequently used tools on any computer. Every en
 
 | Interactive Finder                                                                                                             | Decision Guide                                                                         | Comparison Matrix                                                                          |
 | :----------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
-| [Filter 60 tools](https://cgougui.github.io/awesome-file-managers/#finder) by OS, layout, and license, or take the 3-step quiz | [How to Choose](GUIDE.md) by workflow, with an ecosystem map and shortcut translations | [Side-by-side matrix](COMPARISON.md) of layouts, terminals, remote protocols, and licenses |
+| [Filter 58 tools](https://cgougui.github.io/awesome-file-managers/#finder) by OS, layout, and license, or take the 3-step quiz | [How to Choose](GUIDE.md) by workflow, with an ecosystem map and shortcut translations | [Side-by-side matrix](COMPARISON.md) of layouts, terminals, remote protocols, and licenses |
 
 ## Contents
 
@@ -57,7 +57,6 @@ File managers are among the most frequently used tools on any computer. Every en
 
 ### Windows
 
-- [Arke](https://github.com/Koimsurai/Arke) - GPU-accelerated Windows file explorer alternative built in Rust with GPUI (Open Source).
 - [Directory Opus](https://www.gpsoft.com.au) - Configurable Explorer replacement with dual-pane layouts and scripting support (Commercial).
 - [Explorer++](https://explorerplusplus.com) - Lightweight, tabbed Windows Explorer alternative (Open Source).
 - [File Pilot](https://filepilot.tech) - Native, hardware-accelerated Windows file explorer alternative focused on speed and keyboard workflows (Commercial).
@@ -83,7 +82,6 @@ File managers are among the most frequently used tools on any computer. Every en
 
 - [Double Commander](https://doublecmd.sourceforge.io) - Dual-pane file manager inspired by Total Commander, written in Object Pascal (Open Source).
 - [muCommander](https://www.mucommander.com) - Java-based dual-pane file manager with support for multiple remote protocols (Open Source).
-- [RustyFiles](https://github.com/gelenmedya/rustyfiles) - Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O (Open Source).
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - Modern cross-platform file manager with smart search, tabs, and customizable workspaces (Open Source).
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device file explorer indexing local and cloud files into one library, written in Rust (Open Source).
 

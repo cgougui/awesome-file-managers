@@ -1,6 +1,6 @@
 # How to Choose a File Manager
 
-With 60 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
+With 58 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
 
 ## Ecosystem Landscape
 
@@ -27,7 +27,6 @@ With 60 active file managers across terminal, desktop, web, and mobile, picking 
 
 ### 3. "I want a better Windows Explorer replacement"
 - **Open-source modern Explorer UI:** [Files](https://files.community) — Familiar Windows 11 aesthetic with tabs, dual panes, and tags.
-- **GPU-accelerated Rust explorer:** [Arke](https://github.com/Koimsurai/Arke) — Built with GPUI to stay responsive on large folders and sleeping network drives.
 - **Pure speed & hardware-accelerated responsiveness:** [File Pilot](https://filepilot.tech) — Built from the ground up for instant navigation and keyboard control.
 - **Maximum customization & scripting:** [Directory Opus](https://www.gpsoft.com.au) — Deeply configurable layouts, metadata tools, and automation.
 - **Classic dual-pane keyboard commander:** [Total Commander](https://www.ghisler.com), [Multi Commander](https://multicommander.com) (freeware), or [Double Commander](https://doublecmd.sourceforge.io) (open source).
@@ -46,7 +45,6 @@ With 60 active file managers across terminal, desktop, web, and mobile, picking 
 - **Modern UI with smart search & workspaces:** [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) — Open-source cross-platform explorer with customizable tabs and smart search.
 - **Unified file index across multiple devices/clouds:** [Spacedrive](https://github.com/spacedriveapp/spacedrive) — Open-source Rust explorer treating multiple drives and devices as a single library.
 - **Remote-protocol swiss army knife (JVM):** [muCommander](https://www.mucommander.com) — Open-source dual-pane manager supporting FTP, SFTP, SMB, NFS, S3, and WebDAV out of the box.
-- **Non-blocking Rust dual-pane (Windows & macOS):** [RustyFiles](https://github.com/gelenmedya/rustyfiles) — Open-source dual-pane manager designed to avoid UI freezes during heavy I/O.
 - **Terminal-everywhere consistency:** [Yazi](https://github.com/sxyazi/yazi) or [lf](https://github.com/gokcehan/lf) — Ideal if you already live inside a terminal emulator on every OS.
 
 ### 6. "I need web-based access to a NAS, VPS, or self-hosted server"

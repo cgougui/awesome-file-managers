@@ -12,6 +12,7 @@ Every file manager must meet all of these criteria:
 
 - **Usable today:** It has a working public release and documentation or a website that explains what it does.
 - **Actively maintained:** It has had a release or meaningful commits in the past 12 months, and its repository is not archived or deprecated.
+- **At least six months old:** Its first public release or public repository is at least six months old. Newer tools are welcome back once they reach that age.
 - **Established:** It has at least 100 GitHub stars, or independent coverage or a demonstrable user base if it is closed source or hosted elsewhere. Default file managers of major desktop environments also qualify.
 - **Distinct:** It offers a workflow, platform, or feature set that is useful to people choosing between the listed tools.
 

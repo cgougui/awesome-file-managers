@@ -145,14 +145,6 @@
       "releaseAt": "2026-11-03T13:08:14Z",
       "language": "C++"
     },
-    "Arke": {
-      "repo": "Koimsurai/Arke",
-      "stars": 32468,
-      "pushedAt": "2026-12-29T14:45:33Z",
-      "releaseTag": "v0.15.2",
-      "releaseAt": "2026-12-28T05:11:25Z",
-      "language": "Rust"
-    },
     "Explorer++": {
       "repo": "derceg/explorerplusplus",
       "stars": 3377,
@@ -200,14 +192,6 @@
       "releaseTag": "1.6.2-1",
       "releaseAt": "2026-05-14T15:25:55Z",
       "language": "Java"
-    },
-    "RustyFiles": {
-      "repo": "gelenmedya/rustyfiles",
-      "stars": 27149,
-      "pushedAt": "2026-12-30T14:29:57Z",
-      "releaseTag": "v1.3.5",
-      "releaseAt": "2026-12-28T08:03:19Z",
-      "language": "Rust"
     },
     "Sigma File Manager": {
       "repo": "aleksey-hoffman/sigma-file-manager",

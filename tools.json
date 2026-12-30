@@ -451,26 +451,6 @@
     }
   },
   {
-    "name": "Arke",
-    "url": "https://github.com/Koimsurai/Arke",
-    "repo": "Koimsurai/Arke",
-    "section": "Windows",
-    "license": "Open Source",
-    "desc": "GPU-accelerated Windows file explorer alternative built in Rust with GPUI.",
-    "os": ["Windows"],
-    "features": [],
-    "tags": ["Rust", "GPUI", "Tabs"],
-    "install": {
-      "cmd": "cargo install --git https://github.com/Koimsurai/Arke.git"
-    },
-    "matrix": {
-      "platforms": "Windows",
-      "layout": "Single-pane + Tabs",
-      "terminal": "No",
-      "remote": "Network shares"
-    }
-  },
-  {
     "name": "Directory Opus",
     "url": "https://www.gpsoft.com.au",
     "section": "Windows",
@@ -838,26 +818,6 @@
       "layout": "Dual-pane + Tabs",
       "terminal": "No",
       "remote": "FTP, SFTP, SMB, NFS, S3, WebDAV"
-    }
-  },
-  {
-    "name": "RustyFiles",
-    "url": "https://github.com/gelenmedya/rustyfiles",
-    "repo": "gelenmedya/rustyfiles",
-    "section": "Cross-platform",
-    "license": "Open Source",
-    "desc": "Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O.",
-    "os": ["macOS", "Windows"],
-    "features": ["dual-pane"],
-    "tags": ["Rust", "Non-blocking I/O"],
-    "install": {
-      "cmd": "brew install --cask gelenmedya/rustyfiles/rustyfiles"
-    },
-    "matrix": {
-      "platforms": "macOS, Windows",
-      "layout": "Dual-pane",
-      "terminal": "Terminal launch",
-      "remote": "Network shares"
     }
   },
   {

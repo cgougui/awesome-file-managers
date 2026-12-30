@@ -30,7 +30,6 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Double Commander](https://doublecmd.sourceforge.io) | Linux, macOS, Windows | Dual-pane + Tabs | Terminal launch | FTP / SFTP (Plugin) | Open Source |
 | [muCommander](https://www.mucommander.com) | Linux, macOS, Windows | Dual-pane + Tabs | No | FTP, SFTP, SMB, NFS, S3, WebDAV | Open Source |
-| [RustyFiles](https://github.com/gelenmedya/rustyfiles) | macOS, Windows | Dual-pane | Terminal launch | Network shares | Open Source |
 | [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) | Linux, macOS, Windows | Single / Split + Tabs | No | Network shares | Open Source |
 | [Spacedrive](https://github.com/spacedriveapp/spacedrive) | Linux, macOS, Windows | Library / Multi-view | No | Cross-device P2P / Cloud | Open Source |
 
@@ -52,7 +51,6 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 
 | Name | Platforms | Layout Style | Embedded Terminal | Remote Protocols | License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Arke](https://github.com/Koimsurai/Arke) | Windows | Single-pane + Tabs | No | Network shares | Open Source |
 | [Directory Opus](https://www.gpsoft.com.au) | Windows | Dual-pane + Tabs | CLI / Scripting | FTP, SFTP (Pro) | Commercial |
 | [Explorer++](https://explorerplusplus.com) | Windows | Single-pane + Tabs | No | Windows shares | Open Source |
 | [File Pilot](https://filepilot.tech) | Windows | Multi-pane + Tabs | Terminal launch | Windows shares | Commercial |
