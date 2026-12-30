@@ -11,6 +11,7 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [broot](https://github.com/Canop/broot) | Linux, macOS, Windows | Tree + Fuzzy (optional multi-panel) | Shell verbs / subshell | Config + verbs | Open Source |
 | [clifm](https://github.com/leo-arch/clifm) | Linux, macOS, BSD | Shell prompt (non-TUI) | Native shell | Plugins | Open Source |
 | [Far Manager](https://www.farmanager.com) | Windows | Dual-pane | Built-in console | Plugins / Lua macros | Open Source |
+| [far2l](https://github.com/elfmz/far2l) | Linux, macOS, BSD | Dual-pane | Built-in terminal | Plugins / Python | Open Source |
 | [Joshuto](https://github.com/kamiyaa/joshuto) | Linux, macOS | Miller columns | Shell commands | TOML config | Open Source |
 | [lf](https://github.com/gokcehan/lf) | Linux, macOS, Windows, BSD | Miller columns | Shell commands | Shell scripts | Open Source |
 | [Midnight Commander](https://midnight-commander.org) | Linux, macOS, Windows, BSD | Dual-pane | Built-in subshell | ExtFS / scripts | Open Source |
@@ -38,7 +39,9 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | Name | Platforms | Layout Style | Embedded Terminal | Remote Protocols | License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Caja](https://github.com/mate-desktop/caja) | Linux (MATE) | Single / Split + Tabs | Extension | GVFS (SFTP, SMB, FTP) | Open Source |
+| [COSMIC Files](https://github.com/pop-os/cosmic-files) | Linux (COSMIC) | Single-pane + Tabs | Open terminal action | GVFS (SFTP, SMB, FTP, WebDAV) | Open Source |
 | [Dolphin](https://apps.kde.org/dolphin) | Linux (KDE) | Split view + Tabs | Yes (Konsole) | KIO (SFTP, SMB, FTP, WebDAV) | Open Source |
+| [elementary Files](https://github.com/elementary/files) | Linux (Pantheon) | Single-pane / Miller columns + Tabs | Open terminal action | GVFS (SFTP, SMB, FTP, WebDAV, AFP) | Open Source |
 | [Files (Nautilus)](https://apps.gnome.org/Nautilus) | Linux (GNOME) | Single-pane + Tabs | Extension | GVFS (SFTP, SMB, FTP, WebDAV) | Open Source |
 | [Krusader](https://krusader.org) | Linux (KDE) | Dual-pane + Tabs | Yes (Konsole) | KIO (SFTP, SMB, FTP) | Open Source |
 | [Nemo](https://github.com/linuxmint/nemo) | Linux (Cinnamon) | Split view + Tabs | Extension | GVFS (SFTP, SMB, FTP) | Open Source |
@@ -58,6 +61,7 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [Multi Commander](https://multicommander.com) | Windows | Dual-pane + Tabs | Command line | FTP / SFTP | Freeware |
 | [OneCommander](https://onecommander.com) | Windows | Dual-pane / Miller columns + Tabs | Open terminal action | Windows shares | Freemium |
 | [Total Commander](https://www.ghisler.com) | Windows | Dual-pane + Tabs | Command line | FTP / SFTP (Plugin) | Commercial |
+| [WinSCP](https://winscp.net) | Windows | Dual-pane or Explorer-style + Tabs | CLI / Scripting | SFTP, SCP, FTP, S3, WebDAV | Open Source |
 | [XYplorer](https://www.xyplorer.com) | Windows | Dual-pane + Tabs | Command line | Windows shares | Commercial |
 
 ### macOS
@@ -69,6 +73,7 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [ForkLift](https://binarynights.com) | macOS | Dual-pane + Tabs | Open terminal action | SFTP, FTP, S3, SMB, WebDAV | Commercial |
 | [Marta](https://marta.sh) | macOS | Dual-pane + Tabs | Action / terminal | No | Freeware |
 | [Nimble Commander](https://github.com/mikekazakov/nimble-commander) | macOS | Dual-pane + Tabs | Yes | SFTP, FTP, WebDAV | Open Source |
+| [Path Finder](https://cocoatech.io) | macOS | Dual-pane + Tabs | Yes | Upload only (SFTP, FTP, S3, cloud) | Commercial |
 | [QSpace](https://qspace.awehunt.com) | macOS | Multi-pane (up to 4) + Tabs | Open terminal action | SFTP, FTP, S3, SMB, WebDAV | Freemium |
 
 ## Web-based
@@ -79,6 +84,8 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [Copyparty](https://github.com/9001/copyparty) | Python | Single-pane web UI | Media/text viewer | HTTP, WebDAV | Open Source |
 | [Dufs](https://github.com/sigoden/dufs) | Rust | Single-pane web UI | Text viewer/editor | HTTP, WebDAV | Open Source |
 | [elFinder](https://github.com/Studio-42/elFinder) | JS / PHP | Desktop-style web UI | File editor | HTTP / Connectors | Open Source |
+| [FileBrowser Quantum](https://github.com/gtsteffaniak/filebrowser) | Go | Single-pane web UI | Text editor | HTTP, WebDAV | Open Source |
+| [Filestash](https://github.com/mickael-kerjean/filestash) | Go | Single-pane web UI | File viewers + editor | SFTP, S3, SMB, WebDAV, FTP, NFS | Open Source |
 | [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) | PHP | Single-pane web UI | Code editor | HTTP | Open Source |
 
 ## Mobile
@@ -92,6 +99,7 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [MiXplorer](https://mixplorer.com) | Android | Dual-pane + Tabs | SMB, SFTP, FTP, WebDAV, Cloud | Root explorer | Freeware |
 | [Owlfiles](https://www.skyjos.com/owlfiles) | iOS, Android | Dual-pane + Tabs | SMB, NFS, SFTP, FTP, WebDAV, Cloud | Files app / SAF | Freemium |
 | [Solid Explorer](https://neatbytes.com/solidexplorer) | Android | Dual-pane | SMB, SFTP, FTP, WebDAV, Cloud | Root explorer | Freemium |
+| [X-plore](https://www.lonelycatgames.com/apps/xplore) | Android | Dual-pane + Tree | SMB, SFTP, FTP, WebDAV, Cloud | Root explorer | Freemium |
 
 ---
 

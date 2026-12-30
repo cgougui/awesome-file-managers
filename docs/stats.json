@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:24:02.862Z",
+  "updatedAt": "2026-12-30T14:37:00.011Z",
   "repos": {
     "broot": {
       "repo": "Canop/broot",
@@ -23,6 +23,14 @@
       "pushedAt": "2026-12-30T12:05:13Z",
       "releaseTag": "ci/v3.0.6773.5105",
       "releaseAt": "2026-12-30T12:05:14Z",
+      "language": "C++"
+    },
+    "far2l": {
+      "repo": "elfmz/far2l",
+      "stars": 2256,
+      "pushedAt": "2026-12-29T06:05:25Z",
+      "releaseTag": "v_2.9.1",
+      "releaseAt": "2026-10-07T19:35:47Z",
       "language": "C++"
     },
     "Joshuto": {
@@ -105,6 +113,22 @@
       "releaseAt": "2026-11-27T09:37:58Z",
       "language": "C"
     },
+    "COSMIC Files": {
+      "repo": "pop-os/cosmic-files",
+      "stars": 328,
+      "pushedAt": "2026-12-29T21:56:09Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "Rust"
+    },
+    "elementary Files": {
+      "repo": "elementary/files",
+      "stars": 370,
+      "pushedAt": "2026-12-08T21:26:47Z",
+      "releaseTag": "7.3.3",
+      "releaseAt": "2026-10-08T23:36:16Z",
+      "language": "Vala"
+    },
     "Nemo": {
       "repo": "linuxmint/nemo",
       "stars": 1606,
@@ -123,7 +147,7 @@
     },
     "Arke": {
       "repo": "Koimsurai/Arke",
-      "stars": 32448,
+      "stars": 32468,
       "pushedAt": "2026-12-29T14:45:33Z",
       "releaseTag": "v0.15.2",
       "releaseAt": "2026-12-28T05:11:25Z",
@@ -131,7 +155,7 @@
     },
     "Explorer++": {
       "repo": "derceg/explorerplusplus",
-      "stars": 3376,
+      "stars": 3377,
       "pushedAt": "2026-12-27T02:14:04Z",
       "releaseTag": "version-1.4.0",
       "releaseAt": "2024-01-28T15:17:24Z",
@@ -144,6 +168,14 @@
       "releaseTag": "v4.4",
       "releaseAt": "2026-12-06T20:51:19Z",
       "language": "C#"
+    },
+    "WinSCP": {
+      "repo": "winscp/winscp",
+      "stars": 4056,
+      "pushedAt": "2026-12-29T23:33:09Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "C"
     },
     "Nimble Commander": {
       "repo": "mikekazakov/nimble-commander",
@@ -171,8 +203,8 @@
     },
     "RustyFiles": {
       "repo": "gelenmedya/rustyfiles",
-      "stars": 27137,
-      "pushedAt": "2026-12-30T14:18:42Z",
+      "stars": 27149,
+      "pushedAt": "2026-12-30T14:29:57Z",
       "releaseTag": "v1.3.5",
       "releaseAt": "2026-12-28T08:03:19Z",
       "language": "Rust"
@@ -188,7 +220,7 @@
     "Spacedrive": {
       "repo": "spacedriveapp/spacedrive",
       "stars": 39995,
-      "pushedAt": "2026-12-30T14:23:06Z",
+      "pushedAt": "2026-12-30T14:31:37Z",
       "releaseTag": "0.4.3",
       "releaseAt": "2025-03-24T14:16:59Z",
       "language": "Rust"
@@ -225,6 +257,22 @@
       "releaseAt": "2026-08-03T12:54:01Z",
       "language": "JavaScript"
     },
+    "FileBrowser Quantum": {
+      "repo": "gtsteffaniak/filebrowser",
+      "stars": 9809,
+      "pushedAt": "2026-12-30T02:44:55Z",
+      "releaseTag": "v2.1.1-stable",
+      "releaseAt": "2026-12-21T23:33:41Z",
+      "language": "Go"
+    },
+    "Filestash": {
+      "repo": "mickael-kerjean/filestash",
+      "stars": 15003,
+      "pushedAt": "2026-12-29T11:03:20Z",
+      "releaseTag": null,
+      "releaseAt": null,
+      "language": "Go"
+    },
     "Tiny File Manager": {
       "repo": "prasathmani/tinyfilemanager",
       "stars": 6044,
@@ -243,7 +291,7 @@
     },
     "Fossify File Manager": {
       "repo": "FossifyOrg/File-Manager",
-      "stars": 1975,
+      "stars": 1976,
       "pushedAt": "2026-12-25T11:59:09Z",
       "releaseTag": "1.6.5",
       "releaseAt": "2026-11-21T17:08:59Z",

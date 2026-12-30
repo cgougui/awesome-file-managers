@@ -8,7 +8,7 @@ File managers are among the most frequently used tools on any computer. Every en
 
 | Interactive Finder                                                                                                            | Decision Guide                                                        | Comparison Matrix                                                                        |
 | :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :--------------------------------------------------------------------------------------- |
-| [Filter 52 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
+| [Filter 60 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
 
 ## Contents
 
@@ -28,6 +28,7 @@ File managers are among the most frequently used tools on any computer. Every en
 - [broot](https://github.com/Canop/broot) - Directory tree navigator with fuzzy search and compact tree overviews (Open Source).
 - [clifm](https://github.com/leo-arch/clifm) - Command-line file manager designed to work like a shell rather than a full-screen TUI (Open Source).
 - [Far Manager](https://www.farmanager.com) - Dual-pane console file manager for Windows with a plugin ecosystem (Open Source).
+- [far2l](https://github.com/elfmz/far2l) - Dual-pane port of Far Manager for Linux and macOS with plugins and remote connections (Open Source).
 - [Joshuto](https://github.com/kamiyaa/joshuto) - Ranger-inspired terminal file manager written in Rust (Open Source).
 - [lf](https://github.com/gokcehan/lf) - Terminal file manager written in Go and configured via shell commands (Open Source).
 - [Midnight Commander](https://midnight-commander.org) - Classic dual-pane text-mode file manager in the Norton Commander tradition (Open Source).
@@ -45,7 +46,9 @@ File managers are among the most frequently used tools on any computer. Every en
 ### Linux
 
 - [Caja](https://github.com/mate-desktop/caja) - Default file manager for the MATE desktop, continuing the GNOME 2 Nautilus lineage (Open Source).
+- [COSMIC Files](https://github.com/pop-os/cosmic-files) - Default file manager for the COSMIC desktop, written in Rust with tabs and network drive support (Open Source).
 - [Dolphin](https://apps.kde.org/dolphin) - KDE file manager featuring split views, tabs, and an integrated terminal (Open Source).
+- [elementary Files](https://github.com/elementary/files) - Default file manager for elementary OS with grid, list, and Miller column views (Open Source).
 - [Files (Nautilus)](https://apps.gnome.org/Nautilus) - Default file manager for the GNOME desktop environment (Open Source).
 - [Krusader](https://krusader.org) - Twin-panel file manager for KDE with archive handling and directory synchronization tools (Open Source).
 - [Nemo](https://github.com/linuxmint/nemo) - Cinnamon's file manager, forked from Nautilus with additional configuration options (Open Source).
@@ -63,6 +66,7 @@ File managers are among the most frequently used tools on any computer. Every en
 - [Multi Commander](https://multicommander.com) - Dual-pane Windows file manager with tabs, scripting, and built-in file viewers (Freeware).
 - [OneCommander](https://onecommander.com) - Windows file manager supporting Miller columns and dual-pane layouts (Freemium).
 - [Total Commander](https://www.ghisler.com) - Dual-pane file manager with an extensive plugin ecosystem (Commercial).
+- [WinSCP](https://winscp.net) - File manager and transfer client for SFTP, FTP, S3, and WebDAV with scripting and directory synchronization (Open Source).
 - [XYplorer](https://www.xyplorer.com) - Tabbed, portable file manager for Windows with scripting support (Commercial).
 
 ### macOS
@@ -72,6 +76,7 @@ File managers are among the most frequently used tools on any computer. Every en
 - [ForkLift](https://binarynights.com) - Dual-pane file manager with built-in remote connections including SFTP and S3 (Commercial).
 - [Marta](https://marta.sh) - Native, extensible dual-pane file manager configured in Lua (Freeware).
 - [Nimble Commander](https://github.com/mikekazakov/nimble-commander) - Native dual-pane file manager for macOS (Open Source).
+- [Path Finder](https://cocoatech.io) - Finder alternative with dual-pane browsing, a built-in terminal, and folder synchronization (Commercial).
 - [QSpace](https://qspace.awehunt.com) - Multi-pane macOS file manager supporting customizable split workspaces and remote servers (Freemium).
 
 ### Cross-platform
@@ -90,6 +95,8 @@ File managers are among the most frequently used tools on any computer. Every en
 - [Copyparty](https://github.com/9001/copyparty) - Portable file server with a web file manager, resumable uploads, and WebDAV support, written in Python (Open Source).
 - [Dufs](https://github.com/sigoden/dufs) - Lightweight file server with a web interface for browsing, uploading, searching, and WebDAV, written in Rust (Open Source).
 - [elFinder](https://github.com/Studio-42/elFinder) - JavaScript file manager for the web with a desktop-style interface (Open Source).
+- [FileBrowser Quantum](https://github.com/gtsteffaniak/filebrowser) - Self-hosted web file manager forked from FileBrowser with indexed search, access control, and link sharing (Open Source).
+- [Filestash](https://github.com/mickael-kerjean/filestash) - Web file manager for existing storage such as SFTP, S3, SMB, and WebDAV, extended through plugins (Open Source).
 - [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) - Single-file PHP web file manager (Open Source).
 
 ## Mobile
@@ -103,6 +110,7 @@ File managers are among the most frequently used tools on any computer. Every en
 - [MiXplorer](https://mixplorer.com) - Fast, customizable dual-pane Android file manager with archive tools and cloud storage support (Freeware).
 - [Owlfiles](https://www.skyjos.com/owlfiles) - Network-focused file manager for iOS and Android supporting SMB, NFS, FTP/SFTP, WebDAV, and cloud drives (Freemium).
 - [Solid Explorer](https://neatbytes.com/solidexplorer) - Dual-pane Android file manager with AES encryption, archive support, and cloud/remote connections (Freemium).
+- [X-plore](https://www.lonelycatgames.com/apps/xplore) - Dual-pane Android file manager with tree view, root access, disk map, and network and cloud connections (Freemium).
 
 ## Related Lists
 

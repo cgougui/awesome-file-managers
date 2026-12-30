@@ -82,8 +82,9 @@
     <rect class="pill-tui" x="310" y="42" width="74" height="28" rx="14"/><text class="pill-tui-text" x="347" y="60" text-anchor="middle">Yazi</text>
   </g>
   <g transform="translate(504, 134)">
-    <rect class="pill-tui" x="10" y="18" width="96" height="28" rx="14"/><text class="pill-tui-text" x="58" y="36" text-anchor="middle">superfile</text>
-    <rect class="pill-tui" x="120" y="18" width="72" height="28" rx="14"/><text class="pill-tui-text" x="156" y="36" text-anchor="middle">vifm</text>
+    <rect class="pill-tui" x="10" y="0" width="96" height="28" rx="14"/><text class="pill-tui-text" x="58" y="18" text-anchor="middle">superfile</text>
+    <rect class="pill-tui" x="120" y="0" width="72" height="28" rx="14"/><text class="pill-tui-text" x="156" y="18" text-anchor="middle">vifm</text>
+    <rect class="pill-tui" x="10" y="42" width="70" height="28" rx="14"/><text class="pill-tui-text" x="45" y="60" text-anchor="middle">far2l</text>
     <rect class="pill-tui" x="206" y="0" width="164" height="28" rx="14"/><text class="pill-tui-text" x="288" y="18" text-anchor="middle">Midnight Commander</text>
     <rect class="pill-tui" x="220" y="42" width="120" height="28" rx="14"/><text class="pill-tui-text" x="280" y="60" text-anchor="middle">Far Manager</text>
   </g>
@@ -115,6 +116,7 @@
     <rect class="pill-cmd" x="0" y="38" width="102" height="28" rx="14"/><text class="pill-cmd-text" x="51" y="56" text-anchor="middle">Double Cmd</text>
     <rect class="pill-cmd" x="110" y="38" width="86" height="28" rx="14"/><text class="pill-cmd-text" x="153" y="56" text-anchor="middle">Krusader</text>
     <rect class="pill-cmd" x="204" y="38" width="68" height="28" rx="14"/><text class="pill-cmd-text" x="238" y="56" text-anchor="middle">Opus</text>
+    <rect class="pill-cmd" x="280" y="38" width="100" height="28" rx="14"/><text class="pill-cmd-text" x="330" y="56" text-anchor="middle">Path Finder</text>
 
     <rect class="pill-cmd" x="0" y="76" width="104" height="28" rx="14"/><text class="pill-cmd-text" x="52" y="94" text-anchor="middle">Nimble Cmd</text>
     <rect class="pill-cmd" x="112" y="76" width="126" height="28" rx="14"/><text class="pill-cmd-text" x="175" y="94" text-anchor="middle">Commander One</text>
@@ -128,8 +130,10 @@
     <rect class="pill-web" x="260" y="14" width="104" height="28" rx="14"/><text class="pill-web-text" x="312" y="32" text-anchor="middle">Copyparty</text>
   </g>
   <g transform="translate(514, 426)">
-    <rect class="pill-web" x="0" y="14" width="96" height="28" rx="14"/><text class="pill-web-text" x="48" y="32" text-anchor="middle">elFinder</text>
-    <rect class="pill-web" x="112" y="14" width="144" height="28" rx="14"/><text class="pill-web-text" x="184" y="32" text-anchor="middle">Cloud Commander</text>
+    <rect class="pill-web" x="0" y="-2" width="96" height="28" rx="14"/><text class="pill-web-text" x="48" y="16" text-anchor="middle">elFinder</text>
+    <rect class="pill-web" x="112" y="-2" width="144" height="28" rx="14"/><text class="pill-web-text" x="184" y="16" text-anchor="middle">Cloud Commander</text>
+    <rect class="pill-web" x="0" y="36" width="96" height="28" rx="14"/><text class="pill-web-text" x="48" y="54" text-anchor="middle">Filestash</text>
+    <rect class="pill-web" x="112" y="36" width="168" height="28" rx="14"/><text class="pill-web-text" x="196" y="54" text-anchor="middle">FileBrowser Quantum</text>
   </g>
 
   <!-- Row 4: Mobile -->

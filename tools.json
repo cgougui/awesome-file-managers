@@ -63,6 +63,26 @@
     }
   },
   {
+    "name": "far2l",
+    "url": "https://github.com/elfmz/far2l",
+    "repo": "elfmz/far2l",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Dual-pane port of Far Manager for Linux and macOS with plugins and remote connections.",
+    "os": ["Linux", "macOS"],
+    "features": ["dual-pane", "terminal", "sftp", "webdav-s3", "plugins"],
+    "tags": ["C++", "Far Manager port", "Python plugins"],
+    "install": {
+      "note": "Linux distro packages / GitHub Releases"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, BSD",
+      "layout": "Dual-pane",
+      "shell": "Built-in terminal",
+      "extensibility": "Plugins / Python"
+    }
+  },
+  {
     "name": "Joshuto",
     "url": "https://github.com/kamiyaa/joshuto",
     "repo": "kamiyaa/joshuto",
@@ -275,6 +295,26 @@
     }
   },
   {
+    "name": "COSMIC Files",
+    "url": "https://github.com/pop-os/cosmic-files",
+    "repo": "pop-os/cosmic-files",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Default file manager for the COSMIC desktop, written in Rust with tabs and network drive support.",
+    "os": ["Linux"],
+    "features": ["sftp", "webdav-s3"],
+    "tags": ["Rust", "COSMIC", "Tabs"],
+    "install": {
+      "note": "Linux distro packages (COSMIC)"
+    },
+    "matrix": {
+      "platforms": "Linux (COSMIC)",
+      "layout": "Single-pane + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "GVFS (SFTP, SMB, FTP, WebDAV)"
+    }
+  },
+  {
     "name": "Dolphin",
     "url": "https://apps.kde.org/dolphin",
     "section": "Linux",
@@ -291,6 +331,26 @@
       "layout": "Split view + Tabs",
       "terminal": "Yes (Konsole)",
       "remote": "KIO (SFTP, SMB, FTP, WebDAV)"
+    }
+  },
+  {
+    "name": "elementary Files",
+    "url": "https://github.com/elementary/files",
+    "repo": "elementary/files",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Default file manager for elementary OS with grid, list, and Miller column views.",
+    "os": ["Linux"],
+    "features": ["miller", "sftp", "webdav-s3"],
+    "tags": ["Vala", "Pantheon", "Miller columns"],
+    "install": {
+      "note": "Linux distro packages (Pantheon)"
+    },
+    "matrix": {
+      "platforms": "Linux (Pantheon)",
+      "layout": "Single-pane / Miller columns + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "GVFS (SFTP, SMB, FTP, WebDAV, AFP)"
     }
   },
   {
@@ -565,6 +625,26 @@
     }
   },
   {
+    "name": "WinSCP",
+    "url": "https://winscp.net",
+    "repo": "winscp/winscp",
+    "section": "Windows",
+    "license": "Open Source",
+    "desc": "File manager and transfer client for SFTP, FTP, S3, and WebDAV with scripting and directory synchronization.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "sftp", "webdav-s3", "plugins"],
+    "tags": ["File transfer", "Scripting", "Sync"],
+    "install": {
+      "cmd": "winget install --id=WinSCP.WinSCP -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane or Explorer-style + Tabs",
+      "terminal": "CLI / Scripting",
+      "remote": "SFTP, SCP, FTP, S3, WebDAV"
+    }
+  },
+  {
     "name": "XYplorer",
     "url": "https://www.xyplorer.com",
     "section": "Windows",
@@ -677,6 +757,25 @@
       "layout": "Dual-pane + Tabs",
       "terminal": "Yes",
       "remote": "SFTP, FTP, WebDAV"
+    }
+  },
+  {
+    "name": "Path Finder",
+    "url": "https://cocoatech.io",
+    "section": "macOS",
+    "license": "Commercial",
+    "desc": "Finder alternative with dual-pane browsing, a built-in terminal, and folder synchronization.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "terminal"],
+    "tags": ["Tabs", "Folder sync", "Cloud upload"],
+    "install": {
+      "cmd": "brew install --cask path-finder"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Yes",
+      "remote": "Upload only (SFTP, FTP, S3, cloud)"
     }
   },
   {
@@ -882,6 +981,46 @@
     }
   },
   {
+    "name": "FileBrowser Quantum",
+    "url": "https://github.com/gtsteffaniak/filebrowser",
+    "repo": "gtsteffaniak/filebrowser",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Self-hosted web file manager forked from FileBrowser with indexed search, access control, and link sharing.",
+    "os": ["Web"],
+    "features": ["webdav-s3"],
+    "tags": ["Go", "FileBrowser fork", "WebDAV", "Multi-user"],
+    "install": {
+      "note": "Docker image or single binary"
+    },
+    "matrix": {
+      "stack": "Go",
+      "layout": "Single-pane web UI",
+      "console": "Text editor",
+      "remote": "HTTP, WebDAV"
+    }
+  },
+  {
+    "name": "Filestash",
+    "url": "https://github.com/mickael-kerjean/filestash",
+    "repo": "mickael-kerjean/filestash",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Web file manager for existing storage such as SFTP, S3, SMB, and WebDAV, extended through plugins.",
+    "os": ["Web"],
+    "features": ["sftp", "webdav-s3", "plugins"],
+    "tags": ["Go", "Storage backends", "Plugins"],
+    "install": {
+      "note": "Docker Compose or Linux binary"
+    },
+    "matrix": {
+      "stack": "Go",
+      "layout": "Single-pane web UI",
+      "console": "File viewers + editor",
+      "remote": "SFTP, S3, SMB, WebDAV, FTP, NFS"
+    }
+  },
+  {
     "name": "Tiny File Manager",
     "url": "https://github.com/prasathmani/tinyfilemanager",
     "repo": "prasathmani/tinyfilemanager",
@@ -1033,6 +1172,25 @@
     "matrix": {
       "platforms": "Android",
       "layout": "Dual-pane",
+      "remote": "SMB, SFTP, FTP, WebDAV, Cloud",
+      "system": "Root explorer"
+    }
+  },
+  {
+    "name": "X-plore",
+    "url": "https://www.lonelycatgames.com/apps/xplore",
+    "section": "Mobile",
+    "license": "Freemium",
+    "desc": "Dual-pane Android file manager with tree view, root access, disk map, and network and cloud connections.",
+    "os": ["Android"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["Tree view", "Root", "Disk map"],
+    "install": {
+      "note": "Google Play"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Dual-pane + Tree",
       "remote": "SMB, SFTP, FTP, WebDAV, Cloud",
       "system": "Root explorer"
     }
