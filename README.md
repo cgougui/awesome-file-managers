@@ -4,7 +4,11 @@
 
 File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders and self-hosted web explorers.
 
-Not sure where to start? Check the [How to Choose Guide](GUIDE.md), compare features in the [Comparison Matrix](COMPARISON.md), or filter options in the [Interactive Finder](https://cgougui.github.io/awesome-file-managers).
+[![File Manager Ecosystem Landscape](docs/landscape.svg)](https://cgougui.github.io/awesome-file-managers)
+
+| Interactive Finder | Decision Guide | Comparison Matrix |
+| :--- | :--- | :--- |
+| [Filter 43 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
 
 ## Contents
 
@@ -18,6 +22,8 @@ Not sure where to start? Check the [How to Choose Guide](GUIDE.md), compare feat
 - [Related Lists](#related-lists)
 
 ## Terminal
+
+*Keyboard-driven TUI and CLI navigators built for speed over local shells and SSH.*
 
 - [broot](https://github.com/Canop/broot) - Directory tree navigator with fuzzy search and compact tree overviews (Open Source).
 - [clifm](https://github.com/leo-arch/clifm) - Command-line file manager designed to work like a shell rather than a full-screen TUI (Open Source).
@@ -33,6 +39,8 @@ Not sure where to start? Check the [How to Choose Guide](GUIDE.md), compare feat
 - [Yazi](https://github.com/sxyazi/yazi) - Async terminal file manager written in Rust with image previews and Lua plugins (Open Source).
 
 ## Desktop
+
+*Graphical file managers ranging from lightweight OS defaults to dual-pane power tools.*
 
 ### Linux
 
@@ -72,6 +80,8 @@ Not sure where to start? Check the [How to Choose Guide](GUIDE.md), compare feat
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device file explorer indexing local and cloud files into one library, written in Rust (Open Source).
 
 ## Web-based
+
+*Self-hosted browser file managers and lightweight file servers with WebDAV support.*
 
 - [Cloud Commander](https://github.com/coderaiser/cloudcmd) - Dual-pane web file manager with a console and editor, built on Node.js (Open Source).
 - [Copyparty](https://github.com/9001/copyparty) - Portable file server with a web file manager, resumable uploads, and WebDAV support, written in Python (Open Source).
