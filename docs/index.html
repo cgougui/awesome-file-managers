@@ -555,7 +555,7 @@
     <header>
       <div class="title-block">
         <h1>Awesome File Managers</h1>
-        <p>Interactive finder for 43 actively maintained terminal, desktop, and self-hosted web file managers. Filter by OS, layout, remote support, and license.</p>
+        <p>Interactive finder for 47 actively maintained terminal, desktop, and self-hosted web file managers. Filter by OS, layout, remote support, and license.</p>
       </div>
       <div class="header-actions">
         <button class="btn btn-primary" id="quizToggleBtn" type="button">Guide Me (3-Step Quiz)</button>
@@ -639,7 +639,7 @@
 
     <div class="results-bar">
       <div>
-        <span id="resultCount">Showing 43 of 43 file managers</span>
+        <span id="resultCount">Showing 47 of 47 file managers</span>
         <span id="activeSummary"></span>
       </div>
       <div class="results-controls">
@@ -691,11 +691,13 @@
       { name: "Thunar", url: "https://docs.xfce.org/xfce/thunar/start", category: "Desktop", os: ["Linux"], features: ["dual-pane", "sftp", "plugins"], tags: ["Xfce", "GTK", "Lightweight"], license: "Open Source", install: { note: "Linux distro packages (Xfce)" }, desc: "Lightweight file manager for the Xfce desktop environment." },
 
       // Desktop - Windows
+      { name: "Arke", url: "https://github.com/Koimsurai/Arke", category: "Desktop", os: ["Windows"], features: [], tags: ["Rust", "GPUI", "Tabs"], license: "Open Source", install: { cmd: "cargo install --git https://github.com/Koimsurai/Arke.git" }, desc: "GPU-accelerated Windows file explorer alternative built in Rust with GPUI." },
       { name: "Directory Opus", url: "https://www.gpsoft.com.au", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Scripting", "Tabs", "FTP/SFTP (Pro)"], license: "Commercial", install: { cmd: "winget install --id=GPSoftware.DirectoryOpus -e" }, desc: "Configurable Explorer replacement with dual-pane layouts and scripting support." },
       { name: "Explorer++", url: "https://explorerplusplus.com", category: "Desktop", os: ["Windows"], features: [], tags: ["Lightweight", "Tabs"], license: "Open Source", install: { cmd: "winget install --id=derceg.Explorer++ -e" }, desc: "Lightweight, tabbed Windows Explorer alternative." },
       { name: "File Pilot", url: "https://filepilot.tech", category: "Desktop", os: ["Windows"], features: ["dual-pane"], tags: ["Native", "Hardware-accelerated", "Keyboard"], license: "Commercial", install: { note: "Direct download (.exe) from filepilot.tech" }, desc: "Native, hardware-accelerated Windows file explorer alternative focused on speed and keyboard workflows." },
       { name: "Files", url: "https://files.community", category: "Desktop", os: ["Windows"], features: ["dual-pane"], tags: ["WinUI", "Tabs", "Tags"], license: "Open Source", install: { cmd: "winget install FilesCommunity.Files" }, desc: "Tabbed Windows file manager with dual panes and file tags." },
       { name: "FreeCommander", url: "https://freecommander.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp"], tags: ["Tabs", "Built-in viewers"], license: "Freemium", install: { cmd: "winget install --id=MarekJasinski.FreeCommanderXE -e" }, desc: "Dual-pane Windows file manager with tabs and built-in viewers." },
+      { name: "Multi Commander", url: "https://multicommander.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Tabs", "Scripting", "Viewers"], license: "Freeware", install: { cmd: "winget install --id=MathiasSvensson.MultiCommander -e" }, desc: "Dual-pane Windows file manager with tabs, scripting, and built-in file viewers." },
       { name: "OneCommander", url: "https://onecommander.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "miller"], tags: ["Miller columns", "Tabs"], license: "Freemium", install: { cmd: "winget install --id=MilosParipovic.OneCommander -e" }, desc: "Windows file manager supporting Miller columns and dual-pane layouts." },
       { name: "Total Commander", url: "https://www.ghisler.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Classic", "Plugin ecosystem"], license: "Commercial", install: { cmd: "winget install --id=Ghisler.TotalCommander -e" }, desc: "Dual-pane file manager with an extensive plugin ecosystem." },
       { name: "XYplorer", url: "https://www.xyplorer.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "plugins"], tags: ["Portable", "Scripting", "Tabs"], license: "Commercial", install: { cmd: "winget install --id=CologneCodeCompany.XYplorer -e" }, desc: "Tabbed, portable file manager for Windows with scripting support." },
@@ -712,6 +714,8 @@
       { name: "Arbora", url: "https://arborafm.dev", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "terminal", "sftp"], tags: ["Rust", "Native", "Keyboard", "Embedded terminal", "SSH/SFTP"], license: "Freemium", install: { note: "Direct download (.dmg / .exe / Linux) at arborafm.dev" }, desc: "Native dual-pane file manager built in Rust with keyboard navigation, an embedded terminal, and SSH/SFTP support." },
       { name: "Double Commander", url: "https://doublecmd.sourceforge.io", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Object Pascal", "Total Commander-style"], license: "Open Source", install: { cmd: "winget install -e --id alexx2000.DoubleCommander" }, desc: "Dual-pane file manager inspired by Total Commander, written in Object Pascal." },
       { name: "muCommander", url: "https://www.mucommander.com", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Java", "Remote protocols"], license: "Open Source", install: { cmd: "brew install --cask mucommander" }, desc: "Java-based dual-pane file manager with support for multiple remote protocols." },
+      { name: "RustyFiles", url: "https://github.com/gelenmedya/rustyfiles", category: "Desktop", os: ["macOS", "Windows"], features: ["dual-pane"], tags: ["Rust", "Non-blocking I/O"], license: "Open Source", install: { cmd: "brew install --cask gelenmedya/rustyfiles/rustyfiles" }, desc: "Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O." },
+      { name: "Sigma File Manager", url: "https://github.com/aleksey-hoffman/sigma-file-manager", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane"], tags: ["Smart search", "Tabs", "Workspaces"], license: "Open Source", install: { cmd: "winget install -e --id AlekseyHoffman.Sigma-FileManager" }, desc: "Modern cross-platform file manager with smart search, tabs, and customizable workspaces." },
       { name: "Spacedrive", url: "https://github.com/spacedriveapp/spacedrive", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["webdav-s3"], tags: ["Rust", "Cross-device", "File indexing"], license: "Open Source", install: { note: "Installers on spacedrive.com / GitHub Releases" }, desc: "Cross-device file explorer indexing local and cloud files into one library, written in Rust." },
 
       // Web-based

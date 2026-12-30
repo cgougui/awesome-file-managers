@@ -8,7 +8,7 @@ File managers are among the most frequently used tools on any computer. Every en
 
 | Interactive Finder | Decision Guide | Comparison Matrix |
 | :--- | :--- | :--- |
-| [Filter 43 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
+| [Filter 47 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
 
 ## Contents
 
@@ -54,11 +54,13 @@ File managers are among the most frequently used tools on any computer. Every en
 
 ### Windows
 
+- [Arke](https://github.com/Koimsurai/Arke) - GPU-accelerated Windows file explorer alternative built in Rust with GPUI (Open Source).
 - [Directory Opus](https://www.gpsoft.com.au) - Configurable Explorer replacement with dual-pane layouts and scripting support (Commercial).
 - [Explorer++](https://explorerplusplus.com) - Lightweight, tabbed Windows Explorer alternative (Open Source).
 - [File Pilot](https://filepilot.tech) - Native, hardware-accelerated Windows file explorer alternative focused on speed and keyboard workflows (Commercial).
 - [Files](https://files.community) - Tabbed Windows file manager with dual panes and file tags (Open Source).
 - [FreeCommander](https://freecommander.com) - Dual-pane Windows file manager with tabs and built-in viewers (Freemium).
+- [Multi Commander](https://multicommander.com) - Dual-pane Windows file manager with tabs, scripting, and built-in file viewers (Freeware).
 - [OneCommander](https://onecommander.com) - Windows file manager supporting Miller columns and dual-pane layouts (Freemium).
 - [Total Commander](https://www.ghisler.com) - Dual-pane file manager with an extensive plugin ecosystem (Commercial).
 - [XYplorer](https://www.xyplorer.com) - Tabbed, portable file manager for Windows with scripting support (Commercial).
@@ -77,6 +79,8 @@ File managers are among the most frequently used tools on any computer. Every en
 - [Arbora](https://arborafm.dev) - Native dual-pane file manager built in Rust with keyboard navigation, an embedded terminal, and SSH/SFTP support (Freemium).
 - [Double Commander](https://doublecmd.sourceforge.io) - Dual-pane file manager inspired by Total Commander, written in Object Pascal (Open Source).
 - [muCommander](https://www.mucommander.com) - Java-based dual-pane file manager with support for multiple remote protocols (Open Source).
+- [RustyFiles](https://github.com/gelenmedya/rustyfiles) - Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O (Open Source).
+- [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - Modern cross-platform file manager with smart search, tabs, and customizable workspaces (Open Source).
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device file explorer indexing local and cloud files into one library, written in Rust (Open Source).
 
 ## Web-based

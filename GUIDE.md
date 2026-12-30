@@ -25,9 +25,10 @@ With over 40 active file managers across terminal, desktop, and web, picking the
 
 ### 3. "I want a better Windows Explorer replacement"
 - **Open-source modern Explorer UI:** [Files](https://files.community) — Familiar Windows 11 aesthetic with tabs, dual panes, and tags.
+- **GPU-accelerated Rust explorer:** [Arke](https://github.com/Koimsurai/Arke) — Built with GPUI to stay responsive on large folders and sleeping network drives.
 - **Pure speed & hardware-accelerated responsiveness:** [File Pilot](https://filepilot.tech) — Built from the ground up for instant navigation and keyboard control.
 - **Maximum customization & scripting:** [Directory Opus](https://www.gpsoft.com.au) — Deeply configurable layouts, metadata tools, and automation.
-- **Classic dual-pane keyboard commander:** [Total Commander](https://www.ghisler.com) or [Double Commander](https://doublecmd.sourceforge.io) (if you want open source).
+- **Classic dual-pane keyboard commander:** [Total Commander](https://www.ghisler.com), [Multi Commander](https://multicommander.com) (freeware), or [Double Commander](https://doublecmd.sourceforge.io) (open source).
 - **Column-based navigation on Windows:** [OneCommander](https://onecommander.com) — Brings Finder-style Miller columns alongside dual-pane views.
 
 ### 4. "I want a good Linux desktop file manager"
@@ -37,6 +38,8 @@ With over 40 active file managers across terminal, desktop, and web, picking the
 
 ### 5. "I switch between macOS, Linux, and Windows (or want one consistent workflow)"
 - **Native dual-pane with built-in terminal & SSH/SFTP:** [Arbora](https://arborafm.dev) — Built in Rust for consistent keyboard-driven local and remote workflows across OSes.
+- **Non-blocking Rust dual-pane (Windows & macOS):** [RustyFiles](https://github.com/gelenmedya/rustyfiles) — Open-source dual-pane manager designed to avoid UI freezes during heavy I/O.
+- **Modern UI with smart search & workspaces:** [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) — Open-source cross-platform explorer with customizable tabs and search.
 - **Classic Total Commander feel across OSes:** [Double Commander](https://doublecmd.sourceforge.io) — Open-source twin-panel manager with familiar F-key shortcuts.
 - **Remote-protocol swiss army knife (JVM):** [muCommander](https://www.mucommander.com) — Supports many remote storage protocols out of the box.
 - **Unified file index across multiple devices/clouds:** [Spacedrive](https://github.com/spacedriveapp/spacedrive) — Treats multiple drives and devices as a single library.
