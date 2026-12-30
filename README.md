@@ -2,7 +2,9 @@
 
 > A curated list of awesome file managers for the terminal, desktop, and web.
 
-File managers are among the most frequently used tools on any computer. This list gathers actively maintained options, from minimal terminal navigators to dual-pane commanders and web-based explorers.
+File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders and self-hosted web explorers.
+
+Not sure where to start? Check the [How to Choose Guide](GUIDE.md), compare features in the [Comparison Matrix](COMPARISON.md), or filter options in the [Interactive Finder](https://cgougui.github.io/awesome-file-managers).
 
 ## Contents
 

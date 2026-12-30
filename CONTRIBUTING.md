@@ -23,4 +23,12 @@ Ensure your pull request adheres to the following guidelines:
 - **Polish:** Check spelling and grammar, and remove any trailing whitespace.
 - **Lint locally:** Run `npx awesome-lint` before opening your pull request to verify formatting and links.
 
+## Badge for Listed Projects
+
+If your file manager is listed and you'd like to link back from your README or website, you can use this badge:
+
+```markdown
+[![Awesome File Managers](https://awesome.re/mentioned-badge.svg)](https://github.com/cgougui/awesome-file-managers)
+```
+
 Thank you for your suggestions!

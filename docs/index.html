@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Awesome File Managers — Interactive Finder</title>
+  <meta name="description" content="Filter and compare 40+ actively maintained terminal, desktop, and web file managers by OS, layout, SFTP/SSH, embedded terminal, and license.">
+  <meta property="og:title" content="Awesome File Managers — Interactive Finder">
+  <meta property="og:description" content="Find the right terminal, desktop, or self-hosted file manager by OS, dual-pane layout, SSH/SFTP, embedded terminal, and license.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cgougui.github.io/awesome-file-managers/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --tag-bg: #f1f5f9;
+      --tag-text: #334155;
+      --oss-bg: #ecfdf5;
+      --oss-text: #065f46;
+      --free-bg: #f0f9ff;
+      --free-text: #075985;
+      --freemium-bg: #fffbeb;
+      --freemium-text: #92400e;
+      --commercial-bg: #fdf2f8;
+      --commercial-text: #9d174d;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --radius: 10px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --border: #1f2937;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #60a5fa;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --accent-border: rgba(96, 165, 250, 0.4);
+      --tag-bg: #1e293b;
+      --tag-text: #cbd5e1;
+      --oss-bg: rgba(16, 185, 129, 0.15);
+      --oss-text: #6ee7b7;
+      --free-bg: rgba(14, 165, 233, 0.15);
+      --free-text: #7dd3fc;
+      --freemium-bg: rgba(245, 158, 11, 0.15);
+      --freemium-text: #fcd34d;
+      --commercial-bg: rgba(236, 72, 153, 0.15);
+      --commercial-text: #f9a8d4;
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 24px 20px 56px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .title-block h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+
+    .title-block p {
+      margin: 0;
+      color: var(--text-muted);
+      max-width: 680px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    [data-theme="dark"] .btn-primary {
+      color: #0b1120;
+    }
+
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .presets-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    .preset-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .preset-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .search-input {
+      flex: 1 1 280px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .search-input:focus {
+      outline: 2px solid var(--accent-border);
+      border-color: var(--accent);
+    }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .filter-group h3 {
+      margin: 0 0 8px;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .chip {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.12s;
+    }
+
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    .chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .results-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.12s, border-color 0.12s;
+    }
+
+    .card:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent-border);
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 650;
+      margin: 0;
+    }
+
+    .license-badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .lic-oss { background: var(--oss-bg); color: var(--oss-text); }
+    .lic-freeware { background: var(--free-bg); color: var(--free-text); }
+    .lic-freemium { background: var(--freemium-bg); color: var(--freemium-text); }
+    .lic-commercial { background: var(--commercial-bg); color: var(--commercial-text); }
+
+    .card-desc {
+      margin: 6px 0 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+
+    .empty {
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-block">
+        <h1>Awesome File Managers</h1>
+        <p>Interactive finder for 43 actively maintained terminal, desktop, and self-hosted web file managers. Filter by OS, layout, remote support, and license.</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="https://github.com/cgougui/awesome-file-managers">GitHub Repo</a>
+        <a class="btn" href="https://github.com/cgougui/awesome-file-managers/blob/main/GUIDE.md">Decision Guide</a>
+        <a class="btn" href="https://github.com/cgougui/awesome-file-managers/blob/main/COMPARISON.md">Comparison Matrix</a>
+        <button class="btn" id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button>
+      </div>
+    </header>
+
+    <div class="presets" aria-label="Quick presets">
+      <span class="presets-label">Quick picks:</span>
+      <button class="preset-btn" data-preset="terminal-tui">Terminal Power User</button>
+      <button class="preset-btn" data-preset="macos-finder">macOS Finder Alternative</button>
+      <button class="preset-btn" data-preset="windows-explorer">Windows Explorer Replacement</button>
+      <button class="preset-btn" data-preset="cross-dual-sftp">Cross-Platform Dual-Pane + SSH</button>
+      <button class="preset-btn" data-preset="self-hosted">Self-Hosted Web</button>
+    </div>
+
+    <section class="panel" aria-label="Filters">
+      <div class="search-row">
+        <input id="searchInput" class="search-input" type="search" placeholder="Search by name, language, protocol, or workflow (e.g. Rust, SFTP, Miller, Vim)..." aria-label="Search file managers">
+        <button id="shareBtn" class="btn" type="button">Copy Share Link</button>
+        <button id="resetBtn" class="btn" type="button">Reset</button>
+      </div>
+
+      <div class="filter-grid">
+        <div class="filter-group">
+          <h3>Category</h3>
+          <div class="chips" data-filter="category">
+            <button class="chip" data-value="Terminal" type="button">Terminal</button>
+            <button class="chip" data-value="Desktop" type="button">Desktop</button>
+            <button class="chip" data-value="Web-based" type="button">Web-based</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Operating System</h3>
+          <div class="chips" data-filter="os">
+            <button class="chip" data-value="Linux" type="button">Linux</button>
+            <button class="chip" data-value="macOS" type="button">macOS</button>
+            <button class="chip" data-value="Windows" type="button">Windows</button>
+            <button class="chip" data-value="Web" type="button">Browser / Self-hosted</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Layout &amp; Features</h3>
+          <div class="chips" data-filter="features">
+            <button class="chip" data-value="dual-pane" type="button">Dual-pane</button>
+            <button class="chip" data-value="miller" type="button">Miller columns</button>
+            <button class="chip" data-value="terminal" type="button">Built-in Terminal</button>
+            <button class="chip" data-value="sftp" type="button">SSH / SFTP</button>
+            <button class="chip" data-value="webdav-s3" type="button">WebDAV / S3</button>
+            <button class="chip" data-value="plugins" type="button">Plugins / Scripting</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h3>License</h3>
+          <div class="chips" data-filter="license">
+            <button class="chip" data-value="Open Source" type="button">Open Source</button>
+            <button class="chip" data-value="Freeware" type="button">Freeware</button>
+            <button class="chip" data-value="Freemium" type="button">Freemium</button>
+            <button class="chip" data-value="Commercial" type="button">Commercial</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-bar">
+      <span id="resultCount">Showing 43 of 43 file managers</span>
+      <span id="activeSummary"></span>
+    </div>
+
+    <main id="resultsGrid" class="cards" aria-live="polite"></main>
+
+    <footer>
+      <span>Data synced with <strong>awesome-file-managers</strong> (CC0-1.0).</span>
+      <div class="footer-links">
+        <a href="https://github.com/cgougui/awesome-file-managers/issues/new?template=suggest-app.md">Suggest an App</a>
+        <a href="https://github.com/cgougui/awesome-file-managers/blob/main/CONTRIBUTING.md">Contributing</a>
+        <a href="https://github.com/cgougui/awesome-file-managers">Star on GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const APPS = [
+      // Terminal
+      { name: "broot", url: "https://github.com/Canop/broot", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["terminal", "plugins"], tags: ["Rust", "Tree", "Fuzzy search"], license: "Open Source", desc: "Directory tree navigator with fuzzy search and compact tree overviews." },
+      { name: "clifm", url: "https://github.com/leo-arch/clifm", category: "Terminal", os: ["Linux", "macOS"], features: ["terminal", "plugins"], tags: ["C", "Shell-like", "Non-TUI"], license: "Open Source", desc: "Command-line file manager designed to work like a shell rather than a full-screen TUI." },
+      { name: "Far Manager", url: "https://www.farmanager.com", category: "Terminal", os: ["Windows"], features: ["dual-pane", "terminal", "plugins"], tags: ["Console", "Plugins", "Lua"], license: "Open Source", desc: "Dual-pane console file manager for Windows with a plugin ecosystem." },
+      { name: "Joshuto", url: "https://github.com/kamiyaa/joshuto", category: "Terminal", os: ["Linux", "macOS"], features: ["miller", "terminal"], tags: ["Rust", "Ranger-inspired"], license: "Open Source", desc: "Ranger-inspired terminal file manager written in Rust." },
+      { name: "lf", url: "https://github.com/gokcehan/lf", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["miller", "terminal", "plugins"], tags: ["Go", "Shell config"], license: "Open Source", desc: "Terminal file manager written in Go and configured via shell commands." },
+      { name: "Midnight Commander", url: "https://midnight-commander.org", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "terminal", "sftp", "plugins"], tags: ["C", "Classic", "Subshell"], license: "Open Source", desc: "Classic dual-pane text-mode file manager in the Norton Commander tradition." },
+      { name: "nnn", url: "https://github.com/jarun/nnn", category: "Terminal", os: ["Linux", "macOS"], features: ["terminal", "plugins"], tags: ["C", "Minimal", "Plugins"], license: "Open Source", desc: "Minimal, extensible terminal file manager with a plugin system." },
+      { name: "ranger", url: "https://github.com/ranger/ranger", category: "Terminal", os: ["Linux", "macOS"], features: ["miller", "terminal", "plugins"], tags: ["Python", "Vim keybindings"], license: "Open Source", desc: "Vim-inspired console file manager with Miller columns and file previews, written in Python." },
+      { name: "superfile", url: "https://github.com/yorukot/superfile", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "terminal"], tags: ["Go", "Multi-panel"], license: "Open Source", desc: "Multi-panel terminal file manager written in Go." },
+      { name: "vifm", url: "https://github.com/vifm/vifm", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "terminal", "plugins"], tags: ["C", "Vim keybindings"], license: "Open Source", desc: "Dual-pane terminal file manager with Vim keybindings and command-line mode." },
+      { name: "xplr", url: "https://github.com/sayanarijit/xplr", category: "Terminal", os: ["Linux", "macOS"], features: ["terminal", "plugins"], tags: ["Rust", "Lua"], license: "Open Source", desc: "Hackable, minimal TUI file explorer configured and extended in Lua." },
+      { name: "Yazi", url: "https://github.com/sxyazi/yazi", category: "Terminal", os: ["Linux", "macOS", "Windows"], features: ["miller", "terminal", "plugins"], tags: ["Rust", "Async", "Lua plugins", "Image previews"], license: "Open Source", desc: "Async terminal file manager written in Rust with image previews and Lua plugins." },
+
+      // Desktop - Linux
+      { name: "Caja", url: "https://github.com/mate-desktop/caja", category: "Desktop", os: ["Linux"], features: ["dual-pane", "sftp", "plugins"], tags: ["MATE", "GTK", "GVFS"], license: "Open Source", desc: "Default file manager for the MATE desktop, continuing the GNOME 2 Nautilus lineage." },
+      { name: "Dolphin", url: "https://apps.kde.org/dolphin", category: "Desktop", os: ["Linux"], features: ["dual-pane", "terminal", "sftp", "webdav-s3", "plugins"], tags: ["KDE", "Qt", "KIO", "Tabs"], license: "Open Source", desc: "KDE file manager featuring split views, tabs, and an integrated terminal." },
+      { name: "Files (Nautilus)", url: "https://apps.gnome.org/Nautilus", category: "Desktop", os: ["Linux"], features: ["sftp", "webdav-s3", "plugins"], tags: ["GNOME", "GTK", "GVFS", "Tabs"], license: "Open Source", desc: "Default file manager for the GNOME desktop environment." },
+      { name: "Krusader", url: "https://krusader.org", category: "Desktop", os: ["Linux"], features: ["dual-pane", "terminal", "sftp", "plugins"], tags: ["KDE", "Qt", "Twin-panel", "Sync"], license: "Open Source", desc: "Twin-panel file manager for KDE with archive handling and directory synchronization tools." },
+      { name: "Nemo", url: "https://github.com/linuxmint/nemo", category: "Desktop", os: ["Linux"], features: ["dual-pane", "sftp", "plugins"], tags: ["Cinnamon", "GTK", "GVFS"], license: "Open Source", desc: "Cinnamon's file manager, forked from Nautilus with additional configuration options." },
+      { name: "PCManFM-Qt", url: "https://github.com/lxqt/pcmanfm-qt", category: "Desktop", os: ["Linux"], features: ["dual-pane", "sftp"], tags: ["LXQt", "Qt", "Lightweight"], license: "Open Source", desc: "Lightweight Qt file manager for the LXQt desktop." },
+      { name: "Thunar", url: "https://docs.xfce.org/xfce/thunar/start", category: "Desktop", os: ["Linux"], features: ["dual-pane", "sftp", "plugins"], tags: ["Xfce", "GTK", "Lightweight"], license: "Open Source", desc: "Lightweight file manager for the Xfce desktop environment." },
+
+      // Desktop - Windows
+      { name: "Directory Opus", url: "https://www.gpsoft.com.au", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Scripting", "Tabs", "FTP/SFTP (Pro)"], license: "Commercial", desc: "Configurable Explorer replacement with dual-pane layouts and scripting support." },
+      { name: "Explorer++", url: "https://explorerplusplus.com", category: "Desktop", os: ["Windows"], features: [], tags: ["Lightweight", "Tabs"], license: "Open Source", desc: "Lightweight, tabbed Windows Explorer alternative." },
+      { name: "File Pilot", url: "https://filepilot.tech", category: "Desktop", os: ["Windows"], features: ["dual-pane"], tags: ["Native", "Hardware-accelerated", "Keyboard"], license: "Commercial", desc: "Native, hardware-accelerated Windows file explorer alternative focused on speed and keyboard workflows." },
+      { name: "Files", url: "https://files.community", category: "Desktop", os: ["Windows"], features: ["dual-pane"], tags: ["WinUI", "Tabs", "Tags"], license: "Open Source", desc: "Tabbed Windows file manager with dual panes and file tags." },
+      { name: "FreeCommander", url: "https://freecommander.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp"], tags: ["Tabs", "Built-in viewers"], license: "Freemium", desc: "Dual-pane Windows file manager with tabs and built-in viewers." },
+      { name: "OneCommander", url: "https://onecommander.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "miller"], tags: ["Miller columns", "Tabs"], license: "Freemium", desc: "Windows file manager supporting Miller columns and dual-pane layouts." },
+      { name: "Total Commander", url: "https://www.ghisler.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Classic", "Plugin ecosystem"], license: "Commercial", desc: "Dual-pane file manager with an extensive plugin ecosystem." },
+      { name: "XYplorer", url: "https://www.xyplorer.com", category: "Desktop", os: ["Windows"], features: ["dual-pane", "plugins"], tags: ["Portable", "Scripting", "Tabs"], license: "Commercial", desc: "Tabbed, portable file manager for Windows with scripting support." },
+
+      // Desktop - macOS
+      { name: "Bloom", url: "https://bloomapp.club", category: "Desktop", os: ["macOS"], features: ["dual-pane"], tags: ["Native macOS", "Tabs", "Keyboard"], license: "Commercial", desc: "Native macOS file manager with multi-tab browsing, dual-pane views, and keyboard navigation." },
+      { name: "Commander One", url: "https://commander-one.com", category: "Desktop", os: ["macOS"], features: ["dual-pane", "terminal", "sftp", "webdav-s3"], tags: ["Archives", "Cloud storage"], license: "Freemium", desc: "Dual-pane macOS file manager with archive and cloud storage support." },
+      { name: "ForkLift", url: "https://binarynights.com", category: "Desktop", os: ["macOS"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["SFTP", "S3", "Sync"], license: "Commercial", desc: "Dual-pane file manager with built-in remote connections including SFTP and S3." },
+      { name: "Marta", url: "https://marta.sh", category: "Desktop", os: ["macOS"], features: ["dual-pane", "plugins"], tags: ["Native macOS", "Lua config"], license: "Freeware", desc: "Native, extensible dual-pane file manager configured in Lua." },
+      { name: "Nimble Commander", url: "https://github.com/mikekazakov/nimble-commander", category: "Desktop", os: ["macOS"], features: ["dual-pane", "terminal", "sftp", "webdav-s3"], tags: ["Native C++", "Built-in terminal"], license: "Open Source", desc: "Native dual-pane file manager for macOS." },
+      { name: "QSpace", url: "https://qspace.awehunt.com", category: "Desktop", os: ["macOS"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Multi-pane", "Workspaces", "Remote"], license: "Freemium", desc: "Multi-pane macOS file manager supporting customizable split workspaces and remote servers." },
+
+      // Desktop - Cross-platform
+      { name: "Arbora", url: "https://arborafm.dev", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "terminal", "sftp"], tags: ["Rust", "Native", "Keyboard", "Embedded terminal", "SSH/SFTP"], license: "Freemium", desc: "Native dual-pane file manager built in Rust with keyboard navigation, an embedded terminal, and SSH/SFTP support." },
+      { name: "Double Commander", url: "https://doublecmd.sourceforge.io", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp", "plugins"], tags: ["Object Pascal", "Total Commander-style"], license: "Open Source", desc: "Dual-pane file manager inspired by Total Commander, written in Object Pascal." },
+      { name: "muCommander", url: "https://www.mucommander.com", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Java", "Remote protocols"], license: "Open Source", desc: "Java-based dual-pane file manager with support for multiple remote protocols." },
+      { name: "Spacedrive", url: "https://github.com/spacedriveapp/spacedrive", category: "Desktop", os: ["Linux", "macOS", "Windows"], features: ["webdav-s3"], tags: ["Rust", "Cross-device", "File indexing"], license: "Open Source", desc: "Cross-device file explorer indexing local and cloud files into one library, written in Rust." },
+
+      // Web-based
+      { name: "Cloud Commander", url: "https://github.com/coderaiser/cloudcmd", category: "Web-based", os: ["Web"], features: ["dual-pane", "terminal"], tags: ["Node.js", "Web console", "Editor"], license: "Open Source", desc: "Dual-pane web file manager with a console and editor, built on Node.js." },
+      { name: "Copyparty", url: "https://github.com/9001/copyparty", category: "Web-based", os: ["Web"], features: ["webdav-s3"], tags: ["Python", "Resumable uploads", "WebDAV"], license: "Open Source", desc: "Portable file server with a web file manager, resumable uploads, and WebDAV support, written in Python." },
+      { name: "Dufs", url: "https://github.com/sigoden/dufs", category: "Web-based", os: ["Web"], features: ["webdav-s3"], tags: ["Rust", "Lightweight", "WebDAV"], license: "Open Source", desc: "Lightweight file server with a web interface for browsing, uploading, searching, and WebDAV, written in Rust." },
+      { name: "elFinder", url: "https://github.com/Studio-42/elFinder", category: "Web-based", os: ["Web"], features: ["plugins"], tags: ["JavaScript", "Desktop-style UI"], license: "Open Source", desc: "JavaScript file manager for the web with a desktop-style interface." },
+      { name: "FileBrowser", url: "https://github.com/filebrowser/filebrowser", category: "Web-based", os: ["Web"], features: ["terminal"], tags: ["Go", "Self-hosted", "Multi-user"], license: "Open Source", desc: "Self-hosted web file manager with user management and link sharing, written in Go." },
+      { name: "Tiny File Manager", url: "https://github.com/prasathmani/tinyfilemanager", category: "Web-based", os: ["Web"], features: [], tags: ["PHP", "Single-file"], license: "Open Source", desc: "Single-file PHP web file manager." }
+    ];
+
+    const state = {
+      q: "",
+      category: new Set(),
+      os: new Set(),
+      features: new Set(),
+      license: new Set()
+    };
+
+    const PRESETS = {
+      "terminal-tui": { category: ["Terminal"], os: [], features: [], license: [] },
+      "macos-finder": { category: ["Desktop"], os: ["macOS"], features: [], license: [] },
+      "windows-explorer": { category: ["Desktop"], os: ["Windows"], features: [], license: [] },
+      "cross-dual-sftp": { category: ["Desktop"], os: ["Linux", "macOS", "Windows"], features: ["dual-pane", "sftp"], license: [] },
+      "self-hosted": { category: ["Web-based"], os: ["Web"], features: [], license: [] }
+    };
+
+    const searchInput = document.getElementById("searchInput");
+    const resultsGrid = document.getElementById("resultsGrid");
+    const resultCount = document.getElementById("resultCount");
+    const activeSummary = document.getElementById("activeSummary");
+    const shareBtn = document.getElementById("shareBtn");
+    const resetBtn = document.getElementById("resetBtn");
+    const themeToggle = document.getElementById("themeToggle");
+
+    function initTheme() {
+      const saved = localStorage.getItem("afm-theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved || (prefersDark ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+      themeToggle.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+    }
+
+    themeToggle.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("afm-theme", next);
+      themeToggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+    });
+
+    function loadFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      state.q = params.get("q") || "";
+      searchInput.value = state.q;
+      ["category", "os", "features", "license"].forEach((key) => {
+        state[key].clear();
+        const raw = params.get(key);
+        if (raw) {
+          raw.split(",").filter(Boolean).forEach((v) => state[key].add(v));
+        }
+      });
+    }
+
+    function syncUrl() {
+      const params = new URLSearchParams();
+      if (state.q.trim()) params.set("q", state.q.trim());
+      ["category", "os", "features", "license"].forEach((key) => {
+        if (state[key].size > 0) params.set(key, Array.from(state[key]).join(","));
+      });
+      const qs = params.toString();
+      const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+      window.history.replaceState(null, "", nextUrl);
+    }
+
+    function syncChips() {
+      document.querySelectorAll(".chips").forEach((group) => {
+        const key = group.dataset.filter;
+        group.querySelectorAll(".chip").forEach((chip) => {
+          chip.classList.toggle("active", state[key].has(chip.dataset.value));
+        });
+      });
+    }
+
+    function licenseClass(license) {
+      switch (license) {
+        case "Open Source": return "lic-oss";
+        case "Freeware": return "lic-freeware";
+        case "Freemium": return "lic-freemium";
+        case "Commercial": return "lic-commercial";
+        default: return "";
+      }
+    }
+
+    function matches(app) {
+      if (state.category.size > 0 && !state.category.has(app.category)) return false;
+      if (state.license.size > 0 && !state.license.has(app.license)) return false;
+      if (state.os.size > 0) {
+        for (const reqOs of state.os) {
+          if (!app.os.includes(reqOs)) return false;
+        }
+      }
+      if (state.features.size > 0) {
+        for (const feat of state.features) {
+          if (!app.features.includes(feat)) return false;
+        }
+      }
+      if (state.q.trim()) {
+        const needle = state.q.trim().toLowerCase();
+        const hay = [app.name, app.desc, app.category, app.license, ...app.os, ...app.tags, ...app.features].join(" ").toLowerCase();
+        if (!hay.includes(needle)) return false;
+      }
+      return true;
+    }
+
+    function render() {
+      syncChips();
+      syncUrl();
+      const filtered = APPS.filter(matches).sort((a, b) => a.name.localeCompare(b.name));
+      resultCount.textContent = `Showing ${filtered.length} of ${APPS.length} file managers`;
+
+      const activeParts = [];
+      if (state.category.size) activeParts.push(`Category: ${Array.from(state.category).join(", ")}`);
+      if (state.os.size) activeParts.push(`OS: ${Array.from(state.os).join(" + ")}`);
+      if (state.features.size) activeParts.push(`Features: ${Array.from(state.features).join(" + ")}`);
+      if (state.license.size) activeParts.push(`License: ${Array.from(state.license).join(", ")}`);
+      activeSummary.textContent = activeParts.join(" · ");
+
+      if (filtered.length === 0) {
+        resultsGrid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;">No file managers match all selected filters. Try removing an OS or feature filter, or <button class="btn" onclick="resetAll()">reset filters</button>.</div>`;
+        return;
+      }
+
+      resultsGrid.innerHTML = filtered.map((app) => `
+        <article class="card">
+          <div>
+            <div class="card-head">
+              <h2 class="card-title"><a href="${app.url}" target="_blank" rel="noopener noreferrer">${app.name}</a></h2>
+              <span class="license-badge ${licenseClass(app.license)}">${app.license}</span>
+            </div>
+            <p class="card-desc">${app.desc}</p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">${app.category}</span>
+            ${app.os.map((o) => `<span class="tag">${o}</span>`).join("")}
+            ${app.tags.slice(0, 3).map((t) => `<span class="tag">${t}</span>`).join("")}
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function resetAll() {
+      state.q = "";
+      searchInput.value = "";
+      ["category", "os", "features", "license"].forEach((k) => state[k].clear());
+      render();
+    }
+
+    document.querySelectorAll(".chips").forEach((group) => {
+      const key = group.dataset.filter;
+      group.addEventListener("click", (e) => {
+        const chip = e.target.closest(".chip");
+        if (!chip) return;
+        const val = chip.dataset.value;
+        if (state[key].has(val)) state[key].delete(val);
+        else state[key].add(val);
+        render();
+      });
+    });
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const preset = PRESETS[btn.dataset.preset];
+        if (!preset) return;
+        state.q = "";
+        searchInput.value = "";
+        ["category", "os", "features", "license"].forEach((k) => {
+          state[k] = new Set(preset[k]);
+        });
+        render();
+      });
+    });
+
+    searchInput.addEventListener("input", () => {
+      state.q = searchInput.value;
+      render();
+    });
+
+    resetBtn.addEventListener("click", resetAll);
+
+    shareBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        shareBtn.textContent = "Copied!";
+        setTimeout(() => { shareBtn.textContent = "Copy Share Link"; }, 1600);
+      } catch {
+        shareBtn.textContent = "Copy URL from address bar";
+        setTimeout(() => { shareBtn.textContent = "Copy Share Link"; }, 2000);
+      }
+    });
+
+    initTheme();
+    loadFromUrl();
+    render();
+  </script>
+</body>
+</html>
