@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t"><title id="t">A file manager window browsing this list in Miller columns</title><style>text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:19px;fill:#dcefff}
+.dir{fill:#fff;font-weight:700}.dim{fill:#a9b8f2}.legend{fill:#5fe6f0}.key{fill:#ffe25a;font-weight:700}.ink{fill:#07073f;font-weight:700}
+.name{font-family:Archivo,"Segoe UI",Helvetica,Arial,sans-serif;font-size:50px;font-weight:800;fill:#fff}.desc{font-family:Archivo,"Segoe UI",Helvetica,Arial,sans-serif;font-size:24px}
+.frame{fill:none;stroke:#5c73d8;stroke-width:1.5}.on{stroke:#5fe6f0}
+.bar{animation:move 13.0s infinite}.p{opacity:0;animation:show 13.0s infinite}
+@keyframes move{0.0%,19.99%{transform:translateY(0px)}20.0%,39.99%{transform:translateY(66px)}40.0%,59.99%{transform:translateY(132px)}60.0%,79.99%{transform:translateY(165px)}80.0%,99.99%{transform:translateY(264px)}}@keyframes show{0%,19.99%{opacity:1}20.0%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none}.p{animation:none}.p0{opacity:1}}</style>
+<rect width="1200" height="470" rx="16" fill="#1212a8"/><rect x="24" y="24" width="1152" height="422" rx="12" fill="#0b0b78"/>
+<text x="48" y="64" class="dim">~/file-managers/<tspan class="dir">terminal</tspan></text>
+<rect class="frame" x="44" y="92" width="236" height="322" rx="5"/><rect x="60" y="80" width="27.5" height="22" fill="#0b0b78"/><text class="legend" x="68" y="98">~</text>
+<rect class="frame on" x="296" y="92" width="310" height="322" rx="5"/><rect x="312" y="80" width="108.0" height="22" fill="#0b0b78"/><text class="legend" x="320" y="98">terminal</text>
+<rect class="frame" x="622" y="92" width="534" height="322" rx="5"/><rect x="638" y="80" width="96.5" height="22" fill="#0b0b78"/><text class="legend" x="646" y="98">preview</text>
+<rect x="54" y="112" width="216" height="30" rx="4" fill="#33409f"/>
+<text class="dir" x="66" y="133">terminal/</text>
+<text class="dir" x="66" y="166">linux/</text>
+<text class="dir" x="66" y="199">windows/</text>
+<text class="dir" x="66" y="232">macos/</text>
+<text class="dir" x="66" y="265">cross-platform/</text>
+<text class="dir" x="66" y="298">web/</text>
+<text class="dir" x="66" y="331">mobile/</text>
+<rect class="bar" x="306" y="112" width="290" height="30" rx="4" fill="#5fe6f0"/>
+<text class="tool" x="318" y="133">broot</text>
+<text class="tool" x="318" y="166">Joshuto</text>
+<text class="tool" x="318" y="199">lf</text>
+<text class="tool" x="318" y="232">Midnight Commander</text>
+<text class="tool" x="318" y="265">nnn</text>
+<text class="tool" x="318" y="298">ranger</text>
+<text class="tool" x="318" y="331">superfile</text>
+<text class="tool" x="318" y="364">vifm</text>
+<text class="tool" x="318" y="397">Yazi</text>
+<g class="p p0" style="animation-delay:0.0s"><text class="ink" x="318" y="133">broot</text><text class="name" x="650" y="166">broot</text><text class="desc" x="650" y="206">Directory tree navigator</text><text class="desc" x="650" y="238">with fuzzy search</text><text class="dim" x="650" y="296">runs on</text><text x="752" y="296">Linux, macOS, Windows</text><text class="dim" x="650" y="326">layout</text><text x="752" y="326">Tree + Fuzzy</text><rect x="650" y="350" width="478" height="44" rx="7" fill="#1212a8" stroke="#5c73d8"/><text x="668" y="378"><tspan class="key">$</tspan> brew install broot</text></g>
+<g class="p p1" style="animation-delay:2.6s"><text class="ink" x="318" y="199">lf</text><text class="name" x="650" y="166">lf</text><text class="desc" x="650" y="206">Written in Go, configured</text><text class="desc" x="650" y="238">via shell commands</text><text class="dim" x="650" y="296">runs on</text><text x="752" y="296">Linux, macOS, Windows</text><text class="dim" x="650" y="326">layout</text><text x="752" y="326">Miller columns</text><rect x="650" y="350" width="478" height="44" rx="7" fill="#1212a8" stroke="#5c73d8"/><text x="668" y="378"><tspan class="key">$</tspan> brew install lf</text></g>
+<g class="p p2" style="animation-delay:5.2s"><text class="ink" x="318" y="265">nnn</text><text class="name" x="650" y="166">nnn</text><text class="desc" x="650" y="206">Minimal and extensible</text><text class="desc" x="650" y="238">with a plugin system</text><text class="dim" x="650" y="296">runs on</text><text x="752" y="296">Linux, macOS</text><text class="dim" x="650" y="326">layout</text><text x="752" y="326">Single-pane</text><rect x="650" y="350" width="478" height="44" rx="7" fill="#1212a8" stroke="#5c73d8"/><text x="668" y="378"><tspan class="key">$</tspan> brew install nnn</text></g>
+<g class="p p3" style="animation-delay:7.8s"><text class="ink" x="318" y="298">ranger</text><text class="name" x="650" y="166">ranger</text><text class="desc" x="650" y="206">Vim-inspired, with Miller</text><text class="desc" x="650" y="238">columns and file previews</text><text class="dim" x="650" y="296">runs on</text><text x="752" y="296">Linux, macOS</text><text class="dim" x="650" y="326">layout</text><text x="752" y="326">Miller columns</text><rect x="650" y="350" width="478" height="44" rx="7" fill="#1212a8" stroke="#5c73d8"/><text x="668" y="378"><tspan class="key">$</tspan> brew install ranger</text></g>
+<g class="p p4" style="animation-delay:10.4s"><text class="ink" x="318" y="397">Yazi</text><text class="name" x="650" y="166">Yazi</text><text class="desc" x="650" y="206">Async, written in Rust, with</text><text class="desc" x="650" y="238">image previews and Lua plugins</text><text class="dim" x="650" y="296">runs on</text><text x="752" y="296">Linux, macOS, Windows</text><text class="dim" x="650" y="326">layout</text><text x="752" y="326">Miller columns</text><rect x="650" y="350" width="478" height="44" rx="7" fill="#1212a8" stroke="#5c73d8"/><text x="668" y="378"><tspan class="key">$</tspan> brew install yazi</text></g>
+</svg>

@@ -50,8 +50,8 @@ function replaceOnce(text, pattern, replacement, what) {
 }
 
 function buildFinder(html) {
-  const rows = tools.map(({ name, url, section, os, features, tags, license, install, desc }) =>
-    "      " + JSON.stringify({ name, url, category: SECTIONS[section].category, os, features, tags, license, install, desc }).replace(/</g, "\\u003c"));
+  const rows = tools.map(({ name, url, section, os, features, tags, license, install, desc, matrix }) =>
+    "      " + JSON.stringify({ name, url, category: SECTIONS[section].category, section, layout: matrix.layout, os, features, tags, license, install, desc }).replace(/</g, "\\u003c"));
   const block = `const APPS = [\n${rows.join(",\n")}\n    ];`;
   html = replaceOnce(html, /(\/\/ BEGIN GENERATED TOOLS[^\n]*\n)[\s\S]*?( *\/\/ END GENERATED TOOLS)/, (_, a, b) => `${a}    ${block}\n${b}`, "finder data markers");
   html = replaceOnce(html, /(Filter and compare )\d+/, `$1${total}`, "finder meta description");
@@ -126,6 +126,12 @@ function checkLandscape() {
   }
 }
 
+function checkBanner() {
+  for (const [, name] of read("docs/banner.svg").matchAll(/class="(?:tool|name)"[^>]*>([^<]+)</g)) {
+    if (!tools.some((t) => t.name === name)) errors.push(`docs/banner.svg: "${name}" is not in tools.json`);
+  }
+}
+
 function finish() {
   if (errors.length) {
     console.error(`${errors.length} problem(s):\n` + errors.map((e) => `- ${e}`).join("\n"));
@@ -138,7 +144,13 @@ validate();
 output("docs/index.html", buildFinder);
 output("COMPARISON.md", buildComparison);
 output("GUIDE.md", (md) => replaceOnce(md, /(With )\d+( active file managers)/, `$1${total}$2`, "GUIDE.md count"));
+output(".github/social-preview.html", (html) => {
+  const next = replaceOnce(html, /(<p>)\d+( tools)/, `$1${total}$2`, "social preview count");
+  if (next !== html && !checkOnly) console.log("The tool count changed: re-render docs/social-preview.png (see the comment in .github/social-preview.html)");
+  return next;
+});
 checkReadme();
 checkGuide();
 checkLandscape();
+checkBanner();
 finish();

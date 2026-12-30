@@ -3,14 +3,14 @@
   <desc>A two-axis visual map of file managers by interface style (Terminal, Desktop GUI, Web, Mobile) and workflow focus (Lightweight Local vs Dual-Pane and Remote Powerhouse).</desc>
   <defs>
     <style>
-      .bg { fill: #0f172a; }
-      .panel { fill: #111827; stroke: #1e293b; stroke-width: 1.5; }
-      .grid { stroke: #1e293b; stroke-width: 1; stroke-dasharray: 4 4; }
-      .axis { stroke: #475569; stroke-width: 1.5; }
+      .bg { fill: #1212a8; }
+      .panel { fill: #0b0b78; stroke: #5fe6f0; stroke-width: 1.5; }
+      .grid { stroke: #5c73d8; stroke-width: 1; stroke-dasharray: 4 4; }
+      .axis { stroke: #5c73d8; stroke-width: 1.5; }
       .title { fill: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 700; }
-      .subtitle { fill: #94a3b8; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; }
-      .axis-label { fill: #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
-      .quad-title { fill: #64748b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+      .subtitle { fill: #dcefff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; }
+      .axis-label { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; }
+      .quad-title { fill: #a9b8f2; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; }
       .pill-tui { fill: #064e3b; stroke: #10b981; stroke-width: 1.2; }
       .pill-tui-text { fill: #a7f3d0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
       .pill-gui { fill: #1e3a8a; stroke: #60a5fa; stroke-width: 1.2; }
@@ -21,7 +21,7 @@
       .pill-web-text { fill: #fef3c7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
       .pill-mob { fill: #164e63; stroke: #22d3ee; stroke-width: 1.2; }
       .pill-mob-text { fill: #cffafe; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
-      .legend-text { fill: #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; }
+      .legend-text { fill: #dcefff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; }
     </style>
   </defs>
 

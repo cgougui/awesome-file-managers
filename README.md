@@ -4,11 +4,11 @@
 
 File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders, self-hosted web explorers, and mobile apps.
 
-[![File Manager Ecosystem Landscape](docs/landscape.svg)](GUIDE.md#ecosystem-landscape)
+[![A file manager window browsing this list in Miller columns](docs/banner.svg)](https://cgougui.github.io/awesome-file-managers)
 
-| Interactive Finder                                                                                                            | Decision Guide                                                        | Comparison Matrix                                                                        |
-| :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :--------------------------------------------------------------------------------------- |
-| [Filter 60 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
+| Interactive Finder                                                                                                             | Decision Guide                                                                         | Comparison Matrix                                                                          |
+| :----------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------- |
+| [Filter 60 tools](https://cgougui.github.io/awesome-file-managers/#finder) by OS, layout, and license, or take the 3-step quiz | [How to Choose](GUIDE.md) by workflow, with an ecosystem map and shortcut translations | [Side-by-side matrix](COMPARISON.md) of layouts, terminals, remote protocols, and licenses |
 
 ## Contents
 
