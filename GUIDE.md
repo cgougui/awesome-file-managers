@@ -1,6 +1,6 @@
 # How to Choose a File Manager
 
-With 54 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
+With 52 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
 
 ## Ecosystem Landscape
 
@@ -42,11 +42,9 @@ With 54 active file managers across terminal, desktop, web, and mobile, picking 
 - **Unified file index across multiple devices/clouds:** [Spacedrive](https://github.com/spacedriveapp/spacedrive) — Open-source Rust explorer treating multiple drives and devices as a single library.
 - **Remote-protocol swiss army knife (JVM):** [muCommander](https://www.mucommander.com) — Open-source dual-pane manager supporting FTP, SFTP, SMB, NFS, S3, and WebDAV out of the box.
 - **Non-blocking Rust dual-pane (Windows & macOS):** [RustyFiles](https://github.com/gelenmedya/rustyfiles) — Open-source dual-pane manager designed to avoid UI freezes during heavy I/O.
-- **Native dual-pane with built-in terminal & SSH/SFTP:** [Arbora](https://arborafm.dev) — Freemium Rust manager combining dual panes, keyboard navigation, an embedded terminal, and SSH/SFTP across Linux, macOS, and Windows.
 - **Terminal-everywhere consistency:** [Yazi](https://github.com/sxyazi/yazi) or [lf](https://github.com/gokcehan/lf) — Ideal if you already live inside a terminal emulator on every OS.
 
 ### 6. "I need web-based access to a NAS, VPS, or self-hosted server"
-- **Multi-user self-hosted portal with link sharing:** [FileBrowser](https://github.com/filebrowser/filebrowser).
 - **Single-binary file sharing, WebDAV, and resumable uploads:** [Copyparty](https://github.com/9001/copyparty) or [Dufs](https://github.com/sigoden/dufs) (ultra-lightweight).
 - **Dual-pane web UI with built-in editor & console:** [Cloud Commander](https://github.com/coderaiser/cloudcmd).
 - **Single-file PHP drop-in:** [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager).
@@ -65,7 +63,7 @@ With 54 active file managers across terminal, desktop, web, and mobile, picking 
 | Style | How it works | Best for | Examples |
 | :--- | :--- | :--- | :--- |
 | **Single-pane + Tabs** | One folder view at a time with browser-style tabs | Casual browsing, visual previews, minimal clutter | Nautilus, Thunar, Files, Explorer++ |
-| **Dual-pane (Commander)** | Two side-by-side panels with quick copy/move between them | Moving/organizing files, local-to-remote transfers, keyboard-only work | Total Commander, ForkLift, Krusader, Arbora, Midnight Commander |
+| **Dual-pane (Commander)** | Two side-by-side panels with quick copy/move between them | Moving/organizing files, local-to-remote transfers, keyboard-only work | Total Commander, ForkLift, Krusader, Midnight Commander |
 | **Miller Columns** | Cascading horizontal columns showing parent → current → child | Exploring deep hierarchies while keeping context | ranger, lf, Yazi, OneCommander |
 | **Tree / Fuzzy** | Interactive tree expanded and filtered as you type | Jumping directly to buried files without clicking through folders | broot |
 

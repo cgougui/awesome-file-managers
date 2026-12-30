@@ -1,86 +1,51 @@
 import fs from "node:fs";
-import path from "node:path";
+import { loadTools } from "./tools.mjs";
 
-const INDEX_PATH = path.resolve("docs/index.html");
-const STATS_PATH = path.resolve("docs/stats.json");
+const STATS_PATH = "docs/stats.json";
 
-// Verified GitHub repositories for open-source entries whose primary link is an official website
-const EXTRA_GITHUB_REPOS = {
-  "Files": "files-community/Files",
-  "Explorer++": "derceg/explorerplusplus",
-  "Far Manager": "FarGroup/FarManager",
-  "Midnight Commander": "MidnightCommander/mc",
-  "Double Commander": "doublecmd/doublecmd",
-  "muCommander": "mucommander/mucommander"
+const headers = {
+  Accept: "application/vnd.github+json",
+  "User-Agent": "awesome-file-managers-stats-updater"
 };
+if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
-function extractApps(html) {
-  const regex = /\{\s*name:\s*"([^"]+)",\s*url:\s*"(https?:\/\/[^"]+)"/g;
-  const apps = [];
-  let match;
-  while ((match = regex.exec(html)) !== null) {
-    apps.push({ name: match[1], url: match[2] });
-  }
-  return apps;
-}
-
-function getRepoSlug(app) {
-  if (EXTRA_GITHUB_REPOS[app.name]) return EXTRA_GITHUB_REPOS[app.name];
-  const m = app.url.match(/^https?:\/\/github\.com\/([^/]+\/[^/#?]+)/i);
-  return m ? m[1].replace(/\.git$/, "") : null;
-}
-
-async function fetchJson(url, headers) {
-  const res = await fetch(url, { headers });
-  if (!res.ok) return null;
+async function fetchJson(url) {
+  const res = await fetch(url, { headers, signal: AbortSignal.timeout(20000) });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return res.json();
 }
 
-async function main() {
-  const html = fs.readFileSync(INDEX_PATH, "utf8");
-  const apps = extractApps(html);
+const previous = JSON.parse(fs.readFileSync(STATS_PATH, "utf8")).repos;
+let failed = 0;
 
-  const headers = {
-    Accept: "application/vnd.github+json",
-    "User-Agent": "awesome-file-managers-stats-updater"
-  };
-  if (process.env.GITHUB_TOKEN) {
-    headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+const entries = await Promise.all(loadTools().filter((t) => t.repo).map(async ({ name, repo }) => {
+  try {
+    const [data, release] = await Promise.all([
+      fetchJson(`https://api.github.com/repos/${repo}`),
+      fetchJson(`https://api.github.com/repos/${repo}/releases/latest`)
+    ]);
+    if (!data) throw new Error("repository not found");
+    return [name, {
+      repo,
+      stars: data.stargazers_count ?? 0,
+      pushedAt: data.pushed_at ?? null,
+      releaseTag: release?.tag_name ?? null,
+      releaseAt: release?.published_at ?? null,
+      language: data.language ?? null
+    }];
+  } catch (err) {
+    failed++;
+    console.warn(`${name} (${repo}): ${err.message}; keeping the previous stats`);
+    return [name, previous[name]];
   }
+}));
 
-  const repos = {};
-  for (const app of apps) {
-    const slug = getRepoSlug(app);
-    if (!slug) continue;
-
-    try {
-      const repoData = await fetchJson(`https://api.github.com/repos/${slug}`, headers);
-      if (!repoData) {
-        console.warn(`Skipped ${app.name} (${slug}): repo API unavailable`);
-        continue;
-      }
-
-      const releaseData = await fetchJson(`https://api.github.com/repos/${slug}/releases/latest`, headers);
-      repos[app.name] = {
-        repo: slug,
-        stars: repoData.stargazers_count ?? 0,
-        pushedAt: repoData.pushed_at ?? null,
-        releaseTag: releaseData?.tag_name ?? null,
-        releaseAt: releaseData?.published_at ?? null,
-        language: repoData.language ?? null
-      };
-      console.log(`Updated ${app.name}: ★ ${repos[app.name].stars}`);
-    } catch (err) {
-      console.warn(`Error fetching ${app.name} (${slug}):`, err.message);
-    }
-  }
-
-  const output = {
-    updatedAt: new Date().toISOString(),
-    repos
-  };
-  fs.writeFileSync(STATS_PATH, JSON.stringify(output, null, 2) + "\n", "utf8");
-  console.log(`Wrote ${Object.keys(repos).length} repositories to ${STATS_PATH}`);
+if (failed === entries.length) {
+  console.error("Every request failed; stats.json was not changed.");
+  process.exit(1);
 }
 
-main();
+const repos = Object.fromEntries(entries.filter(([, stats]) => stats));
+fs.writeFileSync(STATS_PATH, JSON.stringify({ updatedAt: new Date().toISOString(), repos }, null, 2) + "\n");
+console.log(`Wrote ${Object.keys(repos).length} repositories to ${STATS_PATH}`);

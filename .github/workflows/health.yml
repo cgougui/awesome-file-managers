@@ -1,0 +1,40 @@
+name: Check List Health
+
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TITLE: List health report
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - name: Check repositories, links and packages
+        id: check
+        run: |
+          code=0
+          node .github/scripts/check-health.mjs > report.md || code=$?
+          cat report.md | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" -le 1 ]
+      - name: Open, update or close the report issue
+        run: |
+          issue=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
+          if [ "${{ steps.check.outputs.code }}" = "0" ]; then
+            if [ -n "$issue" ]; then gh issue close "$issue" --comment "All problems are resolved."; fi
+          elif [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file report.md
+          else
+            gh issue create --title "$TITLE" --body-file report.md
+          fi

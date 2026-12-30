@@ -4,11 +4,11 @@
 
 File managers are among the most frequently used tools on any computer. Every entry here is actively maintained and offers a distinct workflow, from minimal terminal navigators and Finder/Explorer replacements to dual-pane commanders, self-hosted web explorers, and mobile apps.
 
-[![File Manager Ecosystem Landscape](docs/landscape.svg)](https://cgougui.github.io/awesome-file-managers)
+[![File Manager Ecosystem Landscape](docs/landscape.svg)](GUIDE.md#ecosystem-landscape)
 
-| Interactive Finder | Decision Guide | Comparison Matrix |
-| :--- | :--- | :--- |
-| [Filter 54 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
+| Interactive Finder                                                                                                            | Decision Guide                                                        | Comparison Matrix                                                                        |
+| :---------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------- | :--------------------------------------------------------------------------------------- |
+| [Filter 52 tools](https://cgougui.github.io/awesome-file-managers) by OS, layout, SFTP, live stars, and copy install commands | [How to Choose](GUIDE.md) by workflow plus the Shortcut Rosetta Stone | [Side-by-side matrix](COMPARISON.md) of layouts, terminal, remote protocols, and license |
 
 ## Contents
 
@@ -20,7 +20,6 @@ File managers are among the most frequently used tools on any computer. Every en
   - [Cross-platform](#cross-platform)
 - [Web-based](#web-based)
 - [Mobile](#mobile)
-- [Related Lists](#related-lists)
 
 ## Terminal
 
@@ -77,7 +76,6 @@ File managers are among the most frequently used tools on any computer. Every en
 
 ### Cross-platform
 
-- [Arbora](https://arborafm.dev) - Native dual-pane file manager built in Rust with keyboard navigation, an embedded terminal, and SSH/SFTP support (Freemium).
 - [Double Commander](https://doublecmd.sourceforge.io) - Dual-pane file manager inspired by Total Commander, written in Object Pascal (Open Source).
 - [muCommander](https://www.mucommander.com) - Java-based dual-pane file manager with support for multiple remote protocols (Open Source).
 - [RustyFiles](https://github.com/gelenmedya/rustyfiles) - Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O (Open Source).
@@ -92,7 +90,6 @@ File managers are among the most frequently used tools on any computer. Every en
 - [Copyparty](https://github.com/9001/copyparty) - Portable file server with a web file manager, resumable uploads, and WebDAV support, written in Python (Open Source).
 - [Dufs](https://github.com/sigoden/dufs) - Lightweight file server with a web interface for browsing, uploading, searching, and WebDAV, written in Rust (Open Source).
 - [elFinder](https://github.com/Studio-42/elFinder) - JavaScript file manager for the web with a desktop-style interface (Open Source).
-- [FileBrowser](https://github.com/filebrowser/filebrowser) - Self-hosted web file manager with user management and link sharing, written in Go (Open Source).
 - [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) - Single-file PHP web file manager (Open Source).
 
 ## Mobile
@@ -115,7 +112,3 @@ File managers are among the most frequently used tools on any computer. Every en
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](CONTRIBUTING.md) first, or [suggest a file manager](https://github.com/cgougui/awesome-file-managers/issues/new?template=suggest-app.md) using the issue form.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0)

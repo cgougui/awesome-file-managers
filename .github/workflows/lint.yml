@@ -16,4 +16,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: lts/*
+      - run: node .github/scripts/build.mjs --check
       - run: npx awesome-lint

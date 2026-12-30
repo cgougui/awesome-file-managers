@@ -112,10 +112,9 @@
     <rect class="pill-cmd" x="160" y="0" width="78" height="28" rx="14"/><text class="pill-cmd-text" x="199" y="18" text-anchor="middle">ForkLift</text>
     <rect class="pill-cmd" x="246" y="0" width="96" height="28" rx="14"/><text class="pill-cmd-text" x="294" y="18" text-anchor="middle">Total Cmd</text>
 
-    <rect class="pill-cmd" x="0" y="38" width="74" height="28" rx="14"/><text class="pill-cmd-text" x="37" y="56" text-anchor="middle">Arbora</text>
-    <rect class="pill-cmd" x="82" y="38" width="102" height="28" rx="14"/><text class="pill-cmd-text" x="133" y="56" text-anchor="middle">Double Cmd</text>
-    <rect class="pill-cmd" x="192" y="38" width="86" height="28" rx="14"/><text class="pill-cmd-text" x="235" y="56" text-anchor="middle">Krusader</text>
-    <rect class="pill-cmd" x="286" y="38" width="68" height="28" rx="14"/><text class="pill-cmd-text" x="320" y="56" text-anchor="middle">Opus</text>
+    <rect class="pill-cmd" x="0" y="38" width="102" height="28" rx="14"/><text class="pill-cmd-text" x="51" y="56" text-anchor="middle">Double Cmd</text>
+    <rect class="pill-cmd" x="110" y="38" width="86" height="28" rx="14"/><text class="pill-cmd-text" x="153" y="56" text-anchor="middle">Krusader</text>
+    <rect class="pill-cmd" x="204" y="38" width="68" height="28" rx="14"/><text class="pill-cmd-text" x="238" y="56" text-anchor="middle">Opus</text>
 
     <rect class="pill-cmd" x="0" y="76" width="104" height="28" rx="14"/><text class="pill-cmd-text" x="52" y="94" text-anchor="middle">Nimble Cmd</text>
     <rect class="pill-cmd" x="112" y="76" width="126" height="28" rx="14"/><text class="pill-cmd-text" x="175" y="94" text-anchor="middle">Commander One</text>
@@ -129,9 +128,8 @@
     <rect class="pill-web" x="260" y="14" width="104" height="28" rx="14"/><text class="pill-web-text" x="312" y="32" text-anchor="middle">Copyparty</text>
   </g>
   <g transform="translate(514, 426)">
-    <rect class="pill-web" x="0" y="14" width="112" height="28" rx="14"/><text class="pill-web-text" x="56" y="32" text-anchor="middle">FileBrowser</text>
-    <rect class="pill-web" x="128" y="14" width="96" height="28" rx="14"/><text class="pill-web-text" x="176" y="32" text-anchor="middle">elFinder</text>
-    <rect class="pill-web" x="240" y="14" width="144" height="28" rx="14"/><text class="pill-web-text" x="312" y="32" text-anchor="middle">Cloud Commander</text>
+    <rect class="pill-web" x="0" y="14" width="96" height="28" rx="14"/><text class="pill-web-text" x="48" y="32" text-anchor="middle">elFinder</text>
+    <rect class="pill-web" x="112" y="14" width="144" height="28" rx="14"/><text class="pill-web-text" x="184" y="32" text-anchor="middle">Cloud Commander</text>
   </g>
 
   <!-- Row 4: Mobile -->

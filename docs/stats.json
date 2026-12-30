@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:29:46.125Z",
+  "updatedAt": "2026-12-30T14:24:02.862Z",
   "repos": {
     "broot": {
       "repo": "Canop/broot",
@@ -11,7 +11,7 @@
     },
     "clifm": {
       "repo": "leo-arch/clifm",
-      "stars": 1750,
+      "stars": 1749,
       "pushedAt": "2026-12-28T15:12:02Z",
       "releaseTag": "v1.29",
       "releaseAt": "2026-09-18T20:47:17Z",
@@ -19,15 +19,15 @@
     },
     "Far Manager": {
       "repo": "FarGroup/FarManager",
-      "stars": 2287,
-      "pushedAt": "2026-12-28T19:40:12Z",
-      "releaseTag": "ci/v3.0.6773.5102",
-      "releaseAt": "2026-12-28T19:40:13Z",
+      "stars": 2286,
+      "pushedAt": "2026-12-30T12:05:13Z",
+      "releaseTag": "ci/v3.0.6773.5105",
+      "releaseAt": "2026-12-30T12:05:14Z",
       "language": "C++"
     },
     "Joshuto": {
       "repo": "kamiyaa/joshuto",
-      "stars": 3752,
+      "stars": 3749,
       "pushedAt": "2026-10-26T03:51:12Z",
       "releaseTag": null,
       "releaseAt": null,
@@ -35,7 +35,7 @@
     },
     "lf": {
       "repo": "gokcehan/lf",
-      "stars": 9652,
+      "stars": 9651,
       "pushedAt": "2026-12-14T02:14:21Z",
       "releaseTag": "r42",
       "releaseAt": "2026-07-31T07:16:17Z",
@@ -51,7 +51,7 @@
     },
     "nnn": {
       "repo": "jarun/nnn",
-      "stars": 22222,
+      "stars": 22220,
       "pushedAt": "2026-12-29T19:40:34Z",
       "releaseTag": "v5.3",
       "releaseAt": "2026-08-15T14:12:16Z",
@@ -59,7 +59,7 @@
     },
     "ranger": {
       "repo": "ranger/ranger",
-      "stars": 17490,
+      "stars": 17489,
       "pushedAt": "2026-11-26T18:00:21Z",
       "releaseTag": null,
       "releaseAt": null,
@@ -68,7 +68,7 @@
     "superfile": {
       "repo": "yorukot/superfile",
       "stars": 24302,
-      "pushedAt": "2026-12-30T07:29:17Z",
+      "pushedAt": "2026-12-30T13:28:53Z",
       "releaseTag": "v1.6.1",
       "releaseAt": "2026-11-20T18:37:40Z",
       "language": "Go"
@@ -91,8 +91,8 @@
     },
     "Yazi": {
       "repo": "sxyazi/yazi",
-      "stars": 44391,
-      "pushedAt": "2026-12-29T15:56:16Z",
+      "stars": 44393,
+      "pushedAt": "2026-12-30T11:50:17Z",
       "releaseTag": "v26.9.1",
       "releaseAt": "2026-09-01T08:52:30Z",
       "language": "Rust"
@@ -121,6 +121,14 @@
       "releaseAt": "2026-11-03T13:08:14Z",
       "language": "C++"
     },
+    "Arke": {
+      "repo": "Koimsurai/Arke",
+      "stars": 32448,
+      "pushedAt": "2026-12-29T14:45:33Z",
+      "releaseTag": "v0.15.2",
+      "releaseAt": "2026-12-28T05:11:25Z",
+      "language": "Rust"
+    },
     "Explorer++": {
       "repo": "derceg/explorerplusplus",
       "stars": 3376,
@@ -131,8 +139,8 @@
     },
     "Files": {
       "repo": "files-community/Files",
-      "stars": 47626,
-      "pushedAt": "2026-12-30T07:46:43Z",
+      "stars": 47625,
+      "pushedAt": "2026-12-30T14:03:30Z",
       "releaseTag": "v4.4",
       "releaseAt": "2026-12-06T20:51:19Z",
       "language": "C#"
@@ -147,8 +155,8 @@
     },
     "Double Commander": {
       "repo": "doublecmd/doublecmd",
-      "stars": 4997,
-      "pushedAt": "2026-12-29T14:31:11Z",
+      "stars": 4999,
+      "pushedAt": "2026-12-30T12:17:46Z",
       "releaseTag": "v1.2.13",
       "releaseAt": "2026-12-26T10:29:34Z",
       "language": "Pascal"
@@ -156,22 +164,38 @@
     "muCommander": {
       "repo": "mucommander/mucommander",
       "stars": 1303,
-      "pushedAt": "2026-12-30T04:37:53Z",
+      "pushedAt": "2026-12-30T12:06:25Z",
       "releaseTag": "1.6.2-1",
       "releaseAt": "2026-05-14T15:25:55Z",
       "language": "Java"
     },
+    "RustyFiles": {
+      "repo": "gelenmedya/rustyfiles",
+      "stars": 27137,
+      "pushedAt": "2026-12-30T14:18:42Z",
+      "releaseTag": "v1.3.5",
+      "releaseAt": "2026-12-28T08:03:19Z",
+      "language": "Rust"
+    },
+    "Sigma File Manager": {
+      "repo": "aleksey-hoffman/sigma-file-manager",
+      "stars": 7221,
+      "pushedAt": "2026-12-29T22:00:37Z",
+      "releaseTag": "v2.4.0",
+      "releaseAt": "2026-12-29T22:18:08Z",
+      "language": "TypeScript"
+    },
     "Spacedrive": {
       "repo": "spacedriveapp/spacedrive",
-      "stars": 39997,
-      "pushedAt": "2026-12-29T03:47:55Z",
+      "stars": 39995,
+      "pushedAt": "2026-12-30T14:23:06Z",
       "releaseTag": "0.4.3",
       "releaseAt": "2025-03-24T14:16:59Z",
       "language": "Rust"
     },
     "Cloud Commander": {
       "repo": "coderaiser/cloudcmd",
-      "stars": 2049,
+      "stars": 2048,
       "pushedAt": "2026-12-29T23:56:49Z",
       "releaseTag": "v20.0.4",
       "releaseAt": "2026-12-28T23:43:32Z",
@@ -187,35 +211,51 @@
     },
     "Dufs": {
       "repo": "sigoden/dufs",
-      "stars": 11397,
-      "pushedAt": "2026-12-30T03:36:55Z",
+      "stars": 11398,
+      "pushedAt": "2026-12-30T13:16:06Z",
       "releaseTag": "v0.49.0",
       "releaseAt": "2026-12-25T05:02:04Z",
       "language": "Rust"
     },
     "elFinder": {
       "repo": "Studio-42/elFinder",
-      "stars": 4817,
+      "stars": 4816,
       "pushedAt": "2026-08-03T12:51:31Z",
       "releaseTag": "2.1.70",
       "releaseAt": "2026-08-03T12:54:01Z",
       "language": "JavaScript"
     },
-    "FileBrowser": {
-      "repo": "filebrowser/filebrowser",
-      "stars": 35790,
-      "pushedAt": "2026-07-31T10:06:58Z",
-      "releaseTag": "v2.63.23",
-      "releaseAt": "2026-07-27T20:03:21Z",
-      "language": "Go"
-    },
     "Tiny File Manager": {
       "repo": "prasathmani/tinyfilemanager",
-      "stars": 6045,
+      "stars": 6044,
       "pushedAt": "2026-07-20T03:40:58Z",
       "releaseTag": "2.6",
       "releaseAt": "2024-11-05T00:22:30Z",
       "language": "PHP"
+    },
+    "Amaze File Manager": {
+      "repo": "TeamAmaze/AmazeFileManager",
+      "stars": 6544,
+      "pushedAt": "2026-12-30T07:26:39Z",
+      "releaseTag": "v3.11.5",
+      "releaseAt": "2026-11-29T19:23:27Z",
+      "language": "Kotlin"
+    },
+    "Fossify File Manager": {
+      "repo": "FossifyOrg/File-Manager",
+      "stars": 1975,
+      "pushedAt": "2026-12-25T11:59:09Z",
+      "releaseTag": "1.6.5",
+      "releaseAt": "2026-11-21T17:08:59Z",
+      "language": "Kotlin"
+    },
+    "Material Files": {
+      "repo": "zhanghai/MaterialFiles",
+      "stars": 9927,
+      "pushedAt": "2026-10-15T07:33:48Z",
+      "releaseTag": "v1.7.5",
+      "releaseAt": "2026-09-20T06:28:21Z",
+      "language": "Kotlin"
     }
   }
 }

@@ -1,0 +1,1040 @@
+[
+  {
+    "name": "broot",
+    "url": "https://github.com/Canop/broot",
+    "repo": "Canop/broot",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Directory tree navigator with fuzzy search and compact tree overviews.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["terminal", "plugins"],
+    "tags": ["Rust", "Tree", "Fuzzy search"],
+    "install": {
+      "cmd": "brew install broot",
+      "byOs": {
+        "Windows": "winget install --id=Dystroy.broot -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Tree + Fuzzy (optional multi-panel)",
+      "shell": "Shell verbs / subshell",
+      "extensibility": "Config + verbs"
+    }
+  },
+  {
+    "name": "clifm",
+    "url": "https://github.com/leo-arch/clifm",
+    "repo": "leo-arch/clifm",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Command-line file manager designed to work like a shell rather than a full-screen TUI.",
+    "os": ["Linux", "macOS"],
+    "features": ["terminal", "plugins"],
+    "tags": ["C", "Shell-like", "Non-TUI"],
+    "install": {
+      "cmd": "brew install clifm"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, BSD",
+      "layout": "Shell prompt (non-TUI)",
+      "shell": "Native shell",
+      "extensibility": "Plugins"
+    }
+  },
+  {
+    "name": "Far Manager",
+    "url": "https://www.farmanager.com",
+    "repo": "FarGroup/FarManager",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Dual-pane console file manager for Windows with a plugin ecosystem.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "terminal", "plugins"],
+    "tags": ["Console", "Plugins", "Lua"],
+    "install": {
+      "cmd": "winget install --id=FarManager.FarManager -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane",
+      "shell": "Built-in console",
+      "extensibility": "Plugins / Lua macros"
+    }
+  },
+  {
+    "name": "Joshuto",
+    "url": "https://github.com/kamiyaa/joshuto",
+    "repo": "kamiyaa/joshuto",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Ranger-inspired terminal file manager written in Rust.",
+    "os": ["Linux", "macOS"],
+    "features": ["miller", "terminal"],
+    "tags": ["Rust", "Ranger-inspired"],
+    "install": {
+      "cmd": "brew install joshuto"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS",
+      "layout": "Miller columns",
+      "shell": "Shell commands",
+      "extensibility": "TOML config"
+    }
+  },
+  {
+    "name": "lf",
+    "url": "https://github.com/gokcehan/lf",
+    "repo": "gokcehan/lf",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Terminal file manager written in Go and configured via shell commands.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["miller", "terminal", "plugins"],
+    "tags": ["Go", "Shell config"],
+    "install": {
+      "cmd": "brew install lf",
+      "byOs": {
+        "Windows": "winget install --id=gokcehan.lf -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows, BSD",
+      "layout": "Miller columns",
+      "shell": "Shell commands",
+      "extensibility": "Shell scripts"
+    }
+  },
+  {
+    "name": "Midnight Commander",
+    "url": "https://midnight-commander.org",
+    "repo": "MidnightCommander/mc",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Classic dual-pane text-mode file manager in the Norton Commander tradition.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane", "terminal", "sftp", "plugins"],
+    "tags": ["C", "Classic", "Subshell"],
+    "install": {
+      "cmd": "brew install midnight-commander",
+      "byOs": {
+        "Windows": "winget install --id=GNU.MidnightCommander -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows, BSD",
+      "layout": "Dual-pane",
+      "shell": "Built-in subshell",
+      "extensibility": "ExtFS / scripts"
+    }
+  },
+  {
+    "name": "nnn",
+    "url": "https://github.com/jarun/nnn",
+    "repo": "jarun/nnn",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Minimal, extensible terminal file manager with a plugin system.",
+    "os": ["Linux", "macOS"],
+    "features": ["terminal", "plugins"],
+    "tags": ["C", "Minimal", "Plugins"],
+    "install": {
+      "cmd": "brew install nnn"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, BSD",
+      "layout": "Single-pane (4 contexts)",
+      "shell": "Shell spawn",
+      "extensibility": "Shell plugins"
+    }
+  },
+  {
+    "name": "ranger",
+    "url": "https://github.com/ranger/ranger",
+    "repo": "ranger/ranger",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Vim-inspired console file manager with Miller columns and file previews, written in Python.",
+    "os": ["Linux", "macOS"],
+    "features": ["miller", "terminal", "plugins"],
+    "tags": ["Python", "Vim keybindings"],
+    "install": {
+      "cmd": "brew install ranger"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, BSD",
+      "layout": "Miller columns",
+      "shell": "Shell commands",
+      "extensibility": "Python plugins"
+    }
+  },
+  {
+    "name": "superfile",
+    "url": "https://github.com/yorukot/superfile",
+    "repo": "yorukot/superfile",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Multi-panel terminal file manager written in Go.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane", "terminal"],
+    "tags": ["Go", "Multi-panel"],
+    "install": {
+      "cmd": "brew install superfile",
+      "byOs": {
+        "Windows": "winget install --id=yorukot.superfile -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Multi-panel",
+      "shell": "Shell commands",
+      "extensibility": "TOML config"
+    }
+  },
+  {
+    "name": "vifm",
+    "url": "https://github.com/vifm/vifm",
+    "repo": "vifm/vifm",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Dual-pane terminal file manager with Vim keybindings and command-line mode.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane", "terminal", "plugins"],
+    "tags": ["C", "Vim keybindings"],
+    "install": {
+      "cmd": "brew install vifm"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows, BSD",
+      "layout": "Dual-pane",
+      "shell": "Command-line / shell",
+      "extensibility": "Vimscript-like / Lua"
+    }
+  },
+  {
+    "name": "xplr",
+    "url": "https://github.com/sayanarijit/xplr",
+    "repo": "sayanarijit/xplr",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Hackable, minimal TUI file explorer configured and extended in Lua.",
+    "os": ["Linux", "macOS"],
+    "features": ["terminal", "plugins"],
+    "tags": ["Rust", "Lua"],
+    "install": {
+      "cmd": "brew install xplr"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, BSD",
+      "layout": "Single-pane + layouts",
+      "shell": "Shell spawn",
+      "extensibility": "Lua"
+    }
+  },
+  {
+    "name": "Yazi",
+    "url": "https://github.com/sxyazi/yazi",
+    "repo": "sxyazi/yazi",
+    "section": "Terminal",
+    "license": "Open Source",
+    "desc": "Async terminal file manager written in Rust with image previews and Lua plugins.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["miller", "terminal", "plugins"],
+    "tags": ["Rust", "Async", "Lua plugins", "Image previews"],
+    "install": {
+      "cmd": "brew install yazi",
+      "byOs": {
+        "Windows": "winget install --id=sxyazi.yazi -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows, BSD",
+      "layout": "Miller columns",
+      "shell": "Shell spawn",
+      "extensibility": "Lua plugins"
+    }
+  },
+  {
+    "name": "Caja",
+    "url": "https://github.com/mate-desktop/caja",
+    "repo": "mate-desktop/caja",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Default file manager for the MATE desktop, continuing the GNOME 2 Nautilus lineage.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["MATE", "GTK", "GVFS"],
+    "install": {
+      "note": "Linux distro packages (MATE)"
+    },
+    "matrix": {
+      "platforms": "Linux (MATE)",
+      "layout": "Single / Split + Tabs",
+      "terminal": "Extension",
+      "remote": "GVFS (SFTP, SMB, FTP)"
+    }
+  },
+  {
+    "name": "Dolphin",
+    "url": "https://apps.kde.org/dolphin",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "KDE file manager featuring split views, tabs, and an integrated terminal.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "terminal", "sftp", "webdav-s3", "plugins"],
+    "tags": ["KDE", "Qt", "KIO", "Tabs"],
+    "install": {
+      "note": "Linux distro packages (KDE)"
+    },
+    "matrix": {
+      "platforms": "Linux (KDE)",
+      "layout": "Split view + Tabs",
+      "terminal": "Yes (Konsole)",
+      "remote": "KIO (SFTP, SMB, FTP, WebDAV)"
+    }
+  },
+  {
+    "name": "Files (Nautilus)",
+    "url": "https://apps.gnome.org/Nautilus",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Default file manager for the GNOME desktop environment.",
+    "os": ["Linux"],
+    "features": ["sftp", "webdav-s3", "plugins"],
+    "tags": ["GNOME", "GTK", "GVFS", "Tabs"],
+    "install": {
+      "note": "Linux distro packages (GNOME)"
+    },
+    "matrix": {
+      "platforms": "Linux (GNOME)",
+      "layout": "Single-pane + Tabs",
+      "terminal": "Extension",
+      "remote": "GVFS (SFTP, SMB, FTP, WebDAV)"
+    }
+  },
+  {
+    "name": "Krusader",
+    "url": "https://krusader.org",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Twin-panel file manager for KDE with archive handling and directory synchronization tools.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "terminal", "sftp", "plugins"],
+    "tags": ["KDE", "Qt", "Twin-panel", "Sync"],
+    "install": {
+      "note": "Linux distro packages (KDE)"
+    },
+    "matrix": {
+      "platforms": "Linux (KDE)",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Yes (Konsole)",
+      "remote": "KIO (SFTP, SMB, FTP)"
+    }
+  },
+  {
+    "name": "Nemo",
+    "url": "https://github.com/linuxmint/nemo",
+    "repo": "linuxmint/nemo",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Cinnamon's file manager, forked from Nautilus with additional configuration options.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Cinnamon", "GTK", "GVFS"],
+    "install": {
+      "note": "Linux distro packages (Cinnamon)"
+    },
+    "matrix": {
+      "platforms": "Linux (Cinnamon)",
+      "layout": "Split view + Tabs",
+      "terminal": "Extension",
+      "remote": "GVFS (SFTP, SMB, FTP)"
+    }
+  },
+  {
+    "name": "PCManFM-Qt",
+    "url": "https://github.com/lxqt/pcmanfm-qt",
+    "repo": "lxqt/pcmanfm-qt",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Lightweight Qt file manager for the LXQt desktop.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "sftp"],
+    "tags": ["LXQt", "Qt", "Lightweight"],
+    "install": {
+      "note": "Linux distro packages (LXQt)"
+    },
+    "matrix": {
+      "platforms": "Linux (LXQt)",
+      "layout": "Split view + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "GVFS / GIO"
+    }
+  },
+  {
+    "name": "Thunar",
+    "url": "https://docs.xfce.org/xfce/thunar/start",
+    "section": "Linux",
+    "license": "Open Source",
+    "desc": "Lightweight file manager for the Xfce desktop environment.",
+    "os": ["Linux"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Xfce", "GTK", "Lightweight"],
+    "install": {
+      "note": "Linux distro packages (Xfce)"
+    },
+    "matrix": {
+      "platforms": "Linux (Xfce)",
+      "layout": "Split view + Tabs",
+      "terminal": "Custom actions",
+      "remote": "GVFS (SFTP, SMB, FTP)"
+    }
+  },
+  {
+    "name": "Arke",
+    "url": "https://github.com/Koimsurai/Arke",
+    "repo": "Koimsurai/Arke",
+    "section": "Windows",
+    "license": "Open Source",
+    "desc": "GPU-accelerated Windows file explorer alternative built in Rust with GPUI.",
+    "os": ["Windows"],
+    "features": [],
+    "tags": ["Rust", "GPUI", "Tabs"],
+    "install": {
+      "cmd": "cargo install --git https://github.com/Koimsurai/Arke.git"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Single-pane + Tabs",
+      "terminal": "No",
+      "remote": "Network shares"
+    }
+  },
+  {
+    "name": "Directory Opus",
+    "url": "https://www.gpsoft.com.au",
+    "section": "Windows",
+    "license": "Commercial",
+    "desc": "Configurable Explorer replacement with dual-pane layouts and scripting support.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Scripting", "Tabs", "FTP/SFTP (Pro)"],
+    "install": {
+      "cmd": "winget install --id=GPSoftware.DirectoryOpus -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "CLI / Scripting",
+      "remote": "FTP, SFTP (Pro)"
+    }
+  },
+  {
+    "name": "Explorer++",
+    "url": "https://explorerplusplus.com",
+    "repo": "derceg/explorerplusplus",
+    "section": "Windows",
+    "license": "Open Source",
+    "desc": "Lightweight, tabbed Windows Explorer alternative.",
+    "os": ["Windows"],
+    "features": [],
+    "tags": ["Lightweight", "Tabs"],
+    "install": {
+      "cmd": "winget install --id=derceg.Explorer++ -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Single-pane + Tabs",
+      "terminal": "No",
+      "remote": "Windows shares"
+    }
+  },
+  {
+    "name": "File Pilot",
+    "url": "https://filepilot.tech",
+    "section": "Windows",
+    "license": "Commercial",
+    "desc": "Native, hardware-accelerated Windows file explorer alternative focused on speed and keyboard workflows.",
+    "os": ["Windows"],
+    "features": ["dual-pane"],
+    "tags": ["Native", "Hardware-accelerated", "Keyboard"],
+    "install": {
+      "note": "Direct download (.exe) from filepilot.tech"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Multi-pane + Tabs",
+      "terminal": "Terminal launch",
+      "remote": "Windows shares"
+    }
+  },
+  {
+    "name": "Files",
+    "url": "https://files.community",
+    "repo": "files-community/Files",
+    "section": "Windows",
+    "license": "Open Source",
+    "desc": "Tabbed Windows file manager with dual panes and file tags.",
+    "os": ["Windows"],
+    "features": ["dual-pane"],
+    "tags": ["WinUI", "Tabs", "Tags"],
+    "install": {
+      "cmd": "winget install FilesCommunity.Files"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "Windows shares / Cloud drives"
+    }
+  },
+  {
+    "name": "FreeCommander",
+    "url": "https://freecommander.com",
+    "section": "Windows",
+    "license": "Freemium",
+    "desc": "Dual-pane Windows file manager with tabs and built-in viewers.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "sftp"],
+    "tags": ["Tabs", "Built-in viewers"],
+    "install": {
+      "cmd": "winget install --id=MarekJasinski.FreeCommanderXE -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "DOS prompt bar",
+      "remote": "FTP / SFTP (Donor)"
+    }
+  },
+  {
+    "name": "Multi Commander",
+    "url": "https://multicommander.com",
+    "section": "Windows",
+    "license": "Freeware",
+    "desc": "Dual-pane Windows file manager with tabs, scripting, and built-in file viewers.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Tabs", "Scripting", "Viewers"],
+    "install": {
+      "cmd": "winget install --id=MathiasSvensson.MultiCommander -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Command line",
+      "remote": "FTP / SFTP"
+    }
+  },
+  {
+    "name": "OneCommander",
+    "url": "https://onecommander.com",
+    "section": "Windows",
+    "license": "Freemium",
+    "desc": "Windows file manager supporting Miller columns and dual-pane layouts.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "miller"],
+    "tags": ["Miller columns", "Tabs"],
+    "install": {
+      "cmd": "winget install --id=MilosParipovic.OneCommander -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane / Miller columns + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "Windows shares"
+    }
+  },
+  {
+    "name": "Total Commander",
+    "url": "https://www.ghisler.com",
+    "section": "Windows",
+    "license": "Commercial",
+    "desc": "Dual-pane file manager with an extensive plugin ecosystem.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Classic", "Plugin ecosystem"],
+    "install": {
+      "cmd": "winget install --id=Ghisler.TotalCommander -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Command line",
+      "remote": "FTP / SFTP (Plugin)"
+    }
+  },
+  {
+    "name": "XYplorer",
+    "url": "https://www.xyplorer.com",
+    "section": "Windows",
+    "license": "Commercial",
+    "desc": "Tabbed, portable file manager for Windows with scripting support.",
+    "os": ["Windows"],
+    "features": ["dual-pane", "plugins"],
+    "tags": ["Portable", "Scripting", "Tabs"],
+    "install": {
+      "cmd": "winget install --id=CologneCodeCompany.XYplorer -e"
+    },
+    "matrix": {
+      "platforms": "Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Command line",
+      "remote": "Windows shares"
+    }
+  },
+  {
+    "name": "Bloom",
+    "url": "https://bloomapp.club",
+    "section": "macOS",
+    "license": "Commercial",
+    "desc": "Native macOS file manager with multi-tab browsing, dual-pane views, and keyboard navigation.",
+    "os": ["macOS"],
+    "features": ["dual-pane"],
+    "tags": ["Native macOS", "Tabs", "Keyboard"],
+    "install": {
+      "cmd": "brew install --cask bloom"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "Mounted shares"
+    }
+  },
+  {
+    "name": "Commander One",
+    "url": "https://commander-one.com",
+    "section": "macOS",
+    "license": "Freemium",
+    "desc": "Dual-pane macOS file manager with archive and cloud storage support.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "terminal", "sftp", "webdav-s3"],
+    "tags": ["Archives", "Cloud storage"],
+    "install": {
+      "cmd": "brew install --cask commander-one"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Built-in emulator",
+      "remote": "FTP, SFTP, S3, WebDAV (Pro)"
+    }
+  },
+  {
+    "name": "ForkLift",
+    "url": "https://binarynights.com",
+    "section": "macOS",
+    "license": "Commercial",
+    "desc": "Dual-pane file manager with built-in remote connections including SFTP and S3.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["SFTP", "S3", "Sync"],
+    "install": {
+      "cmd": "brew install --cask forklift"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "SFTP, FTP, S3, SMB, WebDAV"
+    }
+  },
+  {
+    "name": "Marta",
+    "url": "https://marta.sh",
+    "section": "macOS",
+    "license": "Freeware",
+    "desc": "Native, extensible dual-pane file manager configured in Lua.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "plugins"],
+    "tags": ["Native macOS", "Lua config"],
+    "install": {
+      "cmd": "brew install --cask marta"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Action / terminal",
+      "remote": "No"
+    }
+  },
+  {
+    "name": "Nimble Commander",
+    "url": "https://github.com/mikekazakov/nimble-commander",
+    "repo": "mikekazakov/nimble-commander",
+    "section": "macOS",
+    "license": "Open Source",
+    "desc": "Native dual-pane file manager for macOS.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "terminal", "sftp", "webdav-s3"],
+    "tags": ["Native C++", "Built-in terminal"],
+    "install": {
+      "cmd": "brew install --cask nimble-commander"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Yes",
+      "remote": "SFTP, FTP, WebDAV"
+    }
+  },
+  {
+    "name": "QSpace",
+    "url": "https://qspace.awehunt.com",
+    "section": "macOS",
+    "license": "Freemium",
+    "desc": "Multi-pane macOS file manager supporting customizable split workspaces and remote servers.",
+    "os": ["macOS"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["Multi-pane", "Workspaces", "Remote"],
+    "install": {
+      "note": "Mac App Store / Direct download"
+    },
+    "matrix": {
+      "platforms": "macOS",
+      "layout": "Multi-pane (up to 4) + Tabs",
+      "terminal": "Open terminal action",
+      "remote": "SFTP, FTP, S3, SMB, WebDAV"
+    }
+  },
+  {
+    "name": "Double Commander",
+    "url": "https://doublecmd.sourceforge.io",
+    "repo": "doublecmd/doublecmd",
+    "section": "Cross-platform",
+    "license": "Open Source",
+    "desc": "Dual-pane file manager inspired by Total Commander, written in Object Pascal.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Object Pascal", "Total Commander-style"],
+    "install": {
+      "cmd": "winget install -e --id alexx2000.DoubleCommander"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "Terminal launch",
+      "remote": "FTP / SFTP (Plugin)"
+    }
+  },
+  {
+    "name": "muCommander",
+    "url": "https://www.mucommander.com",
+    "repo": "mucommander/mucommander",
+    "section": "Cross-platform",
+    "license": "Open Source",
+    "desc": "Java-based dual-pane file manager with support for multiple remote protocols.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["Java", "Remote protocols"],
+    "install": {
+      "cmd": "brew install --cask mucommander",
+      "byOs": {
+        "Windows": "winget install --id=muCommander.muCommander -e"
+      }
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Dual-pane + Tabs",
+      "terminal": "No",
+      "remote": "FTP, SFTP, SMB, NFS, S3, WebDAV"
+    }
+  },
+  {
+    "name": "RustyFiles",
+    "url": "https://github.com/gelenmedya/rustyfiles",
+    "repo": "gelenmedya/rustyfiles",
+    "section": "Cross-platform",
+    "license": "Open Source",
+    "desc": "Dual-pane file manager for Windows and macOS built in Rust for non-blocking I/O.",
+    "os": ["macOS", "Windows"],
+    "features": ["dual-pane"],
+    "tags": ["Rust", "Non-blocking I/O"],
+    "install": {
+      "cmd": "brew install --cask gelenmedya/rustyfiles/rustyfiles"
+    },
+    "matrix": {
+      "platforms": "macOS, Windows",
+      "layout": "Dual-pane",
+      "terminal": "Terminal launch",
+      "remote": "Network shares"
+    }
+  },
+  {
+    "name": "Sigma File Manager",
+    "url": "https://github.com/aleksey-hoffman/sigma-file-manager",
+    "repo": "aleksey-hoffman/sigma-file-manager",
+    "section": "Cross-platform",
+    "license": "Open Source",
+    "desc": "Modern cross-platform file manager with smart search, tabs, and customizable workspaces.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["dual-pane"],
+    "tags": ["Smart search", "Tabs", "Workspaces"],
+    "install": {
+      "cmd": "winget install -e --id AlekseyHoffman.SigmaFileManager"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Single / Split + Tabs",
+      "terminal": "No",
+      "remote": "Network shares"
+    }
+  },
+  {
+    "name": "Spacedrive",
+    "url": "https://github.com/spacedriveapp/spacedrive",
+    "repo": "spacedriveapp/spacedrive",
+    "section": "Cross-platform",
+    "license": "Open Source",
+    "desc": "Cross-device file explorer indexing local and cloud files into one library, written in Rust.",
+    "os": ["Linux", "macOS", "Windows"],
+    "features": ["webdav-s3"],
+    "tags": ["Rust", "Cross-device", "File indexing"],
+    "install": {
+      "note": "Installers on spacedrive.com / GitHub Releases"
+    },
+    "matrix": {
+      "platforms": "Linux, macOS, Windows",
+      "layout": "Library / Multi-view",
+      "terminal": "No",
+      "remote": "Cross-device P2P / Cloud"
+    }
+  },
+  {
+    "name": "Cloud Commander",
+    "url": "https://github.com/coderaiser/cloudcmd",
+    "repo": "coderaiser/cloudcmd",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Dual-pane web file manager with a console and editor, built on Node.js.",
+    "os": ["Web"],
+    "features": ["dual-pane", "terminal"],
+    "tags": ["Node.js", "Web console", "Editor"],
+    "install": {
+      "cmd": "npm install cloudcmd -g"
+    },
+    "matrix": {
+      "stack": "Node.js",
+      "layout": "Dual-pane",
+      "console": "Web console + editor",
+      "remote": "HTTP / Web"
+    }
+  },
+  {
+    "name": "Copyparty",
+    "url": "https://github.com/9001/copyparty",
+    "repo": "9001/copyparty",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Portable file server with a web file manager, resumable uploads, and WebDAV support, written in Python.",
+    "os": ["Web"],
+    "features": ["webdav-s3"],
+    "tags": ["Python", "Resumable uploads", "WebDAV", "Multi-user"],
+    "install": {
+      "cmd": "pip install copyparty"
+    },
+    "matrix": {
+      "stack": "Python",
+      "layout": "Single-pane web UI",
+      "console": "Media/text viewer",
+      "remote": "HTTP, WebDAV"
+    }
+  },
+  {
+    "name": "Dufs",
+    "url": "https://github.com/sigoden/dufs",
+    "repo": "sigoden/dufs",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Lightweight file server with a web interface for browsing, uploading, searching, and WebDAV, written in Rust.",
+    "os": ["Web"],
+    "features": ["webdav-s3"],
+    "tags": ["Rust", "Lightweight", "WebDAV", "Multi-user"],
+    "install": {
+      "cmd": "cargo install dufs"
+    },
+    "matrix": {
+      "stack": "Rust",
+      "layout": "Single-pane web UI",
+      "console": "Text viewer/editor",
+      "remote": "HTTP, WebDAV"
+    }
+  },
+  {
+    "name": "elFinder",
+    "url": "https://github.com/Studio-42/elFinder",
+    "repo": "Studio-42/elFinder",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "JavaScript file manager for the web with a desktop-style interface.",
+    "os": ["Web"],
+    "features": ["plugins"],
+    "tags": ["JavaScript", "Desktop-style UI"],
+    "install": {
+      "note": "GitHub release / Composer / npm widget"
+    },
+    "matrix": {
+      "stack": "JS / PHP",
+      "layout": "Desktop-style web UI",
+      "console": "File editor",
+      "remote": "HTTP / Connectors"
+    }
+  },
+  {
+    "name": "Tiny File Manager",
+    "url": "https://github.com/prasathmani/tinyfilemanager",
+    "repo": "prasathmani/tinyfilemanager",
+    "section": "Web-based",
+    "license": "Open Source",
+    "desc": "Single-file PHP web file manager.",
+    "os": ["Web"],
+    "features": [],
+    "tags": ["PHP", "Single-file", "Multi-user"],
+    "install": {
+      "note": "Single-file PHP script drop-in"
+    },
+    "matrix": {
+      "stack": "PHP",
+      "layout": "Single-pane web UI",
+      "console": "Code editor",
+      "remote": "HTTP"
+    }
+  },
+  {
+    "name": "Amaze File Manager",
+    "url": "https://github.com/TeamAmaze/AmazeFileManager",
+    "repo": "TeamAmaze/AmazeFileManager",
+    "section": "Mobile",
+    "license": "Open Source",
+    "desc": "Material Design Android file manager with root explorer, cloud plugins, and an app manager.",
+    "os": ["Android"],
+    "features": ["dual-pane", "sftp", "plugins"],
+    "tags": ["Material Design", "Root", "App manager"],
+    "install": {
+      "note": "F-Droid / Google Play / GitHub Releases"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Single / Dual-pane",
+      "remote": "FTP, SFTP, SMB, Cloud (Plugin)",
+      "system": "Root explorer"
+    }
+  },
+  {
+    "name": "Documents",
+    "url": "https://readdle.com/documents",
+    "section": "Mobile",
+    "license": "Freemium",
+    "desc": "Feature-rich iOS and iPadOS file manager, media player, archive handler, and cloud hub.",
+    "os": ["iOS"],
+    "features": ["sftp", "webdav-s3"],
+    "tags": ["iPadOS", "Media & PDF", "Cloud"],
+    "install": {
+      "note": "App Store (iPhone & iPad)"
+    },
+    "matrix": {
+      "platforms": "iOS, iPadOS",
+      "layout": "Single-pane + Tabs",
+      "remote": "WebDAV, SMB, FTP, SFTP, Cloud",
+      "system": "Files app integration"
+    }
+  },
+  {
+    "name": "Fossify File Manager",
+    "url": "https://github.com/FossifyOrg/File-Manager",
+    "repo": "FossifyOrg/File-Manager",
+    "section": "Mobile",
+    "license": "Open Source",
+    "desc": "Privacy-focused, ad-free Android file manager forked from Simple File Manager.",
+    "os": ["Android"],
+    "features": [],
+    "tags": ["Privacy", "Ad-free", "Offline"],
+    "install": {
+      "note": "F-Droid / Google Play / GitHub Releases"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Single-pane",
+      "remote": "Local only (no internet permission)",
+      "system": "Storage Access Framework"
+    }
+  },
+  {
+    "name": "Material Files",
+    "url": "https://github.com/zhanghai/MaterialFiles",
+    "repo": "zhanghai/MaterialFiles",
+    "section": "Mobile",
+    "license": "Open Source",
+    "desc": "Lightweight, Material Design Android file manager supporting root access, SMB, SFTP, and FTP.",
+    "os": ["Android"],
+    "features": ["sftp", "webdav-s3"],
+    "tags": ["Material Design", "Root", "SMB/SFTP"],
+    "install": {
+      "note": "F-Droid / Google Play / GitHub Releases"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Single-pane",
+      "remote": "SMB, SFTP, FTP, WebDAV",
+      "system": "Root explorer"
+    }
+  },
+  {
+    "name": "MiXplorer",
+    "url": "https://mixplorer.com",
+    "section": "Mobile",
+    "license": "Freeware",
+    "desc": "Fast, customizable dual-pane Android file manager with archive tools and cloud storage support.",
+    "os": ["Android"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["Power user", "Archives", "Cloud"],
+    "install": {
+      "note": "APK on mixplorer.com / XDA (Silver on Play Store)"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Dual-pane + Tabs",
+      "remote": "SMB, SFTP, FTP, WebDAV, Cloud",
+      "system": "Root explorer"
+    }
+  },
+  {
+    "name": "Owlfiles",
+    "url": "https://www.skyjos.com/owlfiles",
+    "section": "Mobile",
+    "license": "Freemium",
+    "desc": "Network-focused file manager for iOS and Android supporting SMB, NFS, FTP/SFTP, WebDAV, and cloud drives.",
+    "os": ["iOS", "Android"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["SMB/NFS", "SFTP", "Cloud"],
+    "install": {
+      "note": "App Store / Google Play"
+    },
+    "matrix": {
+      "platforms": "iOS, Android",
+      "layout": "Dual-pane + Tabs",
+      "remote": "SMB, NFS, SFTP, FTP, WebDAV, Cloud",
+      "system": "Files app / SAF"
+    }
+  },
+  {
+    "name": "Solid Explorer",
+    "url": "https://neatbytes.com/solidexplorer",
+    "section": "Mobile",
+    "license": "Freemium",
+    "desc": "Dual-pane Android file manager with AES encryption, archive support, and cloud/remote connections.",
+    "os": ["Android"],
+    "features": ["dual-pane", "sftp", "webdav-s3"],
+    "tags": ["Dual-pane", "AES Encryption", "Cloud"],
+    "install": {
+      "note": "Google Play (14-day trial)"
+    },
+    "matrix": {
+      "platforms": "Android",
+      "layout": "Dual-pane",
+      "remote": "SMB, SFTP, FTP, WebDAV, Cloud",
+      "system": "Root explorer"
+    }
+  }
+]

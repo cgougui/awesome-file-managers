@@ -27,7 +27,6 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 
 | Name | Platforms | Layout Style | Embedded Terminal | Remote Protocols | License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Arbora](https://arborafm.dev) | Linux, macOS, Windows | Dual-pane | Yes | SSH / SFTP | Freemium |
 | [Double Commander](https://doublecmd.sourceforge.io) | Linux, macOS, Windows | Dual-pane + Tabs | Terminal launch | FTP / SFTP (Plugin) | Open Source |
 | [muCommander](https://www.mucommander.com) | Linux, macOS, Windows | Dual-pane + Tabs | No | FTP, SFTP, SMB, NFS, S3, WebDAV | Open Source |
 | [RustyFiles](https://github.com/gelenmedya/rustyfiles) | macOS, Windows | Dual-pane | Terminal launch | Network shares | Open Source |
@@ -80,7 +79,6 @@ An objective side-by-side comparison of file managers listed in [Awesome File Ma
 | [Copyparty](https://github.com/9001/copyparty) | Python | Single-pane web UI | Media/text viewer | HTTP, WebDAV | Open Source |
 | [Dufs](https://github.com/sigoden/dufs) | Rust | Single-pane web UI | Text viewer/editor | HTTP, WebDAV | Open Source |
 | [elFinder](https://github.com/Studio-42/elFinder) | JS / PHP | Desktop-style web UI | File editor | HTTP / Connectors | Open Source |
-| [FileBrowser](https://github.com/filebrowser/filebrowser) | Go | Single-pane web UI | Code editor + shell commands | HTTP | Open Source |
 | [Tiny File Manager](https://github.com/prasathmani/tinyfilemanager) | PHP | Single-pane web UI | Code editor | HTTP | Open Source |
 
 ## Mobile
