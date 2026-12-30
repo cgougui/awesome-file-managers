@@ -15,14 +15,15 @@
       --bg: #f8fafc;
       --surface: #ffffff;
       --surface-alt: #f1f5f9;
-      --border: #e2e8f0;
+      --border: #d8e1ec;
+      --border-strong: #cbd5e1;
       --text: #0f172a;
+      --text-secondary: #334155;
       --text-muted: #475569;
-      --accent: #2563eb;
+      --accent: #1d4ed8;
+      --accent-hover: #1e40af;
       --accent-soft: #eff6ff;
-      --accent-border: #bfdbfe;
-      --tag-bg: #f1f5f9;
-      --tag-text: #334155;
+      --accent-border: #93c5fd;
       --oss-bg: #ecfdf5;
       --oss-text: #065f46;
       --free-bg: #f0f9ff;
@@ -31,29 +32,30 @@
       --freemium-text: #92400e;
       --commercial-bg: #fdf2f8;
       --commercial-text: #9d174d;
-      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
-      --radius: 10px;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --radius: 12px;
     }
 
     [data-theme="dark"] {
       --bg: #0b1120;
       --surface: #111827;
-      --surface-alt: #1e293b;
-      --border: #1f2937;
-      --text: #f1f5f9;
+      --surface-alt: #1a2436;
+      --border: #253247;
+      --border-strong: #334155;
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
       --accent: #60a5fa;
-      --accent-soft: rgba(59, 130, 246, 0.14);
-      --accent-border: rgba(96, 165, 250, 0.4);
-      --tag-bg: #1e293b;
-      --tag-text: #cbd5e1;
-      --oss-bg: rgba(16, 185, 129, 0.15);
+      --accent-hover: #93c5fd;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-border: rgba(96, 165, 250, 0.45);
+      --oss-bg: rgba(16, 185, 129, 0.16);
       --oss-text: #6ee7b7;
-      --free-bg: rgba(14, 165, 233, 0.15);
+      --free-bg: rgba(14, 165, 233, 0.16);
       --free-text: #7dd3fc;
-      --freemium-bg: rgba(245, 158, 11, 0.15);
+      --freemium-bg: rgba(245, 158, 11, 0.16);
       --freemium-text: #fcd34d;
-      --commercial-bg: rgba(236, 72, 153, 0.15);
+      --commercial-bg: rgba(236, 72, 153, 0.16);
       --commercial-text: #f9a8d4;
       --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
     }
@@ -63,39 +65,60 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-size: 16px;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    .container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 24px 20px 56px;
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
     }
 
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Header */
     header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 16px;
-      margin-bottom: 24px;
+      gap: 18px;
+      margin-bottom: 22px;
     }
 
     .title-block h1 {
       margin: 0 0 6px;
-      font-size: 1.85rem;
-      letter-spacing: -0.02em;
+      font-size: 1.9rem;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
     }
 
     .title-block p {
-      margin: 0;
-      color: var(--text-muted);
-      max-width: 680px;
+      margin: 0 0 10px;
+      color: var(--text-secondary);
+      max-width: 640px;
+      font-size: 0.98rem;
+    }
+
+    .sub-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.88rem;
+      font-weight: 500;
     }
 
     .header-actions {
@@ -108,14 +131,16 @@
     .btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      padding: 7px 13px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
+      min-height: 38px;
+      padding: 7px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.875rem;
-      font-weight: 500;
+      font-size: 0.88rem;
+      font-weight: 550;
       cursor: pointer;
       transition: border-color 0.15s, background 0.15s;
     }
@@ -130,8 +155,105 @@
       color: #ffffff;
       border-color: var(--accent);
     }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
     [data-theme="dark"] .btn-primary {
       color: #0b1120;
+    }
+
+    .btn-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+    [data-theme="dark"] .btn-badge {
+      color: #0b1120;
+    }
+
+    /* Category Tabs */
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cat-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 36px;
+      padding: 6px 14px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.12s, color 0.12s, border-color 0.12s;
+    }
+
+    .cat-tab:hover {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .cat-tab.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .cat-count {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .cat-tab.active .cat-count {
+      color: var(--accent);
+    }
+
+    /* Search & Filter Toolbar */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1 1 280px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.95rem;
     }
 
     .presets {
@@ -139,75 +261,54 @@
       flex-wrap: wrap;
       gap: 8px;
       align-items: center;
-      margin-bottom: 18px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
     }
 
     .presets-label {
-      font-size: 0.8rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       color: var(--text-muted);
-      margin-right: 4px;
+      margin-right: 2px;
     }
 
     .preset-btn {
-      padding: 5px 11px;
+      padding: 4px 11px;
       border-radius: 999px;
       border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.82rem;
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      font-size: 0.83rem;
+      font-weight: 500;
       cursor: pointer;
     }
 
     .preset-btn:hover {
       border-color: var(--accent);
+      color: var(--accent);
       background: var(--accent-soft);
     }
 
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow);
-      margin-bottom: 22px;
-    }
-
-    .search-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .search-input {
-      flex: 1 1 280px;
-      padding: 10px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface-alt);
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-
-    .search-input:focus {
-      outline: 2px solid var(--accent-border);
-      border-color: var(--accent);
+    .filters-drawer {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
     }
 
     .filter-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
     }
 
     .filter-group h3 {
       margin: 0 0 8px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       color: var(--text-muted);
     }
 
@@ -218,15 +319,15 @@
     }
 
     .chip {
-      padding: 4px 10px;
+      padding: 5px 11px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: var(--surface-alt);
-      color: var(--text-muted);
-      font-size: 0.82rem;
+      color: var(--text-secondary);
+      font-size: 0.83rem;
       cursor: pointer;
       user-select: none;
-      transition: all 0.12s;
+      transition: border-color 0.12s, background 0.12s, color 0.12s;
     }
 
     .chip:hover {
@@ -241,57 +342,163 @@
       font-weight: 600;
     }
 
+    /* Results Bar */
     .results-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 14px;
+      gap: 12px;
+      margin-bottom: 18px;
       font-size: 0.9rem;
-      color: var(--text-muted);
+      color: var(--text-secondary);
     }
 
+    .results-summary strong {
+      color: var(--text);
+    }
+
+    .results-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sort-select {
+      min-height: 36px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .view-btn {
+      min-height: 34px;
+      padding: 4px 12px;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .view-btn + .view-btn {
+      border-left: 1px solid var(--border-strong);
+    }
+
+    .view-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Section Headings for Grouped View */
+    .section-group {
+      margin-bottom: 30px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-heading span {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 2-Column Readable Cards */
     .cards {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 14px;
+      grid-template-columns: repeat(auto-fill, minmax(440px, 1fr));
+      gap: 16px;
+    }
+
+    @media (max-width: 520px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 18px 20px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
-      transition: transform 0.12s, border-color 0.12s;
+      gap: 14px;
+      transition: border-color 0.14s, transform 0.14s;
     }
 
     .card:hover {
-      transform: translateY(-1px);
       border-color: var(--accent-border);
+      transform: translateY(-1px);
     }
 
     .card-head {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .card-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
     }
 
     .card-title {
-      font-size: 1.05rem;
-      font-weight: 650;
+      font-size: 1.12rem;
+      font-weight: 700;
       margin: 0;
+      line-height: 1.3;
+    }
+
+    .card-stats {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-stars {
+      font-weight: 650;
+      color: var(--text-secondary);
     }
 
     .license-badge {
-      font-size: 0.74rem;
-      font-weight: 600;
+      font-size: 0.72rem;
+      font-weight: 650;
       padding: 2px 8px;
       border-radius: 999px;
       white-space: nowrap;
@@ -303,44 +510,36 @@
     .lic-commercial { background: var(--commercial-bg); color: var(--commercial-text); }
 
     .card-desc {
-      margin: 6px 0 0;
-      font-size: 0.9rem;
-      color: var(--text-muted);
+      margin: 8px 0 0;
+      font-size: 0.95rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
     }
 
-    .card-tags {
+    .card-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 5px;
-    }
-
-    .tag {
-      font-size: 0.75rem;
-      padding: 2px 7px;
-      border-radius: 6px;
-      background: var(--tag-bg);
-      color: var(--tag-text);
-    }
-
-    .empty {
-      text-align: center;
-      padding: 48px 20px;
-      background: var(--surface);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
+      align-items: center;
+      gap: 6px 14px;
+      font-size: 0.82rem;
       color: var(--text-muted);
+    }
+
+    .meta-item strong {
+      color: var(--text-secondary);
+      font-weight: 600;
     }
 
     .install-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      padding: 7px 10px;
+      gap: 10px;
+      padding: 8px 12px;
       border-radius: 8px;
       background: var(--surface-alt);
       border: 1px solid var(--border);
-      font-size: 0.78rem;
+      font-size: 0.8rem;
     }
 
     .install-cmd {
@@ -352,19 +551,19 @@
     }
 
     .install-note {
-      color: var(--text-muted);
+      color: var(--text-secondary);
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }
 
     .copy-btn {
-      padding: 3px 9px;
+      padding: 4px 10px;
       border-radius: 6px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
@@ -377,13 +576,79 @@
       text-decoration: none;
     }
 
+    /* Compact List View */
+    .list-table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow-x: auto;
+    }
+
+    .list-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+
+    .list-table th {
+      padding: 12px 14px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    .list-table td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-secondary);
+    }
+
+    .list-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .list-table tr:hover td {
+      background: var(--surface-alt);
+    }
+
+    .list-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+
+    .list-sub {
+      margin-top: 3px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      max-width: 420px;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius);
+      color: var(--text-secondary);
+    }
+
+    /* Quiz & Landscape Panels */
     .quiz-panel {
       background: var(--surface);
       border: 1px solid var(--accent-border);
       border-radius: var(--radius);
       padding: 20px;
       box-shadow: var(--shadow);
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .quiz-header {
@@ -396,11 +661,11 @@
 
     .quiz-header h2 {
       margin: 0;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
     }
 
     .quiz-progress {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: var(--text-muted);
       font-weight: 600;
     }
@@ -408,7 +673,7 @@
     .quiz-question {
       margin: 0 0 12px;
       font-size: 1rem;
-      font-weight: 600;
+      font-weight: 650;
     }
 
     .quiz-options {
@@ -419,7 +684,7 @@
 
     .quiz-option {
       text-align: left;
-      padding: 12px 14px;
+      padding: 13px 15px;
       border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--surface-alt);
@@ -435,19 +700,19 @@
 
     .quiz-option strong {
       display: block;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       margin-bottom: 3px;
     }
 
     .quiz-option span {
       display: block;
-      font-size: 0.8rem;
-      color: var(--text-muted);
+      font-size: 0.83rem;
+      color: var(--text-secondary);
     }
 
     .quiz-results {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 12px;
       margin-top: 12px;
     }
@@ -455,17 +720,18 @@
     .quiz-match {
       border: 1px solid var(--border);
       background: var(--surface-alt);
-      border-radius: 9px;
-      padding: 14px;
+      border-radius: 10px;
+      padding: 15px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
     }
 
     .quiz-why {
-      font-size: 0.82rem;
-      color: var(--text-muted);
+      font-size: 0.84rem;
+      color: var(--accent);
+      font-weight: 600;
       margin: 4px 0 0;
     }
 
@@ -482,7 +748,7 @@
       border-radius: var(--radius);
       padding: 16px;
       box-shadow: var(--shadow);
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
     .landscape-panel img {
@@ -494,52 +760,15 @@
 
     .hidden { display: none; }
 
-    .results-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .sort-select {
-      padding: 5px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-size: 0.84rem;
-      cursor: pointer;
-    }
-
-    .pulse-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-      font-size: 0.76rem;
-      color: var(--text-muted);
-    }
-
-    .pulse-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: var(--surface-alt);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-    }
-
     footer {
-      margin-top: 40px;
+      margin-top: 44px;
       padding-top: 20px;
       border-top: 1px solid var(--border);
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       gap: 12px;
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
     }
 
@@ -555,14 +784,17 @@
     <header>
       <div class="title-block">
         <h1>Awesome File Managers</h1>
-        <p>Interactive finder for 54 actively maintained terminal, desktop, web, and mobile file managers. Filter by OS, layout, remote support, and license.</p>
+        <p>Find the right terminal, desktop, web, or mobile file manager across 54 actively maintained tools.</p>
+        <nav class="sub-nav" aria-label="Companion guides">
+          <a href="https://github.com/cgougui/awesome-file-managers/blob/main/GUIDE.md">Decision Guide &amp; Shortcut Rosetta Stone</a>
+          <a href="https://github.com/cgougui/awesome-file-managers/blob/main/COMPARISON.md">Side-by-Side Matrix</a>
+          <a href="https://github.com/cgougui/awesome-file-managers/issues/new?template=suggest-app.md">Suggest an App</a>
+        </nav>
       </div>
       <div class="header-actions">
-        <button class="btn btn-primary" id="quizToggleBtn" type="button">Guide Me (3-Step Quiz)</button>
-        <button class="btn" id="mapToggleBtn" type="button">Ecosystem Map</button>
+        <button class="btn btn-primary" id="quizToggleBtn" type="button" aria-expanded="false">Guide Me (3-Step Quiz)</button>
+        <button class="btn" id="mapToggleBtn" type="button" aria-expanded="false">Ecosystem Map</button>
         <a class="btn" href="https://github.com/cgougui/awesome-file-managers">GitHub Repo</a>
-        <a class="btn" href="https://github.com/cgougui/awesome-file-managers/blob/main/GUIDE.md">Decision Guide</a>
-        <a class="btn" href="https://github.com/cgougui/awesome-file-managers/blob/main/COMPARISON.md">Comparison Matrix</a>
         <button class="btn" id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button>
       </div>
     </header>
@@ -577,90 +809,97 @@
       <img src="landscape.svg" alt="File Manager Ecosystem Landscape diagram">
     </section>
 
-    <div class="presets" aria-label="Quick presets">
-      <span class="presets-label">Quick picks:</span>
-      <button class="preset-btn" data-preset="terminal-tui">Terminal Power User</button>
-      <button class="preset-btn" data-preset="macos-finder">macOS Finder Alternative</button>
-      <button class="preset-btn" data-preset="windows-explorer">Windows Explorer Replacement</button>
-      <button class="preset-btn" data-preset="cross-dual-sftp">Cross-Platform Dual-Pane + SSH</button>
-      <button class="preset-btn" data-preset="self-hosted">Self-Hosted Web</button>
-      <button class="preset-btn" data-preset="mobile">Mobile (Android / iOS)</button>
-    </div>
+    <nav class="category-tabs" id="categoryTabs" aria-label="Browse by category">
+      <button class="cat-tab active" data-cat="" type="button" aria-pressed="true">All <span class="cat-count" id="countAll">54</span></button>
+      <button class="cat-tab" data-cat="Terminal" type="button" aria-pressed="false">Terminal <span class="cat-count" id="countTerminal">12</span></button>
+      <button class="cat-tab" data-cat="Desktop" type="button" aria-pressed="false">Desktop <span class="cat-count" id="countDesktop">29</span></button>
+      <button class="cat-tab" data-cat="Web-based" type="button" aria-pressed="false">Web-based <span class="cat-count" id="countWeb">6</span></button>
+      <button class="cat-tab" data-cat="Mobile" type="button" aria-pressed="false">Mobile <span class="cat-count" id="countMobile">7</span></button>
+    </nav>
 
-    <section class="panel" aria-label="Filters">
+    <section class="panel" aria-label="Search and Filters">
       <div class="search-row">
-        <input id="searchInput" class="search-input" type="search" placeholder="Search by name, language, protocol, or workflow (e.g. Rust, SFTP, Miller, Vim)..." aria-label="Search file managers">
+        <input id="searchInput" class="search-input" type="search" placeholder="Search by name, OS, language, or workflow (e.g. Rust, SFTP, Miller, Vim)..." aria-label="Search file managers">
+        <button id="filtersToggleBtn" class="btn" type="button" aria-expanded="false">
+          Filters <span id="activeFilterBadge" class="btn-badge hidden">0</span>
+        </button>
         <button id="shareBtn" class="btn" type="button">Copy Share Link</button>
-        <button id="resetBtn" class="btn" type="button">Reset</button>
+        <button id="resetBtn" class="btn hidden" type="button">Reset</button>
       </div>
 
-      <div class="filter-grid">
-        <div class="filter-group">
-          <h3>Category</h3>
-          <div class="chips" data-filter="category">
-            <button class="chip" data-value="Terminal" type="button">Terminal</button>
-            <button class="chip" data-value="Desktop" type="button">Desktop</button>
-            <button class="chip" data-value="Web-based" type="button">Web-based</button>
-            <button class="chip" data-value="Mobile" type="button">Mobile</button>
-          </div>
-        </div>
+      <div class="presets" aria-label="Quick presets">
+        <span class="presets-label">Quick picks:</span>
+        <button class="preset-btn" data-preset="terminal-tui" type="button">Terminal TUI</button>
+        <button class="preset-btn" data-preset="macos-finder" type="button">macOS Finder Alt</button>
+        <button class="preset-btn" data-preset="windows-explorer" type="button">Windows Explorer Alt</button>
+        <button class="preset-btn" data-preset="cross-dual-sftp" type="button">Cross-Platform Dual-Pane + SSH</button>
+        <button class="preset-btn" data-preset="self-hosted" type="button">Self-Hosted Web</button>
+        <button class="preset-btn" data-preset="mobile" type="button">Mobile</button>
+      </div>
 
-        <div class="filter-group">
-          <h3>Operating System</h3>
-          <div class="chips" data-filter="os">
-            <button class="chip" data-value="Linux" type="button">Linux</button>
-            <button class="chip" data-value="macOS" type="button">macOS</button>
-            <button class="chip" data-value="Windows" type="button">Windows</button>
-            <button class="chip" data-value="Web" type="button">Browser / Self-hosted</button>
-            <button class="chip" data-value="Android" type="button">Android</button>
-            <button class="chip" data-value="iOS" type="button">iOS</button>
+      <div id="filtersDrawer" class="filters-drawer hidden">
+        <div class="filter-grid">
+          <div class="filter-group">
+            <h3>Operating System</h3>
+            <div class="chips" data-filter="os">
+              <button class="chip" data-value="Linux" type="button">Linux</button>
+              <button class="chip" data-value="macOS" type="button">macOS</button>
+              <button class="chip" data-value="Windows" type="button">Windows</button>
+              <button class="chip" data-value="Web" type="button">Browser / Self-hosted</button>
+              <button class="chip" data-value="Android" type="button">Android</button>
+              <button class="chip" data-value="iOS" type="button">iOS</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <h3>Layout &amp; Features</h3>
-          <div class="chips" data-filter="features">
-            <button class="chip" data-value="dual-pane" type="button">Dual-pane</button>
-            <button class="chip" data-value="miller" type="button">Miller columns</button>
-            <button class="chip" data-value="terminal" type="button">Built-in Terminal</button>
-            <button class="chip" data-value="sftp" type="button">SSH / SFTP</button>
-            <button class="chip" data-value="webdav-s3" type="button">WebDAV / S3</button>
-            <button class="chip" data-value="plugins" type="button">Plugins / Scripting</button>
+          <div class="filter-group">
+            <h3>Layout &amp; Features</h3>
+            <div class="chips" data-filter="features">
+              <button class="chip" data-value="dual-pane" type="button">Dual-pane</button>
+              <button class="chip" data-value="miller" type="button">Miller columns</button>
+              <button class="chip" data-value="terminal" type="button">Built-in Terminal</button>
+              <button class="chip" data-value="sftp" type="button">SSH / SFTP</button>
+              <button class="chip" data-value="webdav-s3" type="button">WebDAV / S3</button>
+              <button class="chip" data-value="plugins" type="button">Plugins / Scripting</button>
+            </div>
           </div>
-        </div>
 
-        <div class="filter-group">
-          <h3>License</h3>
-          <div class="chips" data-filter="license">
-            <button class="chip" data-value="Open Source" type="button">Open Source</button>
-            <button class="chip" data-value="Freeware" type="button">Freeware</button>
-            <button class="chip" data-value="Freemium" type="button">Freemium</button>
-            <button class="chip" data-value="Commercial" type="button">Commercial</button>
+          <div class="filter-group">
+            <h3>License</h3>
+            <div class="chips" data-filter="license">
+              <button class="chip" data-value="Open Source" type="button">Open Source</button>
+              <button class="chip" data-value="Freeware" type="button">Freeware</button>
+              <button class="chip" data-value="Freemium" type="button">Freemium</button>
+              <button class="chip" data-value="Commercial" type="button">Commercial</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <div class="results-bar">
-      <div>
-        <span id="resultCount">Showing 54 of 54 file managers</span>
+      <div class="results-summary">
+        <strong id="resultCount">Showing 54 of 54 file managers</strong>
         <span id="activeSummary"></span>
       </div>
       <div class="results-controls">
-        <span id="statsUpdated" style="font-size:0.8rem;"></span>
-        <label for="sortSelect" style="font-size:0.84rem;">Sort:</label>
+        <span id="statsUpdated" style="font-size:0.8rem; color: var(--text-muted);"></span>
+        <label for="sortSelect" style="font-size:0.85rem;">Sort:</label>
         <select id="sortSelect" class="sort-select" aria-label="Sort file managers">
           <option value="name">Name (A–Z)</option>
           <option value="stars">Most Starred (GitHub)</option>
           <option value="recent">Recently Updated</option>
         </select>
+        <div class="view-toggle" role="group" aria-label="Layout view">
+          <button class="view-btn active" id="viewCardsBtn" type="button" aria-pressed="true">Cards</button>
+          <button class="view-btn" id="viewListBtn" type="button" aria-pressed="false">List</button>
+        </div>
       </div>
     </div>
 
-    <main id="resultsGrid" class="cards" aria-live="polite"></main>
+    <main id="resultsContainer" aria-live="polite"></main>
 
     <footer>
-      <span>Data synced with <strong>awesome-file-managers</strong> (CC0-1.0).</span>
+      <span>Synced with <strong>awesome-file-managers</strong> (CC0-1.0).</span>
       <div class="footer-links">
         <a href="https://github.com/cgougui/awesome-file-managers/issues/new?template=suggest-app.md">Suggest an App</a>
         <a href="https://github.com/cgougui/awesome-file-managers/blob/main/CONTRIBUTING.md">Contributing</a>
@@ -740,9 +979,12 @@
       { name: "Solid Explorer", url: "https://neatbytes.com/solidexplorer", category: "Mobile", os: ["Android"], features: ["dual-pane", "sftp", "webdav-s3"], tags: ["Dual-pane", "AES Encryption", "Cloud"], license: "Freemium", install: { note: "Google Play (14-day trial)" }, desc: "Dual-pane Android file manager with AES encryption, archive support, and cloud/remote connections." }
     ];
 
+    const CATEGORY_ORDER = ["Terminal", "Desktop", "Web-based", "Mobile"];
+
     const state = {
       q: "",
       sort: "name",
+      view: "cards",
       category: new Set(),
       os: new Set(),
       features: new Set(),
@@ -761,7 +1003,7 @@
     };
 
     const searchInput = document.getElementById("searchInput");
-    const resultsGrid = document.getElementById("resultsGrid");
+    const resultsContainer = document.getElementById("resultsContainer");
     const resultCount = document.getElementById("resultCount");
     const activeSummary = document.getElementById("activeSummary");
     const sortSelect = document.getElementById("sortSelect");
@@ -769,6 +1011,12 @@
     const shareBtn = document.getElementById("shareBtn");
     const resetBtn = document.getElementById("resetBtn");
     const themeToggle = document.getElementById("themeToggle");
+    const filtersToggleBtn = document.getElementById("filtersToggleBtn");
+    const filtersDrawer = document.getElementById("filtersDrawer");
+    const activeFilterBadge = document.getElementById("activeFilterBadge");
+    const categoryTabs = document.getElementById("categoryTabs");
+    const viewCardsBtn = document.getElementById("viewCardsBtn");
+    const viewListBtn = document.getElementById("viewListBtn");
 
     function formatStars(n) {
       if (typeof n !== "number") return null;
@@ -786,15 +1034,18 @@
       return `${Math.floor(months / 12)}y ago`;
     }
 
-    function renderPulse(app) {
+    function escapeHtml(str) {
+      return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderStatsText(app) {
       const s = statsData.repos && statsData.repos[app.name];
       if (!s) return "";
       const parts = [];
-      if (typeof s.stars === "number") parts.push(`<span class="pulse-pill">★ ${formatStars(s.stars)}</span>`);
+      if (typeof s.stars === "number") parts.push(`<span class="card-stars">★ ${formatStars(s.stars)}</span>`);
       const updated = formatRelativeDate(s.releaseAt || s.pushedAt);
-      if (updated) parts.push(`<span class="pulse-pill">Updated ${updated}</span>`);
-      if (s.releaseTag) parts.push(`<span class="pulse-pill">${escapeHtml(s.releaseTag)}</span>`);
-      return parts.length ? `<div class="pulse-row">${parts.join("")}</div>` : "";
+      if (updated) parts.push(`<span>${updated}</span>`);
+      return parts.length ? `<div class="card-stats">${parts.join("")}</div>` : "";
     }
 
     async function loadStats() {
@@ -806,7 +1057,7 @@
           statsData = data;
           if (data.updatedAt) {
             const rel = formatRelativeDate(data.updatedAt);
-            statsUpdated.textContent = rel ? `GitHub stats synced ${rel}` : "";
+            statsUpdated.textContent = rel ? `Stats synced ${rel}` : "";
           }
           render();
         }
@@ -823,11 +1074,25 @@
       themeToggle.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
     }
 
+    function initView() {
+      const savedView = localStorage.getItem("afm-view");
+      state.view = savedView === "list" ? "list" : "cards";
+    }
+
     themeToggle.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
       localStorage.setItem("afm-theme", next);
       themeToggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+    });
+
+    function setFiltersOpen(open) {
+      filtersDrawer.classList.toggle("hidden", !open);
+      filtersToggleBtn.setAttribute("aria-expanded", String(open));
+    }
+
+    filtersToggleBtn.addEventListener("click", () => {
+      setFiltersOpen(filtersDrawer.classList.contains("hidden"));
     });
 
     function loadFromUrl() {
@@ -844,6 +1109,9 @@
           raw.split(",").filter(Boolean).forEach((v) => state[key].add(v));
         }
       });
+      if (state.os.size > 0 || state.features.size > 0 || state.license.size > 0) {
+        setFiltersOpen(true);
+      }
     }
 
     function syncUrl() {
@@ -858,13 +1126,34 @@
       window.history.replaceState(null, "", nextUrl);
     }
 
-    function syncChips() {
+    function syncControls() {
       document.querySelectorAll(".chips").forEach((group) => {
         const key = group.dataset.filter;
         group.querySelectorAll(".chip").forEach((chip) => {
-          chip.classList.toggle("active", state[key].has(chip.dataset.value));
+          const isActive = state[key].has(chip.dataset.value);
+          chip.classList.toggle("active", isActive);
+          chip.setAttribute("aria-pressed", String(isActive));
         });
       });
+
+      const activeSingleCat = state.category.size === 1 ? Array.from(state.category)[0] : (state.category.size === 0 ? "" : null);
+      categoryTabs.querySelectorAll(".cat-tab").forEach((tab) => {
+        const active = activeSingleCat === tab.dataset.cat;
+        tab.classList.toggle("active", active);
+        tab.setAttribute("aria-pressed", String(active));
+      });
+
+      const secondaryCount = state.os.size + state.features.size + state.license.size;
+      activeFilterBadge.textContent = String(secondaryCount);
+      activeFilterBadge.classList.toggle("hidden", secondaryCount === 0);
+
+      const hasAnyFilter = Boolean(state.q.trim()) || state.category.size > 0 || secondaryCount > 0;
+      resetBtn.classList.toggle("hidden", !hasAnyFilter);
+
+      viewCardsBtn.classList.toggle("active", state.view === "cards");
+      viewCardsBtn.setAttribute("aria-pressed", String(state.view === "cards"));
+      viewListBtn.classList.toggle("active", state.view === "list");
+      viewListBtn.setAttribute("aria-pressed", String(state.view === "list"));
     }
 
     function licenseClass(license) {
@@ -914,48 +1203,6 @@
       });
     }
 
-    function render() {
-      syncChips();
-      syncUrl();
-      const filtered = sortApps(APPS.filter(matches));
-      resultCount.textContent = `Showing ${filtered.length} of ${APPS.length} file managers`;
-
-      const activeParts = [];
-      if (state.category.size) activeParts.push(`Category: ${Array.from(state.category).join(", ")}`);
-      if (state.os.size) activeParts.push(`OS: ${Array.from(state.os).join(" + ")}`);
-      if (state.features.size) activeParts.push(`Features: ${Array.from(state.features).join(" + ")}`);
-      if (state.license.size) activeParts.push(`License: ${Array.from(state.license).join(", ")}`);
-      activeSummary.textContent = activeParts.length ? ` · ${activeParts.join(" · ")}` : "";
-
-      if (filtered.length === 0) {
-        resultsGrid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;">No file managers match all selected filters. Try removing an OS or feature filter, or <button class="btn" onclick="resetAll()">reset filters</button>.</div>`;
-        return;
-      }
-
-      resultsGrid.innerHTML = filtered.map((app) => `
-        <article class="card">
-          <div>
-            <div class="card-head">
-              <h2 class="card-title"><a href="${app.url}" target="_blank" rel="noopener noreferrer">${app.name}</a></h2>
-              <span class="license-badge ${licenseClass(app.license)}">${app.license}</span>
-            </div>
-            <p class="card-desc">${app.desc}</p>
-          </div>
-          ${renderPulse(app)}
-          <div class="card-tags">
-            <span class="tag">${app.category}</span>
-            ${app.os.map((o) => `<span class="tag">${o}</span>`).join("")}
-            ${app.tags.slice(0, 3).map((t) => `<span class="tag">${t}</span>`).join("")}
-          </div>
-          ${renderInstallBar(app)}
-        </article>
-      `).join("");
-    }
-
-    function escapeHtml(str) {
-      return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    }
-
     function renderInstallBar(app) {
       if (app.install && app.install.cmd) {
         const safe = escapeHtml(app.install.cmd);
@@ -970,12 +1217,119 @@
       return `
         <div class="install-bar">
           <span class="install-note" title="${note}">${note}</span>
-          <a class="copy-btn" href="${app.url}" target="_blank" rel="noopener noreferrer">Get App →</a>
+          <a class="copy-btn" href="${app.url}" target="_blank" rel="noopener noreferrer">Website →</a>
         </div>
       `;
     }
 
-    resultsGrid.addEventListener("click", (e) => handleCopyClick(e));
+    function renderCard(app) {
+      const highlights = app.tags.slice(0, 3).join(" · ");
+      return `
+        <article class="card">
+          <div>
+            <div class="card-head">
+              <div class="card-title-wrap">
+                <h2 class="card-title"><a href="${app.url}" target="_blank" rel="noopener noreferrer">${escapeHtml(app.name)}</a></h2>
+                <span class="license-badge ${licenseClass(app.license)}">${escapeHtml(app.license)}</span>
+              </div>
+              ${renderStatsText(app)}
+            </div>
+            <p class="card-desc">${escapeHtml(app.desc)}</p>
+          </div>
+          <div class="card-meta">
+            <span class="meta-item"><strong>OS:</strong> ${escapeHtml(app.os.join(", "))}</span>
+            ${highlights ? `<span class="meta-item">${escapeHtml(highlights)}</span>` : ""}
+          </div>
+          ${renderInstallBar(app)}
+        </article>
+      `;
+    }
+
+    function renderListView(list) {
+      return `
+        <div class="list-table-wrap">
+          <table class="list-table">
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Platforms</th>
+                <th>Highlights</th>
+                <th>Stars</th>
+                <th>Install</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${list.map((app) => {
+                const s = statsData.repos && statsData.repos[app.name];
+                const stars = (s && typeof s.stars === "number") ? `★ ${formatStars(s.stars)}` : "—";
+                const install = (app.install && app.install.cmd)
+                  ? `<button class="copy-btn" type="button" data-copy="${escapeHtml(app.install.cmd)}" title="${escapeHtml(app.install.cmd)}">Copy cmd</button>`
+                  : `<a class="copy-btn" href="${app.url}" target="_blank" rel="noopener noreferrer">Website →</a>`;
+                return `
+                  <tr>
+                    <td>
+                      <div class="list-name">
+                        <a href="${app.url}" target="_blank" rel="noopener noreferrer">${escapeHtml(app.name)}</a>
+                        <span class="license-badge ${licenseClass(app.license)}" style="margin-left:6px;">${escapeHtml(app.license)}</span>
+                      </div>
+                      <div class="list-sub">${escapeHtml(app.desc)}</div>
+                    </td>
+                    <td>${escapeHtml(app.os.join(", "))}</td>
+                    <td>${escapeHtml(app.tags.slice(0, 3).join(", "))}</td>
+                    <td style="white-space:nowrap; font-variant-numeric:tabular-nums;">${stars}</td>
+                    <td style="white-space:nowrap;">${install}</td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function render() {
+      syncControls();
+      syncUrl();
+      const filtered = sortApps(APPS.filter(matches));
+      resultCount.textContent = `Showing ${filtered.length} of ${APPS.length} file managers`;
+
+      const activeParts = [];
+      if (state.category.size) activeParts.push(Array.from(state.category).join(", "));
+      if (state.os.size) activeParts.push(Array.from(state.os).join(" + "));
+      if (state.features.size) activeParts.push(Array.from(state.features).join(" + "));
+      if (state.license.size) activeParts.push(Array.from(state.license).join(", "));
+      activeSummary.textContent = activeParts.length ? ` · ${activeParts.join(" · ")}` : "";
+
+      if (filtered.length === 0) {
+        resultsContainer.innerHTML = `<div class="empty">No file managers match all selected filters. Try clearing a filter or <button class="btn" onclick="resetAll()">reset all filters</button>.</div>`;
+        return;
+      }
+
+      if (state.view === "list") {
+        resultsContainer.innerHTML = renderListView(filtered);
+        return;
+      }
+
+      const shouldGroupByCategory = state.sort === "name" && state.category.size !== 1;
+      if (!shouldGroupByCategory) {
+        resultsContainer.innerHTML = `<div class="cards">${filtered.map(renderCard).join("")}</div>`;
+        return;
+      }
+
+      const sections = CATEGORY_ORDER.map((cat) => {
+        const items = filtered.filter((app) => app.category === cat);
+        if (items.length === 0) return "";
+        return `
+          <section class="section-group" aria-label="${cat} file managers">
+            <h2 class="section-heading">${cat} <span>${items.length}</span></h2>
+            <div class="cards">${items.map(renderCard).join("")}</div>
+          </section>
+        `;
+      }).join("");
+      resultsContainer.innerHTML = sections;
+    }
+
+    resultsContainer.addEventListener("click", (e) => handleCopyClick(e));
     document.getElementById("quizPanel").addEventListener("click", (e) => handleCopyClick(e));
 
     async function handleCopyClick(e) {
@@ -1003,6 +1357,7 @@
     quizToggleBtn.addEventListener("click", () => {
       const opening = quizPanel.classList.contains("hidden");
       quizPanel.classList.toggle("hidden", !opening);
+      quizToggleBtn.setAttribute("aria-expanded", String(opening));
       if (opening) {
         quizState.step = 1;
         quizState.env = null;
@@ -1013,11 +1368,14 @@
     });
 
     mapToggleBtn.addEventListener("click", () => {
-      landscapePanel.classList.toggle("hidden");
+      const opening = landscapePanel.classList.contains("hidden");
+      landscapePanel.classList.toggle("hidden", !opening);
+      mapToggleBtn.setAttribute("aria-expanded", String(opening));
     });
 
     closeMapBtn.addEventListener("click", () => {
       landscapePanel.classList.add("hidden");
+      mapToggleBtn.setAttribute("aria-expanded", "false");
     });
 
     function getQuizRecommendations() {
@@ -1171,11 +1529,11 @@
               <div class="quiz-match">
                 <div>
                   <div class="card-head">
-                    <h3 class="card-title"><a href="${app.url}" target="_blank" rel="noopener noreferrer">${app.name}</a></h3>
-                    <span class="license-badge ${licenseClass(app.license)}">${app.license}</span>
+                    <h3 class="card-title"><a href="${app.url}" target="_blank" rel="noopener noreferrer">${escapeHtml(app.name)}</a></h3>
+                    <span class="license-badge ${licenseClass(app.license)}">${escapeHtml(app.license)}</span>
                   </div>
-                  <p class="quiz-why">${reason}</p>
-                  <p class="card-desc">${app.desc}</p>
+                  <p class="quiz-why">${escapeHtml(reason)}</p>
+                  <p class="card-desc">${escapeHtml(app.desc)}</p>
                 </div>
                 ${renderInstallBar(app)}
               </div>
@@ -1223,6 +1581,7 @@
         renderQuiz();
       } else if (e.target.id === "quizCloseBtn") {
         quizPanel.classList.add("hidden");
+        quizToggleBtn.setAttribute("aria-expanded", "false");
       } else if (e.target.id === "quizApplyBtn") {
         state.q = "";
         searchInput.value = "";
@@ -1255,6 +1614,14 @@
       ["category", "os", "features", "license"].forEach((k) => state[k].clear());
       render();
     }
+
+    categoryTabs.addEventListener("click", (e) => {
+      const tab = e.target.closest(".cat-tab");
+      if (!tab) return;
+      state.category.clear();
+      if (tab.dataset.cat) state.category.add(tab.dataset.cat);
+      render();
+    });
 
     document.querySelectorAll(".chips").forEach((group) => {
       const key = group.dataset.filter;
@@ -1304,7 +1671,20 @@
       render();
     });
 
+    viewCardsBtn.addEventListener("click", () => {
+      state.view = "cards";
+      localStorage.setItem("afm-view", "cards");
+      render();
+    });
+
+    viewListBtn.addEventListener("click", () => {
+      state.view = "list";
+      localStorage.setItem("afm-view", "list");
+      render();
+    });
+
     initTheme();
+    initView();
     loadFromUrl();
     render();
     loadStats();
