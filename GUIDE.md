@@ -1,6 +1,6 @@
 # How to Choose a File Manager
 
-With over 40 active file managers across terminal, desktop, and web, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
+With 54 active file managers across terminal, desktop, web, and mobile, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
 
 ## Ecosystem Landscape
 
@@ -37,13 +37,13 @@ With over 40 active file managers across terminal, desktop, and web, picking the
 - **Clean, minimal GTK defaults:** [Files (Nautilus)](https://apps.gnome.org/Nautilus) (GNOME), [Nemo](https://github.com/linuxmint/nemo) (Cinnamon, more configurable), or [Thunar](https://docs.xfce.org/xfce/thunar/start) (Xfce, lightweight).
 
 ### 5. "I switch between macOS, Linux, and Windows (or want one consistent workflow)"
-- **Native dual-pane with built-in terminal & SSH/SFTP:** [Arbora](https://arborafm.dev) — Built in Rust for consistent keyboard-driven local and remote workflows across OSes.
+- **Classic Total Commander feel across OSes:** [Double Commander](https://doublecmd.sourceforge.io) — Open-source twin-panel manager with familiar F-key shortcuts and plugin support.
+- **Modern UI with smart search & workspaces:** [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) — Open-source cross-platform explorer with customizable tabs and smart search.
+- **Unified file index across multiple devices/clouds:** [Spacedrive](https://github.com/spacedriveapp/spacedrive) — Open-source Rust explorer treating multiple drives and devices as a single library.
+- **Remote-protocol swiss army knife (JVM):** [muCommander](https://www.mucommander.com) — Open-source dual-pane manager supporting FTP, SFTP, SMB, NFS, S3, and WebDAV out of the box.
 - **Non-blocking Rust dual-pane (Windows & macOS):** [RustyFiles](https://github.com/gelenmedya/rustyfiles) — Open-source dual-pane manager designed to avoid UI freezes during heavy I/O.
-- **Modern UI with smart search & workspaces:** [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) — Open-source cross-platform explorer with customizable tabs and search.
-- **Classic Total Commander feel across OSes:** [Double Commander](https://doublecmd.sourceforge.io) — Open-source twin-panel manager with familiar F-key shortcuts.
-- **Remote-protocol swiss army knife (JVM):** [muCommander](https://www.mucommander.com) — Supports many remote storage protocols out of the box.
-- **Unified file index across multiple devices/clouds:** [Spacedrive](https://github.com/spacedriveapp/spacedrive) — Treats multiple drives and devices as a single library.
-- **Terminal-everywhere consistency:** [Yazi](https://github.com/sxyazi/yazi) or [lf](https://github.com/gokcehan/lf) — If you already work inside a terminal emulator on every OS.
+- **Native dual-pane with built-in terminal & SSH/SFTP:** [Arbora](https://arborafm.dev) — Freemium Rust manager combining dual panes, keyboard navigation, an embedded terminal, and SSH/SFTP across Linux, macOS, and Windows.
+- **Terminal-everywhere consistency:** [Yazi](https://github.com/sxyazi/yazi) or [lf](https://github.com/gokcehan/lf) — Ideal if you already live inside a terminal emulator on every OS.
 
 ### 6. "I need web-based access to a NAS, VPS, or self-hosted server"
 - **Multi-user self-hosted portal with link sharing:** [FileBrowser](https://github.com/filebrowser/filebrowser).
