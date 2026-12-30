@@ -1,6 +1,10 @@
 # How to Choose a File Manager
 
-With over 40 active file managers across terminal, desktop, and web, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide to narrow down to 2–3 contenders in under two minutes.
+With over 40 active file managers across terminal, desktop, and web, picking the right one comes down to **where you work**, **how you navigate**, and **which features you actually need**. Use this guide—or the [Interactive Finder](https://cgougui.github.io/awesome-file-managers) with its 3-step quiz—to narrow down to 2–3 contenders in under two minutes.
+
+## Ecosystem Landscape
+
+![File Manager Ecosystem Landscape](docs/landscape.svg)
 
 ## Quick Decision Paths
 
@@ -54,6 +58,21 @@ With over 40 active file managers across terminal, desktop, and web, picking the
 | **Dual-pane (Commander)** | Two side-by-side panels with quick copy/move between them | Moving/organizing files, local-to-remote transfers, keyboard-only work | Total Commander, ForkLift, Krusader, Arbora, Midnight Commander |
 | **Miller Columns** | Cascading horizontal columns showing parent → current → child | Exploring deep hierarchies while keeping context | ranger, lf, Yazi, OneCommander |
 | **Tree / Fuzzy** | Interactive tree expanded and filtered as you type | Jumping directly to buried files without clicking through folders | broot |
+
+---
+
+## Workflow & Shortcut Rosetta Stone
+
+Switching file managers is mostly about muscle memory. Here is how core file-management actions translate across the main paradigms:
+
+| Action | Orthodox / Commander *(Total Cmd, Double Cmd, Midnight Cmd)* | Vim-style TUI *(Yazi, ranger, lf, vifm)* | Modern Desktop *(Dolphin, Finder, Explorer)* |
+| :--- | :--- | :--- | :--- |
+| **Move between folders** | `Enter` / `Backspace`, `Tab` (switch pane) | `h / j / k / l` (back / down / up / open) | Click or Arrow keys + `Enter` / `Alt+Up` |
+| **Copy / Move across panels** | `F5` (Copy), `F6` (Move) to opposite pane | `y` (yank) / `d` (cut) → `p` (paste) | `Ctrl/Cmd+C`, `X`, `V` or drag-and-drop |
+| **Create directory** | `F7` | `:mkdir` or mapped key (`a` / `o`) | `Ctrl/Cmd+Shift+N` |
+| **Quick filter / search** | Start typing or `Ctrl+S` | `/` (search) or `f` (filter) | `Ctrl/Cmd+F` or type-to-select |
+| **Toggle terminal / shell** | `Ctrl+O` (Midnight Cmd subshell) / terminal action | `:` or `!` (shell command) / subshell | `F4` (Dolphin Konsole) / context menu |
+| **Rename** | `Shift+F6` (or `F2`) | `r` / `cw` (bulk rename on selection) | `F2` (Windows/Linux) or `Enter` (macOS) |
 
 ---
 

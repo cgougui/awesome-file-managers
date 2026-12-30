@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">File Manager Ecosystem Landscape</title>
+  <desc>A two-axis visual map of file managers by interface style (Terminal, Desktop GUI, Web) and workflow focus (Lightweight Local vs Dual-Pane and Remote Powerhouse).</desc>
+  <defs>
+    <style>
+      .bg { fill: #0f172a; }
+      .panel { fill: #111827; stroke: #1e293b; stroke-width: 1.5; }
+      .grid { stroke: #1e293b; stroke-width: 1; stroke-dasharray: 4 4; }
+      .axis { stroke: #475569; stroke-width: 1.5; }
+      .title { fill: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 20px; font-weight: 700; }
+      .subtitle { fill: #94a3b8; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; }
+      .axis-label { fill: #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+      .quad-title { fill: #64748b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+      .pill-tui { fill: #064e3b; stroke: #10b981; stroke-width: 1.2; }
+      .pill-tui-text { fill: #a7f3d0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
+      .pill-gui { fill: #1e3a8a; stroke: #60a5fa; stroke-width: 1.2; }
+      .pill-gui-text { fill: #dbeafe; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
+      .pill-cmd { fill: #312e81; stroke: #818cf8; stroke-width: 1.2; }
+      .pill-cmd-text { fill: #e0e7ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
+      .pill-web { fill: #78350f; stroke: #f59e0b; stroke-width: 1.2; }
+      .pill-web-text { fill: #fef3c7; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; font-weight: 600; }
+      .legend-text { fill: #cbd5e1; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="960" height="540" rx="14"/>
+
+  <!-- Header -->
+  <text class="title" x="36" y="42">File Manager Ecosystem Landscape</text>
+  <text class="subtitle" x="36" y="64">Where popular terminal, desktop, and self-hosted tools sit by interface and workflow depth</text>
+
+  <!-- Legend -->
+  <g transform="translate(555, 30)">
+    <rect class="pill-tui" x="0" y="0" width="12" height="12" rx="3"/><text class="legend-text" x="18" y="10">Terminal</text>
+    <rect class="pill-gui" x="86" y="0" width="12" height="12" rx="3"/><text class="legend-text" x="104" y="10">Single/Multi GUI</text>
+    <rect class="pill-cmd" x="218" y="0" width="12" height="12" rx="3"/><text class="legend-text" x="236" y="10">Dual-Pane Cmd</text>
+    <rect class="pill-web" x="336" y="0" width="12" height="12" rx="3"/><text class="legend-text" x="354" y="10">Web</text>
+  </g>
+
+  <!-- Main chart frame -->
+  <rect class="panel" x="56" y="92" width="848" height="392" rx="10"/>
+
+  <!-- Horizontal bands -->
+  <line class="grid" x1="56" y1="222" x2="904" y2="222"/>
+  <line class="grid" x1="56" y1="354" x2="904" y2="354"/>
+  <!-- Vertical center axis -->
+  <line class="axis" x1="480" y1="92" x2="480" y2="484"/>
+
+  <!-- Row Labels (Left) -->
+  <text class="axis-label" x="72" y="116">Terminal / CLI</text>
+  <text class="axis-label" x="72" y="246">Desktop GUI</text>
+  <text class="axis-label" x="72" y="378">Web / Self-Hosted</text>
+
+  <!-- Bottom Axis Labels -->
+  <text class="axis-label" x="72" y="514">← Lightweight / Local Navigation &amp; Previews</text>
+  <text class="axis-label" x="890" y="514" text-anchor="end">Dual-Pane / Remote / Multi-User Powerhouse →</text>
+
+  <!-- Quadrant hints -->
+  <text class="quad-title" x="462" y="116" text-anchor="end">MILLER COLUMNS &amp; FUZZY TREE</text>
+  <text class="quad-title" x="498" y="116">DUAL-PANE TUI &amp; SUBSHELL</text>
+  <text class="quad-title" x="462" y="246" text-anchor="end">EXPLORER / FINDER REPLACEMENTS</text>
+  <text class="quad-title" x="498" y="246">COMMANDERS &amp; REMOTE WORKFLOWS</text>
+  <text class="quad-title" x="462" y="378" text-anchor="end">SINGLE-BINARY FILE SERVERS</text>
+  <text class="quad-title" x="498" y="378">PORTALS &amp; DUAL-PANE WEB UI</text>
+
+  <!-- Row 1: Terminal -->
+  <g transform="translate(82, 134)">
+    <rect class="pill-tui" x="0" y="0" width="76" height="28" rx="14"/><text class="pill-tui-text" x="38" y="18" text-anchor="middle">broot</text>
+    <rect class="pill-tui" x="88" y="0" width="70" height="28" rx="14"/><text class="pill-tui-text" x="123" y="18" text-anchor="middle">nnn</text>
+    <rect class="pill-tui" x="170" y="0" width="76" height="28" rx="14"/><text class="pill-tui-text" x="208" y="18" text-anchor="middle">clifm</text>
+    <rect class="pill-tui" x="258" y="0" width="66" height="28" rx="14"/><text class="pill-tui-text" x="291" y="18" text-anchor="middle">lf</text>
+    <rect class="pill-tui" x="28" y="42" width="74" height="28" rx="14"/><text class="pill-tui-text" x="65" y="60" text-anchor="middle">xplr</text>
+    <rect class="pill-tui" x="114" y="42" width="84" height="28" rx="14"/><text class="pill-tui-text" x="156" y="60" text-anchor="middle">ranger</text>
+    <rect class="pill-tui" x="210" y="42" width="88" height="28" rx="14"/><text class="pill-tui-text" x="254" y="60" text-anchor="middle">Joshuto</text>
+    <rect class="pill-tui" x="310" y="42" width="74" height="28" rx="14"/><text class="pill-tui-text" x="347" y="60" text-anchor="middle">Yazi</text>
+  </g>
+  <g transform="translate(504, 134)">
+    <rect class="pill-tui" x="10" y="18" width="96" height="28" rx="14"/><text class="pill-tui-text" x="58" y="36" text-anchor="middle">superfile</text>
+    <rect class="pill-tui" x="120" y="18" width="72" height="28" rx="14"/><text class="pill-tui-text" x="156" y="36" text-anchor="middle">vifm</text>
+    <rect class="pill-tui" x="206" y="0" width="164" height="28" rx="14"/><text class="pill-tui-text" x="288" y="18" text-anchor="middle">Midnight Commander</text>
+    <rect class="pill-tui" x="220" y="42" width="120" height="28" rx="14"/><text class="pill-tui-text" x="280" y="60" text-anchor="middle">Far Manager</text>
+  </g>
+
+  <!-- Row 2: Desktop GUI -->
+  <g transform="translate(68, 264)">
+    <rect class="pill-gui" x="0" y="0" width="90" height="28" rx="14"/><text class="pill-gui-text" x="45" y="18" text-anchor="middle">Nautilus</text>
+    <rect class="pill-gui" x="100" y="0" width="82" height="28" rx="14"/><text class="pill-gui-text" x="141" y="18" text-anchor="middle">Thunar</text>
+    <rect class="pill-gui" x="192" y="0" width="104" height="28" rx="14"/><text class="pill-gui-text" x="244" y="18" text-anchor="middle">Explorer++</text>
+    <rect class="pill-gui" x="306" y="0" width="74" height="28" rx="14"/><text class="pill-gui-text" x="343" y="18" text-anchor="middle">Files</text>
+
+    <rect class="pill-gui" x="0" y="42" width="88" height="28" rx="14"/><text class="pill-gui-text" x="44" y="60" text-anchor="middle">File Pilot</text>
+    <rect class="pill-gui" x="98" y="42" width="74" height="28" rx="14"/><text class="pill-gui-text" x="135" y="60" text-anchor="middle">Bloom</text>
+    <rect class="pill-gui" x="182" y="42" width="118" height="28" rx="14"/><text class="pill-gui-text" x="241" y="60" text-anchor="middle">OneCommander</text>
+    <rect class="pill-gui" x="310" y="42" width="82" height="28" rx="14"/><text class="pill-gui-text" x="351" y="60" text-anchor="middle">Dolphin</text>
+  </g>
+  <g transform="translate(498, 264)">
+    <rect class="pill-cmd" x="0" y="0" width="76" height="28" rx="14"/><text class="pill-cmd-text" x="38" y="18" text-anchor="middle">Marta</text>
+    <rect class="pill-cmd" x="86" y="0" width="84" height="28" rx="14"/><text class="pill-cmd-text" x="128" y="18" text-anchor="middle">QSpace</text>
+    <rect class="pill-cmd" x="180" y="0" width="86" height="28" rx="14"/><text class="pill-cmd-text" x="223" y="18" text-anchor="middle">ForkLift</text>
+    <rect class="pill-cmd" x="276" y="0" width="114" height="28" rx="14"/><text class="pill-cmd-text" x="333" y="18" text-anchor="middle">Total Cmd</text>
+
+    <rect class="pill-cmd" x="0" y="42" width="84" height="28" rx="14"/><text class="pill-cmd-text" x="42" y="60" text-anchor="middle">Arbora</text>
+    <rect class="pill-cmd" x="94" y="42" width="110" height="28" rx="14"/><text class="pill-cmd-text" x="149" y="60" text-anchor="middle">Double Cmd</text>
+    <rect class="pill-cmd" x="214" y="42" width="96" height="28" rx="14"/><text class="pill-cmd-text" x="262" y="60" text-anchor="middle">Krusader</text>
+    <rect class="pill-cmd" x="320" y="42" width="76" height="28" rx="14"/><text class="pill-cmd-text" x="358" y="60" text-anchor="middle">Opus</text>
+  </g>
+
+  <!-- Row 3: Web / Self-hosted -->
+  <g transform="translate(80, 398)">
+    <rect class="pill-web" x="0" y="18" width="78" height="28" rx="14"/><text class="pill-web-text" x="39" y="36" text-anchor="middle">Dufs</text>
+    <rect class="pill-web" x="94" y="18" width="150" height="28" rx="14"/><text class="pill-web-text" x="169" y="36" text-anchor="middle">Tiny File Manager</text>
+    <rect class="pill-web" x="260" y="18" width="104" height="28" rx="14"/><text class="pill-web-text" x="312" y="36" text-anchor="middle">Copyparty</text>
+  </g>
+  <g transform="translate(514, 398)">
+    <rect class="pill-web" x="0" y="18" width="112" height="28" rx="14"/><text class="pill-web-text" x="56" y="36" text-anchor="middle">FileBrowser</text>
+    <rect class="pill-web" x="128" y="18" width="96" height="28" rx="14"/><text class="pill-web-text" x="176" y="36" text-anchor="middle">elFinder</text>
+    <rect class="pill-web" x="240" y="18" width="144" height="28" rx="14"/><text class="pill-web-text" x="312" y="36" text-anchor="middle">Cloud Commander</text>
+  </g>
+</svg>
