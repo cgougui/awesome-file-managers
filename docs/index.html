@@ -494,6 +494,43 @@
 
     .hidden { display: none; }
 
+    .results-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sort-select {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .pulse-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    .pulse-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+
     footer {
       margin-top: 40px;
       padding-top: 20px;
@@ -601,8 +638,19 @@
     </section>
 
     <div class="results-bar">
-      <span id="resultCount">Showing 43 of 43 file managers</span>
-      <span id="activeSummary"></span>
+      <div>
+        <span id="resultCount">Showing 43 of 43 file managers</span>
+        <span id="activeSummary"></span>
+      </div>
+      <div class="results-controls">
+        <span id="statsUpdated" style="font-size:0.8rem;"></span>
+        <label for="sortSelect" style="font-size:0.84rem;">Sort:</label>
+        <select id="sortSelect" class="sort-select" aria-label="Sort file managers">
+          <option value="name">Name (A–Z)</option>
+          <option value="stars">Most Starred (GitHub)</option>
+          <option value="recent">Recently Updated</option>
+        </select>
+      </div>
     </div>
 
     <main id="resultsGrid" class="cards" aria-live="polite"></main>
@@ -677,11 +725,14 @@
 
     const state = {
       q: "",
+      sort: "name",
       category: new Set(),
       os: new Set(),
       features: new Set(),
       license: new Set()
     };
+
+    let statsData = { updatedAt: null, repos: {} };
 
     const PRESETS = {
       "terminal-tui": { category: ["Terminal"], os: [], features: [], license: [] },
@@ -695,9 +746,56 @@
     const resultsGrid = document.getElementById("resultsGrid");
     const resultCount = document.getElementById("resultCount");
     const activeSummary = document.getElementById("activeSummary");
+    const sortSelect = document.getElementById("sortSelect");
+    const statsUpdated = document.getElementById("statsUpdated");
     const shareBtn = document.getElementById("shareBtn");
     const resetBtn = document.getElementById("resetBtn");
     const themeToggle = document.getElementById("themeToggle");
+
+    function formatStars(n) {
+      if (typeof n !== "number") return null;
+      if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k`;
+      return String(n);
+    }
+
+    function formatRelativeDate(iso) {
+      if (!iso) return null;
+      const days = Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 86400000));
+      if (days === 0) return "today";
+      if (days < 30) return `${days}d ago`;
+      const months = Math.floor(days / 30);
+      if (months < 12) return `${months}mo ago`;
+      return `${Math.floor(months / 12)}y ago`;
+    }
+
+    function renderPulse(app) {
+      const s = statsData.repos && statsData.repos[app.name];
+      if (!s) return "";
+      const parts = [];
+      if (typeof s.stars === "number") parts.push(`<span class="pulse-pill">★ ${formatStars(s.stars)}</span>`);
+      const updated = formatRelativeDate(s.releaseAt || s.pushedAt);
+      if (updated) parts.push(`<span class="pulse-pill">Updated ${updated}</span>`);
+      if (s.releaseTag) parts.push(`<span class="pulse-pill">${escapeHtml(s.releaseTag)}</span>`);
+      return parts.length ? `<div class="pulse-row">${parts.join("")}</div>` : "";
+    }
+
+    async function loadStats() {
+      try {
+        const res = await fetch("stats.json", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data && data.repos) {
+          statsData = data;
+          if (data.updatedAt) {
+            const rel = formatRelativeDate(data.updatedAt);
+            statsUpdated.textContent = rel ? `GitHub stats synced ${rel}` : "";
+          }
+          render();
+        }
+      } catch {
+        // Gracefully ignore when stats.json is unavailable
+      }
+    }
 
     function initTheme() {
       const saved = localStorage.getItem("afm-theme");
@@ -718,6 +816,9 @@
       const params = new URLSearchParams(window.location.search);
       state.q = params.get("q") || "";
       searchInput.value = state.q;
+      const sortParam = params.get("sort");
+      state.sort = ["name", "stars", "recent"].includes(sortParam) ? sortParam : "name";
+      sortSelect.value = state.sort;
       ["category", "os", "features", "license"].forEach((key) => {
         state[key].clear();
         const raw = params.get(key);
@@ -730,6 +831,7 @@
     function syncUrl() {
       const params = new URLSearchParams();
       if (state.q.trim()) params.set("q", state.q.trim());
+      if (state.sort && state.sort !== "name") params.set("sort", state.sort);
       ["category", "os", "features", "license"].forEach((key) => {
         if (state[key].size > 0) params.set(key, Array.from(state[key]).join(","));
       });
@@ -778,10 +880,26 @@
       return true;
     }
 
+    function sortApps(list) {
+      const repos = statsData.repos || {};
+      return [...list].sort((a, b) => {
+        if (state.sort === "stars") {
+          const sa = repos[a.name]?.stars ?? -1;
+          const sb = repos[b.name]?.stars ?? -1;
+          if (sb !== sa) return sb - sa;
+        } else if (state.sort === "recent") {
+          const da = repos[a.name]?.releaseAt || repos[a.name]?.pushedAt || "";
+          const db = repos[b.name]?.releaseAt || repos[b.name]?.pushedAt || "";
+          if (db !== da) return db.localeCompare(da);
+        }
+        return a.name.localeCompare(b.name);
+      });
+    }
+
     function render() {
       syncChips();
       syncUrl();
-      const filtered = APPS.filter(matches).sort((a, b) => a.name.localeCompare(b.name));
+      const filtered = sortApps(APPS.filter(matches));
       resultCount.textContent = `Showing ${filtered.length} of ${APPS.length} file managers`;
 
       const activeParts = [];
@@ -789,7 +907,7 @@
       if (state.os.size) activeParts.push(`OS: ${Array.from(state.os).join(" + ")}`);
       if (state.features.size) activeParts.push(`Features: ${Array.from(state.features).join(" + ")}`);
       if (state.license.size) activeParts.push(`License: ${Array.from(state.license).join(", ")}`);
-      activeSummary.textContent = activeParts.join(" · ");
+      activeSummary.textContent = activeParts.length ? ` · ${activeParts.join(" · ")}` : "";
 
       if (filtered.length === 0) {
         resultsGrid.innerHTML = `<div class="empty" style="grid-column: 1 / -1;">No file managers match all selected filters. Try removing an OS or feature filter, or <button class="btn" onclick="resetAll()">reset filters</button>.</div>`;
@@ -805,6 +923,7 @@
             </div>
             <p class="card-desc">${app.desc}</p>
           </div>
+          ${renderPulse(app)}
           <div class="card-tags">
             <span class="tag">${app.category}</span>
             ${app.os.map((o) => `<span class="tag">${o}</span>`).join("")}
@@ -1147,9 +1266,15 @@
       }
     });
 
+    sortSelect.addEventListener("change", () => {
+      state.sort = sortSelect.value;
+      render();
+    });
+
     initTheme();
     loadFromUrl();
     render();
+    loadStats();
   </script>
 </body>
 </html>
